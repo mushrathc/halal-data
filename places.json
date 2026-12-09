@@ -1,5 +1,44 @@
 [
   {
+    "id": "hms-3444",
+    "certifier": "HMS",
+    "type": "distributor",
+    "name": "Medina Farms",
+    "address": "Linden, NJ",
+    "city": "Linden",
+    "county": "",
+    "chapter": "",
+    "state": "NJ",
+    "state_name": "New Jersey",
+    "country": "United States Of America",
+    "latitude": 40.626574,
+    "longitude": -74.24342,
+    "geocode_source": "",
+    "mappable": true,
+    "phone": "(855) 446-3346",
+    "website": "",
+    "status": "Certified",
+    "status_reason": "",
+    "is_live": true,
+    "expires": "2026-12-31",
+    "products": [
+      "Chicken"
+    ],
+    "caveats": [],
+    "certification_scope": [],
+    "other_items": [],
+    "products_raw": "Chicken",
+    "needs_review": false,
+    "coord_suspect": false,
+    "description": "",
+    "photo_url": "",
+    "hours": {},
+    "hours_raw": "",
+    "open_status": "Open now Closes at 7:00 PM",
+    "detail_url": "https://hmsusa.org/certified-detail/medina-farms",
+    "source_url": "https://hmsusa.org/certified-listing"
+  },
+  {
     "id": "hms-3441",
     "certifier": "HMS",
     "type": "retail_store",
@@ -685,7 +724,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/404-burgers",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -898,7 +937,7 @@
   {
     "id": "hms-3407",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Hamza Slaughterhouse",
     "address": "322 Colby Rd, Schoharie, NY 12157, USA",
     "city": "Town of Schoharie",
@@ -981,7 +1020,7 @@
   {
     "id": "hms-3405",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Trenton Halal Packing",
     "address": "610 Roebling Ave, Trenton, NJ 08611, USA",
     "city": "Trenton",
@@ -1023,7 +1062,7 @@
   {
     "id": "hms-3404",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Georgia Meats",
     "address": "2545 GA-98, Comer, GA 30629, USA",
     "city": "Comer",
@@ -1058,7 +1097,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 5:00 PM",
+    "open_status": "Closed now Opens tomorrow at 9:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/georgia-meats",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -1142,7 +1181,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/shawarma-spot",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -1555,7 +1594,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens today at 5:00 PM",
+    "open_status": "Open now Closes at 9:30 PM",
     "detail_url": "https://hmsusa.org/certified-detail/al-maidah-mandi-house-1",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -1758,7 +1797,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 7:00 PM",
+    "open_status": "Closed now Opens tomorrow at 9:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/yunus-halal-meat",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -1966,7 +2005,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 12:00 PM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/halal-pizza-grill",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -2129,7 +2168,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Open now Closes at 9:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/khaja-brothers",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -2336,49 +2375,6 @@
     "hours_raw": "",
     "open_status": "Closed now Opens tomorrow at 3:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/chicago-prime-supply",
-    "source_url": "https://hmsusa.org/certified-listing"
-  },
-  {
-    "id": "hms-3368",
-    "certifier": "HMS",
-    "type": "retail_store",
-    "name": "Deshi Super Market",
-    "address": "8611 S Howell Ave, Oak Creek, WI 53154, USA",
-    "city": "Oak Creek",
-    "county": "Milwaukee County",
-    "chapter": "",
-    "state": "WI",
-    "state_name": "Wisconsin",
-    "country": "United States Of America",
-    "latitude": 42.888036,
-    "longitude": -87.913713,
-    "geocode_source": "",
-    "mappable": true,
-    "phone": "(414) 574-0066",
-    "website": "",
-    "status": "Certified",
-    "status_reason": "",
-    "is_live": true,
-    "expires": "2026-12-31",
-    "products": [
-      "Chicken",
-      "Lamb",
-      "Goat",
-      "Veal",
-      "Beef"
-    ],
-    "caveats": [],
-    "certification_scope": [],
-    "other_items": [],
-    "products_raw": "Chicken Lamb Goat Veal Beef",
-    "needs_review": false,
-    "coord_suspect": false,
-    "description": "",
-    "photo_url": "",
-    "hours": {},
-    "hours_raw": "",
-    "open_status": "Open now Closes at 9:00 PM",
-    "detail_url": "https://hmsusa.org/certified-detail/deshi-super-market",
     "source_url": "https://hmsusa.org/certified-listing"
   },
   {
@@ -3006,7 +3002,7 @@
   {
     "id": "hms-3350",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Pennsylvania Poultry Farms",
     "address": "53 Main St, Turbotville, PA 17772, USA",
     "city": "Turbotville",
@@ -3038,7 +3034,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 5:30 PM",
+    "open_status": "Closed now Opens tomorrow at 7:30 AM",
     "detail_url": "https://hmsusa.org/certified-detail/pennsylvania-poultry-farms",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -3618,7 +3614,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens today at 4:00 PM",
+    "open_status": "Closed now Opens tomorrow at 4:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/dastarkhwan-signature",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -4114,7 +4110,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:30 PM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/shahirizada-fresh-meat-market",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -4164,7 +4160,7 @@
   {
     "id": "hms-3314",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Happy Halal Meats",
     "address": "500 32nd St SW, Willmar, MN 56201, USA",
     "city": "Willmar",
@@ -4197,14 +4193,14 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 4:00 PM",
+    "open_status": "Closed now Opens tomorrow at 6:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/happy-halal-meats",
     "source_url": "https://hmsusa.org/certified-listing"
   },
   {
     "id": "hms-3313",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Northumberland Lamb (Plant ID 762)",
     "address": "24 Brookside Branch Rd, Bible Hill, NS B6L 2H5, Canada",
     "city": "Bible Hill",
@@ -4326,7 +4322,7 @@
   {
     "id": "hms-3310",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "FRESH HALAL MEAT",
     "address": "330 Phoenix Dr, St. Louis, MO 63129, USA",
     "city": "Oakville",
@@ -4577,7 +4573,7 @@
   {
     "id": "hms-3304",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Al Fajr Halal Slaughterhouse",
     "address": "12 Ehle St, Palatine Bridge, NY 13428, USA",
     "city": "Village of Palatine Bridge",
@@ -4697,14 +4693,14 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 4:30 PM",
+    "open_status": "Closed now Opens tomorrow at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/hni-foods",
     "source_url": "https://hmsusa.org/certified-listing"
   },
   {
     "id": "hms-3301",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Prairie Meats",
     "address": "2505 W Lincoln Ave, Olivia, MN 56277, USA",
     "city": "Olivia",
@@ -4739,7 +4735,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 4:00 PM",
+    "open_status": "Closed now Opens tomorrow at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/prairie-meats",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -4907,7 +4903,7 @@
   {
     "id": "hms-3295",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Al-Saeed Zabiha Halal Poultry",
     "address": "6131 Mason Rd, Fowlerville, MI 48836, USA",
     "city": "Iosco Township",
@@ -4946,7 +4942,7 @@
   {
     "id": "hms-3293",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Alif Meat Packing",
     "address": "124 Mahoning Dr E, Lehighton, PA 18235, USA",
     "city": "Mahoning Township",
@@ -5266,7 +5262,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 4:00 PM",
+    "open_status": "Closed now Opens today at 6:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/hussaini-homestead",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -5514,7 +5510,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Open now Closes at 9:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/saffron-restaurant-westmont-il",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -5762,7 +5758,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 7:00 AM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/mintza-",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -5844,7 +5840,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 3:00 PM",
+    "open_status": "Open now Closes at 12:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/times-square-kitchen",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -6181,7 +6177,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens today at 4:30 PM",
+    "open_status": "Open now Closes at 9:30 PM",
     "detail_url": "https://hmsusa.org/certified-detail/al-maidah-mandi-house",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -6551,7 +6547,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Open now Closes at 12:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/noor-n-spice-kitchen",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -6592,7 +6588,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 2:00 PM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/chick-n-kick",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -6839,7 +6835,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens Thursday at 12:00 PM",
+    "open_status": "Closed now Opens tomorrow at 12:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/kebab-uncle-plano",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -6924,7 +6920,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens Thursday at 12:00 PM",
+    "open_status": "Closed now Opens tomorrow at 12:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/kebab-uncle-",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -7293,7 +7289,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 2:00 AM",
+    "open_status": "Open now Closes at 3:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/holy-burger-dallas",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -7373,7 +7369,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Open now Closes at 11:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/al-mawa-eats",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -7956,7 +7952,7 @@
   {
     "id": "hms-3200",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Texas All Grass-Fed",
     "address": "1964 Hluchan Rd, Sealy, TX 77474, USA",
     "city": "Sealy",
@@ -8076,7 +8072,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens today at 4:00 PM",
+    "open_status": "Open now Closes at 11:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/barbq-tonight",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -8363,7 +8359,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 12:30",
+    "open_status": "Open now Closes at 7:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/zeenat-by-mariam-aslam-2",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -9413,7 +9409,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 4:30 PM",
+    "open_status": "Closed now Opens tomorrow at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/crescent-food-",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -9452,7 +9448,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 4:30 PM",
+    "open_status": "Closed now Opens tomorrow at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/crescent-foods-",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -9661,7 +9657,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 11:00 PM",
+    "open_status": "Closed now Opens tomorrow at 3:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/the-halal-steakhouse",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -9702,7 +9698,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 9:00 PM",
+    "open_status": "Closed now Opens tomorrow at 11:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/barbq-nite",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -9742,7 +9738,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens Thursday at 10:00 AM",
+    "open_status": "Closed now Opens tomorrow at 10:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/cafe-bethak",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -9781,7 +9777,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 5:00 PM",
+    "open_status": "Closed now Opens tomorrow at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/bismillah-live-poultry",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -10159,7 +10155,7 @@
   {
     "id": "hms-2110",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Chawdhury Farm & Meat Processing",
     "address": "139 Callapoose Rd, Moscow, PA 18444",
     "city": "Mosco",
@@ -10277,7 +10273,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Open now Closes at 11:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/imperial-biryani",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -10318,7 +10314,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 4:00 PM",
+    "open_status": "Open now Closes at 9:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/rickshaw-pakistani-indian-street-eats",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -10444,14 +10440,14 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 9:00 PM",
+    "open_status": "Closed now Opens tomorrow at 11:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/syedis-kitchen-zabiha-halal-butchery",
     "source_url": "https://hmsusa.org/certified-listing"
   },
   {
     "id": "hms-1997",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Pinn Oak Farms",
     "address": "N5784 JOHNSON RD, DELAVAN, WI 53115",
     "city": "Town of Richmond",
@@ -10740,7 +10736,7 @@
   {
     "id": "hms-1918",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Mi'raaj Halal Farms (Plant ID 805)",
     "address": "Dundalk, ON, Canada",
     "city": "Dundalk",
@@ -10973,7 +10969,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens today at 5:00 PM",
+    "open_status": "Open now Closes at 12:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/pariwaar-delights-1",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -11265,14 +11261,14 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 4:00 PM",
+    "open_status": "Closed now Opens tomorrow at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/ali-traders-inc",
     "source_url": "https://hmsusa.org/certified-listing"
   },
   {
     "id": "hms-1336",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Taqwa Farms",
     "address": "Illinois",
     "city": "Union",
@@ -11304,7 +11300,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 5:00 PM",
+    "open_status": "Closed now Opens tomorrow at 11:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/taqwa-farms",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -11350,7 +11346,7 @@
   {
     "id": "hms-1263",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "KGN Farms",
     "address": "3740 N. 1300 E Rd, Kempton, IL 60946",
     "city": "Kempton",
@@ -11548,7 +11544,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens today at 4:30 PM",
+    "open_status": "Open now Closes at 9:30 PM",
     "detail_url": "https://hmsusa.org/certified-detail/al-maidah-indian-restaurant",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -11634,7 +11630,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens today at 3:30 PM",
+    "open_status": "Open now Closes at 3:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/halal-food-studio",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -11682,7 +11678,7 @@
   {
     "id": "hms-741",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Orange Grove Market (Slaughter House & Distributor)",
     "address": "ALPAUGH & LA HABRA CALIFORNIA",
     "city": "California",
@@ -11718,14 +11714,14 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 5:00 PM",
+    "open_status": "Closed now Opens tomorrow at 9:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/orange-grove-market-slaughter-house-distributor",
     "source_url": "https://hmsusa.org/certified-listing"
   },
   {
     "id": "hms-740",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "TAIBA FARMS",
     "address": "2357 ROCKAWAY INDUSTRIAL BLVD, CONYERS, GA 30012",
     "city": "Conyers",
@@ -11759,14 +11755,14 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 7:00 PM",
+    "open_status": "Closed now Opens tomorrow at 9:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/taiba-farms",
     "source_url": "https://hmsusa.org/certified-listing"
   },
   {
     "id": "hms-739",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "We Got Meat Farms",
     "address": "Coshocton, OH",
     "city": "Coshocton",
@@ -11800,14 +11796,14 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 5:00 PM",
+    "open_status": "Closed now Opens tomorrow at 9:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/we-got-meat-farms",
     "source_url": "https://hmsusa.org/certified-listing"
   },
   {
     "id": "hms-726",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "True North Foods (Plant ID 763)",
     "address": "Winnipeg, Canada",
     "city": "Winnipeg",
@@ -11839,14 +11835,14 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 4:00 PM",
+    "open_status": "Closed now Opens tomorrow at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/true-north-foods",
     "source_url": "https://hmsusa.org/certified-listing"
   },
   {
     "id": "hms-725",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Buckeye Butcher",
     "address": "1045 Monroe Ave, Buckeye, AZ 85326",
     "city": "Buckeye",
@@ -11881,14 +11877,14 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 3:30 PM",
+    "open_status": "Closed now Opens tomorrow at 7:30 AM",
     "detail_url": "https://hmsusa.org/certified-detail/buckeye-butcher",
     "source_url": "https://hmsusa.org/certified-listing"
   },
   {
     "id": "hms-724",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Creek Ranch",
     "address": "413 County Road 4781 Boyd, TX 76023",
     "city": "Briar",
@@ -11923,14 +11919,14 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 5:00 PM",
+    "open_status": "Closed now Opens tomorrow at 9:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/creek-ranch",
     "source_url": "https://hmsusa.org/certified-listing"
   },
   {
     "id": "hms-723",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Najaf Halal Meat Company",
     "address": "55 Kidds Dr, Friendsville, PA 18818",
     "city": "Friendsville",
@@ -11972,7 +11968,7 @@
   {
     "id": "hms-722",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Legacy Agricultural Farms",
     "address": "Hempstead, TX",
     "city": "Hempstead",
@@ -12006,14 +12002,14 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 4:00 PM",
+    "open_status": "Closed now Opens tomorrow at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/legacy-agricultural-farms",
     "source_url": "https://hmsusa.org/certified-listing"
   },
   {
     "id": "hms-721",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Bartella Farms",
     "address": "8882 N. Mount Morris Rd, Leaf River, IL 61047",
     "city": "Leaf River Township",
@@ -12053,7 +12049,7 @@
   {
     "id": "hms-720",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Imperial Farms",
     "address": "14003 Royalls Mills Rd, Sumerduck, VA 22742",
     "city": "Sumerduck",
@@ -12088,14 +12084,14 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 6:00 PM",
+    "open_status": "Closed now Opens tomorrow at 10:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/imperial-farms",
     "source_url": "https://hmsusa.org/certified-listing"
   },
   {
     "id": "hms-718",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "New Hira Farms",
     "address": "19922 Bauer Hockley Rd, Tomball, TX",
     "city": "Tomball",
@@ -12131,14 +12127,14 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 5:00 PM",
+    "open_status": "Closed now Opens tomorrow at 9:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/new-hira-farms",
     "source_url": "https://hmsusa.org/certified-listing"
   },
   {
     "id": "hms-712",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Hyndman Halal Meat",
     "address": "1852 Hyndman Rd, Hyndman, PA 15545",
     "city": "Londonderry Township",
@@ -12178,48 +12174,9 @@
     "source_url": "https://hmsusa.org/certified-listing"
   },
   {
-    "id": "hms-711",
-    "certifier": "HMS",
-    "type": "further_processor",
-    "name": "K&N’S FOODS USA (Products Carrying HMS Logo Only)",
-    "address": "",
-    "city": "Online",
-    "county": "Online",
-    "chapter": "",
-    "state": "IL",
-    "state_name": "Illinois",
-    "country": "United States Of America",
-    "latitude": null,
-    "longitude": null,
-    "geocode_source": "",
-    "mappable": false,
-    "phone": "(315) 598-8080",
-    "website": "",
-    "status": "Certified",
-    "status_reason": "",
-    "is_live": true,
-    "expires": "2026-12-31",
-    "products": [
-      "Chicken"
-    ],
-    "caveats": [],
-    "certification_scope": [],
-    "other_items": [],
-    "products_raw": "Chicken",
-    "needs_review": false,
-    "coord_suspect": false,
-    "description": "",
-    "photo_url": "",
-    "hours": {},
-    "hours_raw": "",
-    "open_status": "",
-    "detail_url": "https://hmsusa.org/certified-detail/kns-foods-usa-products-carrying-hms-logo-only",
-    "source_url": "https://hmsusa.org/certified-listing"
-  },
-  {
     "id": "hms-709",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Montpack Abbaitor Saint-Germain (Plant ID 710)",
     "address": "Quebec, Canada",
     "city": "Quebec",
@@ -12253,14 +12210,14 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 4:30 PM",
+    "open_status": "Closed now Opens tomorrow at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/montpack-abbaitor-saint-germain",
     "source_url": "https://hmsusa.org/certified-listing"
   },
   {
     "id": "hms-708",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Jerusalem Farms",
     "address": "24724 S.104TH AVE, FRANKFORT, IL 60423",
     "city": "Green Garden",
@@ -12301,7 +12258,7 @@
   {
     "id": "hms-707",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Hayter's Farm (Plant ID 085)",
     "address": "37467 Dashwood Rd, South Huron, ON N0M 1N0, Canada",
     "city": "Exeter",
@@ -12341,7 +12298,7 @@
   {
     "id": "hms-706",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Baraka Halal",
     "address": "18 W Bruel St, Remington, IN 47977",
     "city": "Remington",
@@ -12376,14 +12333,14 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 5:00 PM",
+    "open_status": "Closed now Opens tomorrow at 9:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/baraka-halal",
     "source_url": "https://hmsusa.org/certified-listing"
   },
   {
     "id": "hms-705",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Minnesota Halal Meat",
     "address": "75 E. MAIN ST, GENEVA, MN 56035",
     "city": "Geneva",
@@ -12417,14 +12374,14 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 5:00 PM",
+    "open_status": "Closed now Opens tomorrow at 7:30 AM",
     "detail_url": "https://hmsusa.org/certified-detail/minnesota-halal-meat",
     "source_url": "https://hmsusa.org/certified-listing"
   },
   {
     "id": "hms-704",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Valley Meat Packing Corp",
     "address": "2812 Settle Rd, Newark, NY 13811",
     "city": "Newark Valley",
@@ -12466,7 +12423,7 @@
   {
     "id": "hms-703",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Al Noor Halal Poultry",
     "address": "204 20 Street, Brooklyn, NY 11232",
     "city": "Brooklyn",
@@ -12505,7 +12462,7 @@
   {
     "id": "hms-701",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Star Packing",
     "address": "3813 Cote Brilliante Ave, Saint Louis, MO 63113",
     "city": "St. Louis",
@@ -12547,7 +12504,7 @@
   {
     "id": "hms-700",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Capital Meats",
     "address": "9714 CR 272, BERTRAM, TX 78605",
     "city": "Bertram",
@@ -12582,14 +12539,14 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 4:00 PM",
+    "open_status": "Closed now Opens tomorrow at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/capital-meats",
     "source_url": "https://hmsusa.org/certified-listing"
   },
   {
     "id": "hms-699",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Deccan Meats",
     "address": "17690 TX-121, Trenton, TX 75490",
     "city": "Trenton",
@@ -12629,7 +12586,7 @@
   {
     "id": "hms-698",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Harb's Farm Halal Meat Packing",
     "address": "56 Railroad Ave, Stamford, NY 12167",
     "city": "Village of Stamford",
@@ -12665,14 +12622,14 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 6:00 PM",
+    "open_status": "Closed now Opens tomorrow at 7:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/harbs-farm-halal-meat-packing",
     "source_url": "https://hmsusa.org/certified-listing"
   },
   {
     "id": "hms-697",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "LABELLE FARMS INC",
     "address": "504 Stanton Corners Rd, Ferndale, NY 12734",
     "city": "Town of Liberty",
@@ -12712,7 +12669,7 @@
   {
     "id": "hms-696",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Dillsburg Halal Meat",
     "address": "855 Mt Zion Rd, Dillsburg, PA 17019",
     "city": "Warrington Township",
@@ -12747,7 +12704,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 5:00 PM",
+    "open_status": "Closed now Opens tomorrow at 7:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/dillsburg-halal-meat",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -12796,7 +12753,7 @@
   {
     "id": "hms-693",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "St. Helen's Meat Packers (Plant ID 11)",
     "address": "1 Glen Scarlett Rd, Toronto, ON M6N 1P5, Canada",
     "city": "Toronto",
@@ -12828,14 +12785,14 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 5:00 PM",
+    "open_status": "Closed now Opens tomorrow at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/st-helens-meat-packers",
     "source_url": "https://hmsusa.org/certified-listing"
   },
   {
     "id": "hms-692",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Locust Point Farms",
     "address": "430 Locust Point Rd, Elkton, MD 21921",
     "city": "Elkton",
@@ -12867,14 +12824,14 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 5:00 PM",
+    "open_status": "Closed now Opens tomorrow at 7:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/locust-point-farms",
     "source_url": "https://hmsusa.org/certified-listing"
   },
   {
     "id": "hms-691",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Al Meezan Poultry",
     "address": "52 Seafood Lane, Westminster, VT 05158",
     "city": "Westminster",
@@ -12913,7 +12870,7 @@
   {
     "id": "hms-690",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Chickasha Meat Company",
     "address": "2401 County Street 2860, Chickasha, OK 73018",
     "city": "Chickasha",
@@ -12955,7 +12912,7 @@
   {
     "id": "hms-689",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Yaman Halal Meat",
     "address": "6064 West Hwy 56, Ector, TX 75439",
     "city": "Ector",
@@ -12990,14 +12947,14 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 4:00 PM",
+    "open_status": "Closed now Opens tomorrow at 7:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/yaman-halal-meat",
     "source_url": "https://hmsusa.org/certified-listing"
   },
   {
     "id": "hms-688",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Midwest Zabiha Halal",
     "address": "15913 Pleasant Valley Rd, Union, IL 60180",
     "city": "Union",
@@ -13032,14 +12989,14 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 5:00 PM",
+    "open_status": "Closed now Opens tomorrow at 11:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/midwest-zabiha-halal",
     "source_url": "https://hmsusa.org/certified-listing"
   },
   {
     "id": "hms-687",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "US Halal Meat",
     "address": "143 Jim Lamb Rd, Sherman, TX 75090",
     "city": "Trenton",
@@ -13079,7 +13036,7 @@
   {
     "id": "hms-686",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Herscher Al Bawadi Halal Meat Locker",
     "address": "11260 W State Route 115, Herscher, IL 60941",
     "city": "Herscher",
@@ -13114,7 +13071,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 4:00 PM",
+    "open_status": "Closed now Opens tomorrow at 7:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/herscher-al-bawadi-halal-meat-locker",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -13161,7 +13118,7 @@
   {
     "id": "hms-682",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Great Lakes Poultry",
     "address": "5001 US-35, La Porte, IN 46350",
     "city": "Kingsbury",
@@ -13193,14 +13150,14 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 4:00 PM",
+    "open_status": "Closed now Opens tomorrow at 6:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/great-lakes-poultry",
     "source_url": "https://hmsusa.org/certified-listing"
   },
   {
     "id": "hms-681",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Chaudhry Halal Meats",
     "address": "380 Stockyard Rd, Siler City, NC 27344",
     "city": "Staley",
@@ -13280,14 +13237,14 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 4:00 PM",
+    "open_status": "Closed now Opens tomorrow at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/billydoe-meats-plant-46262",
     "source_url": "https://hmsusa.org/certified-listing"
   },
   {
     "id": "hms-679",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "MILLS COUNTY MEAT COMPANY",
     "address": "1119 Parker St, Goldthwaite, TX 76844",
     "city": "Goldthwaite",
@@ -13320,14 +13277,14 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 5:30 PM",
+    "open_status": "Closed now Opens tomorrow at 8:15 AM",
     "detail_url": "https://hmsusa.org/certified-detail/mills-county-meat-company",
     "source_url": "https://hmsusa.org/certified-listing"
   },
   {
     "id": "hms-678",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Halal Meat Slaughterhouse",
     "address": "36117 Rocky River Springs Rd, Norwood, NC 28128",
     "city": "Aquadale",
@@ -13411,7 +13368,7 @@
   {
     "id": "hms-675",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Superior Farms (M-2800)",
     "address": "7390 Rio Dixon Rd, Dixon CA, 95620",
     "city": "Dixon",
@@ -13451,7 +13408,7 @@
   {
     "id": "hms-674",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Superior Farms (M-5883)",
     "address": "4900 Clarkson, Denver, CO 80216",
     "city": "Denver",
@@ -13484,7 +13441,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 2:37 PM",
+    "open_status": "Closed now Opens tomorrow at 12:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/superior-farms-m-5883",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -13532,7 +13489,7 @@
   {
     "id": "hms-672",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Bismillah Halal Live Poultry (NOT VALID FOR WHOLESALE SUPPLY)",
     "address": "37-15 55 St, Woodside, NY 11377",
     "city": "Woodside",
@@ -13571,7 +13528,7 @@
   {
     "id": "hms-671",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Mega Meats and Mega Halal Poultry",
     "address": "5110 US HWY 41 S Jasper Florida 32052",
     "city": "Jasper",
@@ -13607,7 +13564,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 5:00 PM",
+    "open_status": "Closed now Opens tomorrow at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/mega-meats-and-mega-halal-poultry",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -13646,7 +13603,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 4:30 PM",
+    "open_status": "Closed now Opens tomorrow at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/crescent-foods-plant-20214-chicken-breast-breaded-tenders",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -13685,14 +13642,14 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 4:30 PM",
+    "open_status": "Closed now Opens tomorrow at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/crescent-foods-plant-20214-breaded-chicken-nuggets-breast-chunks",
     "source_url": "https://hmsusa.org/certified-listing"
   },
   {
     "id": "hms-666",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Chicago Live Poultry",
     "address": "6421 N Western Ave, Chicago, IL - 60645",
     "city": "Chicago",
@@ -13731,7 +13688,7 @@
   {
     "id": "hms-665",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Harb's Farm",
     "address": "7802 Vienna Rd., Blossvale, NY - 13308",
     "city": "Town of Vienna",
@@ -13773,7 +13730,7 @@
   {
     "id": "hms-664",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Al-Maa'edah Zabiha Halal Chicken",
     "address": "5190 Main Street, South Fallsburg, NY – 12779",
     "city": "South Fallsburg",
@@ -13812,7 +13769,7 @@
   {
     "id": "hms-663",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "S.I.Bukhari / Waqas Muslim",
     "address": "17658 W. Snoqualmie River Road N.E., Duvall, WA 98019",
     "city": "Duvall",
@@ -13853,7 +13810,7 @@
   {
     "id": "hms-662",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Brewer Livestock & Meat",
     "address": "4190 S County Rd. 350 West, North Vernon, IN-47265",
     "city": "North Vernon",
@@ -13887,7 +13844,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 5:00 PM",
+    "open_status": "Closed now Opens tomorrow at 7:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/brewer-livestock-meat",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -14185,7 +14142,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 4:30 PM",
+    "open_status": "Closed now Opens tomorrow at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/crescent-foods-1",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -14227,7 +14184,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 4:30 PM",
+    "open_status": "Closed now Opens tomorrow at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/crescent-food",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -14277,7 +14234,7 @@
   {
     "id": "hms-566",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Mecca Halal Meat INC.",
     "address": "270 Raymond Blvd, Newark, NJ 07105, USA",
     "city": "Newark",
@@ -14312,7 +14269,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 4:30 PM",
+    "open_status": "Closed now Opens tomorrow at 9:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/mecca-halal-meat-inc",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -14353,7 +14310,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 5:00 PM",
+    "open_status": "Closed now Opens tomorrow at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/madina-traders-inc",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -14397,7 +14354,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 5:00 PM",
+    "open_status": "Closed now Opens tomorrow at 9:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/zabiha-halal-meat-processors",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -14481,7 +14438,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 6:00 PM",
+    "open_status": "Closed now Opens tomorrow at 3:30 PM",
     "detail_url": "https://hmsusa.org/certified-detail/halal-n-tayyib-meat-shares",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -14985,7 +14942,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 5:00 PM",
+    "open_status": "Closed now Opens tomorrow at 9:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/king-halal",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -15027,7 +14984,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 12:00 PM",
+    "open_status": "Open now Closes at 9:30 PM",
     "detail_url": "https://hmsusa.org/certified-detail/kababjees-selden",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -16035,7 +15992,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 8:00 PM",
+    "open_status": "Open now Closes at 9:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/byrds-hot-chicken-lombard",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -16156,7 +16113,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Open now Closes at 9:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/fiesta-healthy-mexican-grill-1",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -16709,7 +16666,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:00 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/my-halal-meat",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -17355,7 +17312,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Open now Closes at 9:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/al-noor-meat-and-grocery",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -17484,7 +17441,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens today at 4:30 PM",
+    "open_status": "Open now Closes at 9:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/coconut-hill",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -17570,7 +17527,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 11:59 PM",
+    "open_status": "Open now Closes at 12:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/halal-express-mart",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -18343,7 +18300,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:00 AM",
+    "open_status": "Open now Closes at 10:30 PM",
     "detail_url": "https://hmsusa.org/certified-detail/aladin-halal-meat",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -19754,7 +19711,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 3:00 PM",
+    "open_status": "Closed now Opens tomorrow at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/carnivorehouse",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -20038,7 +19995,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 5:00 PM",
+    "open_status": "Closed now Opens tomorrow at 7:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/new-england-meat-company-21183",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -20086,7 +20043,7 @@
   {
     "id": "hms-303",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Aziz Halal Plants 44947, 21198",
     "address": "151-24 Beaver Road, Jamaica, NY 11433",
     "city": "Jamaica",
@@ -20128,7 +20085,7 @@
   {
     "id": "hms-292",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "PAPINEAU LOCKER INC. (State Plant 130-00157)",
     "address": "105 S EAST AVE, PAPINEAU, IL 60956",
     "city": "Papineau",
@@ -20160,14 +20117,14 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 5:00 PM",
+    "open_status": "Closed now Opens tomorrow at 8:30 AM",
     "detail_url": "https://hmsusa.org/certified-detail/papineau-locker-inc-state-plant-130-00157",
     "source_url": "https://hmsusa.org/certified-listing"
   },
   {
     "id": "hms-291",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Olague Farms Meat Packing Inc. (State Plant 23548)",
     "address": "Illinois",
     "city": "",
@@ -20202,7 +20159,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 5:00 PM",
+    "open_status": "Closed now Opens tomorrow at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/olague-farms-meat-packing-inc-state-plant-23548",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -20283,14 +20240,14 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 4:30 PM",
+    "open_status": "Closed now Opens tomorrow at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/crescent-foods",
     "source_url": "https://hmsusa.org/certified-listing"
   },
   {
     "id": "hms-272",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "AV Farm's Halal Transactions (Plant 44801)",
     "address": "6260 S.Kinsman Road, Kinsman, IL-60437",
     "city": "Argonne",
@@ -20332,7 +20289,7 @@
   {
     "id": "hms-269",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Halal Farms USA Inc. (Plant 20263)",
     "address": "22 West Badger Street, Shannon, IL 61078",
     "city": "Shannon",
@@ -20367,14 +20324,14 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 5:00 PM",
+    "open_status": "Closed now Opens tomorrow at 11:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/halal-farms-usa-inc-plant-20263",
     "source_url": "https://hmsusa.org/certified-listing"
   },
   {
     "id": "hms-266",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Ihsan Farms Hand Zabiha Plant",
     "address": "30931 Park Dr., Princess Anne, MD - 21853",
     "city": "Princess Anne",
@@ -20406,14 +20363,14 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 4:30 PM",
+    "open_status": "Closed now Opens tomorrow at 6:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/ihsan-farms-hand-zabiha-plant",
     "source_url": "https://hmsusa.org/certified-listing"
   },
   {
     "id": "hms-264",
     "certifier": "HMS",
-    "type": "slaughter_house",
+    "type": "slaughterhouse",
     "name": "Badr Halal Meat Plant LLC.",
     "address": "711 East Woodlawn Avenue, Brighton, TN-38011",
     "city": "Brighton",
@@ -20448,7 +20405,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 3:30 PM",
+    "open_status": "Closed now Opens tomorrow at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/badr-halal-meat-plant-llc",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -20579,47 +20536,6 @@
     "hours_raw": "",
     "open_status": "Open now Closes at 12:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/wah-taj",
-    "source_url": "https://hmsusa.org/certified-listing"
-  },
-  {
-    "id": "hms-256",
-    "certifier": "HMS",
-    "type": "restaurant",
-    "name": "Thali Corner",
-    "address": "2350 W. Devon Ave, Chicago, IL 60659",
-    "city": "Chicago",
-    "county": "Cook County",
-    "chapter": "",
-    "state": "IL",
-    "state_name": "Illinois",
-    "country": "United States Of America",
-    "latitude": 41.99782500951191,
-    "longitude": -87.6890921705664,
-    "geocode_source": "",
-    "mappable": true,
-    "phone": "(773) 856-7860",
-    "website": "",
-    "status": "Certified",
-    "status_reason": "",
-    "is_live": true,
-    "expires": "2026-12-31",
-    "products": [
-      "Chicken",
-      "Lamb",
-      "Goat"
-    ],
-    "caveats": [],
-    "certification_scope": [],
-    "other_items": [],
-    "products_raw": "Chicken Lamb Goat",
-    "needs_review": false,
-    "coord_suspect": false,
-    "description": "",
-    "photo_url": "",
-    "hours": {},
-    "hours_raw": "",
-    "open_status": "Open now Closes at 12:00 AM",
-    "detail_url": "https://hmsusa.org/certified-detail/thali-corner",
     "source_url": "https://hmsusa.org/certified-listing"
   },
   {
@@ -21713,7 +21629,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens today at 4:00 PM",
+    "open_status": "Open now Closes at 2:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/delhi-darbar",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -22036,7 +21952,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 9:45 PM",
+    "open_status": "Open now Closes at 8:30 PM",
     "detail_url": "https://hmsusa.org/certified-detail/byrds-hot-chicken-schaumburg",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -22077,7 +21993,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 12:00 PM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/spice-wok",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -22118,7 +22034,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Open now Closes at 9:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/turan-uyghur-kitchen",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -22247,7 +22163,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens Thursday at 2:00 PM",
+    "open_status": "Closed now Opens tomorrow at 2:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/urooj-caterers-and-bbq",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -22290,7 +22206,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 11:00 PM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/labbaik-karahi-restaurant",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -22952,7 +22868,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 4:30 PM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/hadramout-restaurant-bakery",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -23034,7 +22950,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens today at 4:30 PM",
+    "open_status": "Open now Closes at 9:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/coconut-hill-kitchen",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -23241,7 +23157,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 11:59 PM",
+    "open_status": "Open now Closes at 12:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/halal-express-mart-take-out",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -23617,7 +23533,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at Open 24 hours",
+    "open_status": "Open now Open 24 hours",
     "detail_url": "https://hmsusa.org/certified-detail/hyderabad-kitchen",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -24216,7 +24132,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 4:00 PM",
+    "open_status": "Closed now Opens tomorrow at 9:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/vita-vita-international",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -24427,7 +24343,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 12:00 PM",
+    "open_status": "Open now Closes at 9:30 PM",
     "detail_url": "https://hmsusa.org/certified-detail/kababjees",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -24556,7 +24472,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 9:00 AM",
+    "open_status": "Open now Closes at 6:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/anmol-south-asian-kitchen",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -24641,7 +24557,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 5:00 PM",
+    "open_status": "Closed now Opens tomorrow at 11:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/makkah-catering",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -24726,7 +24642,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 2:00 PM",
+    "open_status": "Open now Closes at 7:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/mughal-bakery",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -24769,7 +24685,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 12:30 PM",
+    "open_status": "Open now Closes at 11:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/kabab-king-grill",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -24852,7 +24768,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:00 AM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/sheeba-mandi-house",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -24979,7 +24895,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 1:00 AM",
+    "open_status": "Open now Closes at 2:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/tabaq-restaurant",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -25186,7 +25102,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 4:00 PM",
+    "open_status": "Closed now Opens tomorrow at 11:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/halal-express-cusine",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -25315,7 +25231,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens today at 4:00 PM",
+    "open_status": "Open now Closes at 11:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/bundoo-khan-restaurant",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -25443,7 +25359,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/hyderabad-house",
     "source_url": "https://hmsusa.org/certified-listing"
   },
