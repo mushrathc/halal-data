@@ -1,5 +1,46 @@
 [
   {
+    "id": "hms-3449",
+    "certifier": "HMS",
+    "type": "restaurant",
+    "name": "GYRO KING HALAL",
+    "address": "7705 Westheimer Rd, Houston, TX 77063, USA",
+    "city": "Houston",
+    "county": "Harris County",
+    "chapter": "",
+    "state": "TX",
+    "state_name": "Texas",
+    "country": "United States Of America",
+    "latitude": 29.737176,
+    "longitude": -95.503973,
+    "geocode_source": "",
+    "mappable": true,
+    "phone": "(281) 974-1818",
+    "website": "",
+    "status": "Certified",
+    "status_reason": "",
+    "is_live": true,
+    "expires": "2027-12-31",
+    "products": [
+      "Chicken",
+      "Lamb",
+      "Beef"
+    ],
+    "caveats": [],
+    "certification_scope": [],
+    "other_items": [],
+    "products_raw": "Chicken Lamb Beef",
+    "needs_review": false,
+    "coord_suspect": false,
+    "description": "",
+    "photo_url": "",
+    "hours": {},
+    "hours_raw": "",
+    "open_status": "Open now Closes at 12:00 AM",
+    "detail_url": "https://hmsusa.org/certified-detail/gyro-king-halal",
+    "source_url": "https://hmsusa.org/certified-listing"
+  },
+  {
     "id": "hms-3448",
     "certifier": "HMS",
     "type": "restaurant",
@@ -160,7 +201,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:00 AM",
+    "open_status": "Closed now Opens tomorrow at 9:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/india-market-2",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -240,7 +281,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Open now Closes at 9:30 PM",
     "detail_url": "https://hmsusa.org/certified-detail/halal-eatz-framingham",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -281,7 +322,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 9:00 PM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/ali-baba-kabab",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -322,7 +363,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 9:45 PM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/sagar-chinese-bellerose",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -486,7 +527,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:00 PM",
+    "open_status": "Closed now Opens tomorrow at 10:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/bengal-halal-meat-farm",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -528,7 +569,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:30 PM",
+    "open_status": "Open now Closes at 11:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/sultans-fusion-mandi-more",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -608,7 +649,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 12:00 AM",
+    "open_status": "Open now Closes at 3:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/guac-time-mexican-grill-chicago",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -687,7 +728,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:00 PM",
+    "open_status": "Open now Closes at 12:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/al-manakeesh-lombard",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -808,7 +849,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:00 PM",
+    "open_status": "Open now Closes at 12:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/404-burgers",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -847,7 +888,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 8:00 AM",
+    "open_status": "Closed now Opens Monday at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/gridley-beef",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -929,7 +970,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:00 PM",
+    "open_status": "Open now Closes at 11:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/chicago-pros",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -972,7 +1013,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Closed now Opens tomorrow at 10:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/souq-kitchen",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -1139,7 +1180,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 7:00 AM",
+    "open_status": "Closed now Opens Monday at 7:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/trenton-halal-packing",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -1265,7 +1306,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:00 PM",
+    "open_status": "Open now Closes at 12:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/shawarma-spot",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -1306,7 +1347,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:00 PM",
+    "open_status": "Open now Closes at 11:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/jersey-kabob-platters-grill",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -1554,7 +1595,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:00 PM",
+    "open_status": "Open now Closes at 11:30 PM",
     "detail_url": "https://hmsusa.org/certified-detail/taj-restaurant-and-banquet",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -1594,7 +1635,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 2:00 AM",
+    "open_status": "Open now Closes at 4:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/guacado-mexican-grill",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -1678,7 +1719,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 9:30 PM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/al-maidah-mandi-house-1",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -2007,7 +2048,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 11:00 PM",
+    "open_status": "Open now Closes at 12:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/mochinut-murphy",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -2170,7 +2211,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 12:00 AM",
+    "open_status": "Open now Closes at 1:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/filli-cafe-floral-park",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -2212,7 +2253,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 9:00 PM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/jk-kabab-naperville",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -2252,7 +2293,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 9:00 PM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/khaja-brothers",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -2295,7 +2336,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 9:30 PM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/zaika-restaurant-",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -2375,7 +2416,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 12:30 AM",
+    "open_status": "Open now Closes at 1:30 AM",
     "detail_url": "https://hmsusa.org/certified-detail/jans-shawarma-pizza-and-cafe",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -2459,7 +2500,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/kaizr-indo-mediterranean-grill",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -2539,7 +2580,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 12:00 AM",
+    "open_status": "Open now Closes at 2:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/the-port-of-peri-peri-astoria",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -2580,7 +2621,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:00 PM",
+    "open_status": "Open now Closes at 11:30 PM",
     "detail_url": "https://hmsusa.org/certified-detail/taste-on-fire",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -2623,7 +2664,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:30 PM",
+    "open_status": "Open now Closes at 11:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/cater-corner",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -2663,7 +2704,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 9:00 PM",
+    "open_status": "Open now Closes at 12:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/slaw-burger-plainfield",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -3037,7 +3078,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 9:00 AM",
+    "open_status": "Closed now Opens Monday at 9:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/al-furqan-traders",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -3121,7 +3162,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 9:00 PM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/kabul-house",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -3243,7 +3284,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/chopped-cheese-pizza",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -3325,7 +3366,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 9:30 PM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/wok-flame",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -3615,7 +3656,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 12:00 AM",
+    "open_status": "Open now Closes at 1:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/villa-palermo",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -3864,7 +3905,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 11:00 PM",
+    "open_status": "Open now Closes at 11:45 PM",
     "detail_url": "https://hmsusa.org/certified-detail/olive-garlic-pizzeria",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -3904,7 +3945,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 11:00 PM",
+    "open_status": "Open now Closes at 1:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/cloud-naan",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -3944,7 +3985,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:00 PM",
+    "open_status": "Open now Closes at 12:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/mighty-halal-1",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -4064,7 +4105,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 9:00 PM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/rude-rooster",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -4107,7 +4148,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 8:30 PM",
+    "open_status": "Open now Closes at 9:30 PM",
     "detail_url": "https://hmsusa.org/certified-detail/karachi-restaurant",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -4150,7 +4191,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:00 AM",
+    "open_status": "Open now Closes at 9:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/raja-bazaar-milwaukee",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -4193,7 +4234,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:00 AM",
+    "open_status": "Open now Closes at 9:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/raja-bazaar-brookfield",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -4236,7 +4277,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:30 PM",
+    "open_status": "Open now Closes at 11:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/shahirizada-fresh-meat-market",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -4279,7 +4320,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 3:00 AM",
+    "open_status": "Open now Closes at 4:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/halal-mandi-house",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -4441,7 +4482,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:00 PM",
+    "open_status": "Open now Closes at 11:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/asada-mexican-grill-aurora-naperville",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -4483,7 +4524,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 7:30 AM",
+    "open_status": "Closed now Opens Monday at 7:30 AM",
     "detail_url": "https://hmsusa.org/certified-detail/fres-halal-meat",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -4525,7 +4566,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 9:00 PM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/turan-uyghur-kitchen-katy",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -4567,7 +4608,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/burns-road-foods-1",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -4819,7 +4860,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 8:00 AM",
+    "open_status": "Closed now Opens Monday at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/hni-foods",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -4861,7 +4902,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 8:00 AM",
+    "open_status": "Closed now Opens Monday at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/prairie-meats",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -4981,7 +5022,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 1:00 AM",
+    "open_status": "Open now Closes at 4:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/guacado-mexican-grill-only-this-location",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -5022,7 +5063,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 11:00 PM",
+    "open_status": "Open now Closes at 12:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/urban-crust-pizza-grill",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -5061,7 +5102,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 7:30 AM",
+    "open_status": "Closed now Opens Monday at 7:30 AM",
     "detail_url": "https://hmsusa.org/certified-detail/al-saeed-zabiha-halal-poultry",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -5102,7 +5143,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 7:00 AM",
+    "open_status": "Closed now Opens Monday at 7:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/alif-meat-packing",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -5224,7 +5265,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 12:00 AM",
+    "open_status": "Open now Closes at 2:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/slappin-chick-hicksville",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -5305,7 +5346,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 5:00 PM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/mirchi-boyz",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -5388,7 +5429,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 4:00 PM",
+    "open_status": "Closed now Opens tomorrow at 9:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/hussaini-homestead",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -5428,7 +5469,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 12:00 AM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/bite-burst",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -5513,7 +5554,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:00 PM",
+    "open_status": "Open now Closes at 11:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/sabri-nihari",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -5675,7 +5716,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 11:00 PM",
+    "open_status": "Open now Closes at 12:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/sothern-burn-chicken",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -5716,7 +5757,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:30 PM",
+    "open_status": "Open now Closes at 11:30 PM",
     "detail_url": "https://hmsusa.org/certified-detail/the-port-of-peri-peri-east-rutherford",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -5924,7 +5965,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 11:00 PM",
+    "open_status": "Open now Closes at 12:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/see-outside-holy-burger-southfield",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -6052,7 +6093,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 12:00 AM",
+    "open_status": "Open now Closes at 1:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/filli-cafe",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -6218,7 +6259,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Closed now Opens tomorrow at 12:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/byrds-hot-chicken",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -6303,7 +6344,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 9:30 PM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/al-maidah-mandi-house",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -6386,7 +6427,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 1:00 AM",
+    "open_status": "Open now Closes at 2:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/sheikhs-n-burgers-jericho",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -6468,7 +6509,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Open now Closes at 9:30 PM",
     "detail_url": "https://hmsusa.org/certified-detail/halal-eatz-revere",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -6508,7 +6549,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 11:00 PM",
+    "open_status": "Open now Closes at 12:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/byrds-hot-chicken-libertyville",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -6590,7 +6631,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 8:30 PM",
+    "open_status": "Open now Closes at 9:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/peshawar-restaurant",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -6631,7 +6672,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 2:30 AM",
+    "open_status": "Open now Closes at 3:30 AM",
     "detail_url": "https://hmsusa.org/certified-detail/busn-halal-from-the-streets-of-nyc",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -6714,7 +6755,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:00 PM",
+    "open_status": "Open now Closes at 11:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/chick-n-kick",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -6835,7 +6876,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:00 PM",
+    "open_status": "Open now Closes at 11:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/jk-kabab-express-niles",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -6919,7 +6960,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 12:00 AM",
+    "open_status": "Open now Closes at 1:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/fibis",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -6961,7 +7002,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 9:00 PM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/kebab-uncle-plano",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -7046,7 +7087,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 9:00 PM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/kebab-uncle-",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -7088,7 +7129,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 9:30 PM",
+    "open_status": "Open now Closes at 11:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/bbqland-restaurant-",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -7334,7 +7375,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 12:00 AM",
+    "open_status": "Open now Closes at 2:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/nyc-halal-eats-warren",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -7415,7 +7456,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 3:00 AM",
+    "open_status": "Open now Closes at 4:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/holy-burger-dallas",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -7495,7 +7536,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 11:00 PM",
+    "open_status": "Open now Closes at 12:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/al-mawa-eats",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -7534,7 +7575,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 11:00 PM",
+    "open_status": "Open now Closes at 12:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/melted-bites",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -7576,7 +7617,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 1:00 AM",
+    "open_status": "Open now Closes at 4:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/flamin-bites",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -7657,7 +7698,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 9:00 PM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/drippin-bites",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -7741,7 +7782,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 11:00 PM",
+    "open_status": "Open now Closes at 1:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/deccani-zaiqah",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -7783,7 +7824,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 9:00 PM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/pita-kabobz",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -7866,7 +7907,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 11:00 PM",
+    "open_status": "Open now Closes at 12:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/saffron-restaurant",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -7991,7 +8032,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens Saturday at 12:00 PM",
+    "open_status": "Closed now Opens tomorrow at 12:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/prime-distribution",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -8155,7 +8196,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 1:00 AM",
+    "open_status": "Open now Closes at 2:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/nyc-halal-eats-niles",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -8241,7 +8282,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 9:00 PM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/jbeez",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -8282,7 +8323,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 12:00 AM",
+    "open_status": "Open now Closes at 1:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/ace-shawarma-burgers",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -8362,7 +8403,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 11:00 PM",
+    "open_status": "Open now Closes at 12:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/slaw-burger-1",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -8485,7 +8526,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 12:30",
+    "open_status": "Open now Closes at 9:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/zeenat-by-mariam-aslam-2",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -8988,7 +9029,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:00 PM",
+    "open_status": "Open now Closes at 11:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/marias-halal-pizzeria-1",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -9029,7 +9070,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:00 PM",
+    "open_status": "Open now Closes at 11:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/marias-halal-pizzeria",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -9072,7 +9113,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 2:00 PM",
+    "open_status": "Closed now Opens tomorrow at 11:30 AM",
     "detail_url": "https://hmsusa.org/certified-detail/halalicious-foods-",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -9496,7 +9537,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 11:00 PM",
+    "open_status": "Open now Closes at 12:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/hello-shawarma-bolingbrook",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -9535,7 +9576,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 8:00 AM",
+    "open_status": "Closed now Opens Monday at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/crescent-food-",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -9574,7 +9615,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 8:00 AM",
+    "open_status": "Closed now Opens Monday at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/crescent-foods-",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -9700,7 +9741,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 12:00 AM",
+    "open_status": "Open now Closes at 1:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/sheikhs-n-burgers-1",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -9741,7 +9782,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Open now Closes at 9:30 PM",
     "detail_url": "https://hmsusa.org/certified-detail/halal-eatz-1",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -9824,7 +9865,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/barbq-nite",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -9945,7 +9986,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 1:00 AM",
+    "open_status": "Open now Closes at 2:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/holy-cow-astoria",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -9985,7 +10026,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 11:00 PM",
+    "open_status": "Open now Closes at 12:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/love-me-mochi-name-changed",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -10110,7 +10151,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:00 PM",
+    "open_status": "Open now Closes at 12:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/slaw-burger",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -10191,7 +10232,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 11:00 PM",
+    "open_status": "Open now Closes at 12:30 AM",
     "detail_url": "https://hmsusa.org/certified-detail/nyc-halal-eats-3",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -10274,7 +10315,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 7:00 AM",
+    "open_status": "Closed now Opens tomorrow at 9:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/chawdhury-farm-meat-processing",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -10358,7 +10399,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 11:00 PM",
+    "open_status": "Open now Closes at 12:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/imperial-biryani",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -10439,7 +10480,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:00 PM",
+    "open_status": "Open now Closes at 11:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/fyve-bros",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -10605,7 +10646,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 9:00 PM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/browns-chicken-only-this-location",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -11138,7 +11179,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:00 PM",
+    "open_status": "Open now Closes at 10:30 PM",
     "detail_url": "https://hmsusa.org/certified-detail/dosa-and-biryani-house",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -11178,7 +11219,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Open now Closes at 9:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/firin-bakery",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -11346,7 +11387,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens Saturday at 9:00 AM",
+    "open_status": "Closed now Opens tomorrow at 9:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/ali-traders-inc",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -11385,7 +11426,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Closed now Opens tomorrow at 9:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/taqwa-farms",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -11587,7 +11628,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 11:00 PM",
+    "open_status": "Open now Closes at 12:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/hitit-burger",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -11629,7 +11670,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 9:30 PM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/al-maidah-indian-restaurant",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -11715,7 +11756,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 3:00 AM",
+    "open_status": "Open now Closes at 4:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/halal-food-studio",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -11756,7 +11797,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:00 PM",
+    "open_status": "Open now Closes at 11:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/marias-halal-pizzeria-2",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -11881,7 +11922,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 9:00 AM",
+    "open_status": "Closed now Opens Monday at 12:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/we-got-meat-farms",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -11920,7 +11961,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 8:00 AM",
+    "open_status": "Closed now Opens Monday at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/true-north-foods",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -11962,7 +12003,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 7:30 AM",
+    "open_status": "Closed now Opens Monday at 7:30 AM",
     "detail_url": "https://hmsusa.org/certified-detail/buckeye-butcher",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -12004,7 +12045,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 9:00 AM",
+    "open_status": "Closed now Opens Monday at 9:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/creek-ranch",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -12046,7 +12087,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 6:00 AM",
+    "open_status": "Closed now Opens Monday at 6:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/najaf-halal-meat-company",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -12087,7 +12128,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 8:00 AM",
+    "open_status": "Closed now Opens tomorrow at 10:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/legacy-agricultural-farms",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -12295,7 +12336,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 8:00 AM",
+    "open_status": "Closed now Opens Monday at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/montpack-abbaitor-saint-germain",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -12459,7 +12500,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 7:30 AM",
+    "open_status": "Closed now Opens Monday at 7:30 AM",
     "detail_url": "https://hmsusa.org/certified-detail/minnesota-halal-meat",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -12501,7 +12542,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 7:00 AM",
+    "open_status": "Closed now Opens Monday at 7:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/valley-meat-packing-corp",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -12624,7 +12665,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 8:00 AM",
+    "open_status": "Closed now Opens Monday at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/capital-meats",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -12664,7 +12705,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens Saturday at 10:00 AM",
+    "open_status": "Closed now Opens tomorrow at 10:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/deccan-meats",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -12789,7 +12830,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 7:00 AM",
+    "open_status": "Closed now Opens tomorrow at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/dillsburg-halal-meat",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -12870,7 +12911,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 8:00 AM",
+    "open_status": "Closed now Opens Monday at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/st-helens-meat-packers",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -12948,7 +12989,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 8:00 AM",
+    "open_status": "Closed now Opens Monday at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/al-meezan-poultry",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -13074,7 +13115,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Closed now Opens tomorrow at 9:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/midwest-zabiha-halal",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -13156,7 +13197,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 7:00 AM",
+    "open_status": "Closed now Opens tomorrow at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/herscher-al-bawadi-halal-meat-locker",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -13235,7 +13276,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 6:00 AM",
+    "open_status": "Closed now Opens Monday at 6:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/great-lakes-poultry",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -13279,7 +13320,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 7:00 AM",
+    "open_status": "Closed now Opens tomorrow at 9:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/chaudhry-halal-meats",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -13322,7 +13363,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 8:00 AM",
+    "open_status": "Closed now Opens Monday at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/billydoe-meats-plant-46262",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -13362,7 +13403,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 8:15 AM",
+    "open_status": "Closed now Opens Monday at 8:15 AM",
     "detail_url": "https://hmsusa.org/certified-detail/mills-county-meat-company",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -13404,7 +13445,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 7:00 AM",
+    "open_status": "Closed now Opens Monday at 7:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/halal-meat-slaughterhouse",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -13526,7 +13567,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 12:00 PM",
+    "open_status": "Closed now Opens Sunday at Open 24 hours",
     "detail_url": "https://hmsusa.org/certified-detail/superior-farms-m-5883",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -13649,7 +13690,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 8:00 AM",
+    "open_status": "Closed now Opens Monday at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/mega-meats-and-mega-halal-poultry",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -13688,7 +13729,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 8:00 AM",
+    "open_status": "Closed now Opens Monday at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/crescent-foods-plant-20214-chicken-breast-breaded-tenders",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -13727,7 +13768,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 8:00 AM",
+    "open_status": "Closed now Opens Monday at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/crescent-foods-plant-20214-breaded-chicken-nuggets-breast-chunks",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -14227,7 +14268,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 8:00 AM",
+    "open_status": "Closed now Opens Monday at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/crescent-foods-1",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -14269,7 +14310,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 8:00 AM",
+    "open_status": "Closed now Opens Monday at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/crescent-food",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -14395,7 +14436,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 8:00 AM",
+    "open_status": "Closed now Opens Monday at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/madina-traders-inc",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -14439,7 +14480,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 9:00 AM",
+    "open_status": "Closed now Opens Monday at 9:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/zabiha-halal-meat-processors",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -14480,7 +14521,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 9:30 PM",
+    "open_status": "Open now Closes at 10:30 PM",
     "detail_url": "https://hmsusa.org/certified-detail/khorasan-kabab",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -14523,7 +14564,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 3:30 PM",
+    "open_status": "Closed now Opens tomorrow at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/halal-n-tayyib-meat-shares",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -14565,7 +14606,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 9:00 PM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/turan-uyghur-kitchen-houston",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -14645,7 +14686,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 9:00 PM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/sweet-reserve-cafe-bakery-skokie",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -14984,7 +15025,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 9:00 AM",
+    "open_status": "Closed now Opens Monday at 9:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/al-forqan",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -15027,7 +15068,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 9:00 AM",
+    "open_status": "Closed now Opens Monday at 9:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/king-halal",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -15069,7 +15110,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 9:30 PM",
+    "open_status": "Open now Closes at 10:30 PM",
     "detail_url": "https://hmsusa.org/certified-detail/kababjees-selden",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -15109,7 +15150,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:00 PM",
+    "open_status": "Open now Closes at 12:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/holy-buckets-lombard",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -15150,7 +15191,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 12:00 AM",
+    "open_status": "Open now Closes at 1:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/halal-bros-kabab-grill",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -15274,7 +15315,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 12:00 AM",
+    "open_status": "Open now Closes at 2:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/masala-magic",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -15613,7 +15654,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Open 24 hours",
+    "open_status": "Open now Closes at 12:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/mannan-halal-supermarket-1",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -15693,7 +15734,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 9:30 PM",
+    "open_status": "Open now Closes at 11:30 PM",
     "detail_url": "https://hmsusa.org/certified-detail/holy-buckets-1",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -15779,7 +15820,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 2:00 AM",
+    "open_status": "Open now Closes at 4:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/hyderabad-house-devon",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -15909,7 +15950,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:00 PM",
+    "open_status": "Open now Closes at 11:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/kolachi-kitchen",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -16077,7 +16118,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 9:00 PM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/byrds-hot-chicken-lombard",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -16198,7 +16239,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/fiesta-healthy-mexican-grill-1",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -16239,7 +16280,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 12:00 AM",
+    "open_status": "Open now Closes at 1:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/nyc-halal-eats-1",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -16751,7 +16792,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:00 AM",
+    "open_status": "Open now Closes at 9:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/my-halal-meat",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -19454,7 +19495,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Closed now Opens tomorrow at 11:30 AM",
     "detail_url": "https://hmsusa.org/certified-detail/ruby-indo-pak-grocery-inc",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -19796,7 +19837,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 8:00 AM",
+    "open_status": "Closed now Opens Monday at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/carnivorehouse",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -19959,7 +20000,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 8:00 AM",
+    "open_status": "Closed now Opens Monday at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/westminster-meat-packing-inc",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -20244,7 +20285,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 8:00 AM",
+    "open_status": "Closed now Opens tomorrow at 9:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/olague-farms-meat-packing-inc-state-plant-23548",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -20325,7 +20366,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 8:00 AM",
+    "open_status": "Closed now Opens Monday at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/crescent-foods",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -20409,7 +20450,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Closed now Opens tomorrow at 9:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/halal-farms-usa-inc-plant-20263",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -20490,7 +20531,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 8:00 AM",
+    "open_status": "Closed now Opens Monday at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/badr-halal-meat-plant-llc",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -20659,7 +20700,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 9:00 PM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/burger-moovment",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -21336,7 +21377,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 2:00 AM",
+    "open_status": "Open now Closes at 4:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/khanums-kitchen",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -21377,7 +21418,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 2:00 PM",
+    "open_status": "Open now Closes at 9:30 PM",
     "detail_url": "https://hmsusa.org/certified-detail/burgery",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -21419,7 +21460,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 3:00 AM",
+    "open_status": "Open now Closes at 4:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/holy-cow-mount-vernon",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -21587,7 +21628,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 1:00 AM",
+    "open_status": "Open now Closes at 3:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/holy-cow-hicksville",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -21629,7 +21670,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:00 PM",
+    "open_status": "Open now Closes at 11:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/sumaq-mediterranean-grill",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -21833,7 +21874,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 1:00 AM",
+    "open_status": "Open now Closes at 3:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/byrds-hot-chicken-chicago",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -21915,7 +21956,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:00 PM",
+    "open_status": "Open now Closes at 11:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/hangry-joes-hot-chicken",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -22037,7 +22078,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 9:45 PM",
+    "open_status": "Open now Closes at 9:30 PM",
     "detail_url": "https://hmsusa.org/certified-detail/byrds-hot-chicken-schaumburg",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -22119,7 +22160,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 9:00 PM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/turan-uyghur-kitchen",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -22248,7 +22289,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 2:00 PM",
+    "open_status": "Open now Closes at 9:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/urooj-caterers-and-bbq",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -22374,7 +22415,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 11:00 PM",
+    "open_status": "Open now Closes at 12:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/deccan-grill-irving",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -22417,7 +22458,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:00 PM",
+    "open_status": "Open now Closes at 11:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/tandoori-al-badia",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -22670,7 +22711,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 9:30 PM",
+    "open_status": "Open now Closes at 10:30 PM",
     "detail_url": "https://hmsusa.org/certified-detail/ali-nihari",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -22709,7 +22750,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 9:00 PM",
+    "open_status": "Open now Closes at 11:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/byrds-hot-chicken-schereville",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -22752,7 +22793,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:00 PM",
+    "open_status": "Open now Closes at 11:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/omg-nafisas-kitchen",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -22792,7 +22833,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 12:00 AM",
+    "open_status": "Open now Closes at 1:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/student-burger",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -22831,7 +22872,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:00 PM",
+    "open_status": "Open now Closes at 11:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/fiery-hot-nashville-chicken",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -22872,7 +22913,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 9:00 PM",
+    "open_status": "Open now Closes at 10:30 PM",
     "detail_url": "https://hmsusa.org/certified-detail/la-charanga-mexican-halal",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -22912,7 +22953,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:00 PM",
+    "open_status": "Open now Closes at 11:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/sweet-reserve-bakery",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -23116,7 +23157,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 9:00 PM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/crescent-moon",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -23157,7 +23198,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 1:00 AM",
+    "open_status": "Open now Closes at 2:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/al-safa-restaurant",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -23199,7 +23240,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/mazadar-mediterranean-kitchen",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -23239,7 +23280,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 11:00 PM",
+    "open_status": "Open now Closes at 12:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/flame-on-peri-peri-grill",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -23325,7 +23366,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 11:30 PM",
+    "open_status": "Open now Closes at 12:30 AM",
     "detail_url": "https://hmsusa.org/certified-detail/bbq-king-express-pizzeria",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -23364,7 +23405,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 9:30 PM",
+    "open_status": "Open now Closes at 11:30 PM",
     "detail_url": "https://hmsusa.org/certified-detail/holy-buckets",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -23406,7 +23447,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:30 PM",
+    "open_status": "Open now Closes at 11:30 PM",
     "detail_url": "https://hmsusa.org/certified-detail/hyderabad-house-jc",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -23489,7 +23530,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:30 PM",
+    "open_status": "Open now Closes at 11:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/fahrenheit",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -23574,7 +23615,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 2:00 AM",
+    "open_status": "Open now Closes at 3:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/new-zaiqa",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -23784,7 +23825,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:00 PM",
+    "open_status": "Open now Closes at 10:45 PM",
     "detail_url": "https://hmsusa.org/certified-detail/pita-hummus",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -23826,7 +23867,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:00 PM",
+    "open_status": "Open now Closes at 11:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/fire-stone-grill-pizza",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -23998,7 +24039,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 11:00 PM",
+    "open_status": "Open now Closes at 12:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/halal-eatz",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -24040,7 +24081,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 2:00 AM",
+    "open_status": "Open now Closes at 3:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/pariwaar-delights",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -24083,7 +24124,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 11:00 PM",
+    "open_status": "Open now Closes at 12:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/samosa-paradise",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -24124,7 +24165,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:00 PM",
+    "open_status": "Open now Closes at 11:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/taj-grill-gyro",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -24344,7 +24385,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:00 PM",
+    "open_status": "Open now Closes at 10:30 PM",
     "detail_url": "https://hmsusa.org/certified-detail/hussain-catering",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -24468,7 +24509,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 9:30 PM",
+    "open_status": "Open now Closes at 10:30 PM",
     "detail_url": "https://hmsusa.org/certified-detail/kababjees",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -24554,7 +24595,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:00 PM",
+    "open_status": "Open now Closes at 11:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/bundoo-khan-express",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -24725,7 +24766,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:30 PM",
+    "open_status": "Open now Closes at 12:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/centro-burgers-and-shakes",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -24767,7 +24808,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 2:30 PM",
+    "open_status": "Closed now Opens tomorrow at 2:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/mughal-bakery",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -24810,7 +24851,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 11:00 PM",
+    "open_status": "Open now Closes at 1:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/kabab-king-grill",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -24852,7 +24893,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:00 PM",
+    "open_status": "Open now Closes at 11:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/serena-restaurant",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -25020,7 +25061,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 2:00 AM",
+    "open_status": "Open now Closes at 3:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/tabaq-restaurant",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -25060,7 +25101,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 1:00 AM",
+    "open_status": "Open now Closes at 3:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/the-halal-burger",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -25185,7 +25226,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:30 PM",
+    "open_status": "Open now Closes at 11:30 PM",
     "detail_url": "https://hmsusa.org/certified-detail/addys-bbq",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -25270,7 +25311,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 2:00 PM",
+    "open_status": "Closed now Opens tomorrow at 10:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/ajwaah-sweets",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -28140,23 +28181,23 @@
     "source_url": "https://www.hfsaa.org/bayarea"
   },
   {
-    "id": "hfsaa-r-1e34e3e5c9",
+    "id": "hfsaa-r-4b9ab243f2",
     "certifier": "HFSAA",
     "type": "restaurant",
     "name": "Bumper 2 Burger",
-    "address": "9390 Ballard Rd, Des Plaines, IL 60016",
-    "city": "Des Plaines",
+    "address": "715 S Main St, Lombard, IL 60148",
+    "city": "Lombard",
     "county": "",
     "chapter": "Chicago",
     "state": "IL",
     "state_name": "Illinois",
     "country": "United States Of America",
-    "latitude": 42.0437325,
-    "longitude": -87.8592914,
+    "latitude": 41.8723424,
+    "longitude": -88.0176984,
     "geocode_source": "",
     "mappable": true,
-    "phone": "(224) 443-4391",
-    "website": "http://www.bumper2burger.com/",
+    "phone": "(630) 613-8911",
+    "website": "https://bumper2burger.com/",
     "status": "Certified",
     "status_reason": "",
     "is_live": true,
@@ -28300,23 +28341,23 @@
     "source_url": "https://www.hfsaa.org/chicago"
   },
   {
-    "id": "hfsaa-r-4b9ab243f2",
+    "id": "hfsaa-r-1e34e3e5c9",
     "certifier": "HFSAA",
     "type": "restaurant",
     "name": "Bumper 2 Burger",
-    "address": "715 S Main St, Lombard, IL 60148",
-    "city": "Lombard",
+    "address": "9390 Ballard Rd, Des Plaines, IL 60016",
+    "city": "Des Plaines",
     "county": "",
     "chapter": "Chicago",
     "state": "IL",
     "state_name": "Illinois",
     "country": "United States Of America",
-    "latitude": 41.8723424,
-    "longitude": -88.0176984,
+    "latitude": 42.0437325,
+    "longitude": -87.8592914,
     "geocode_source": "",
     "mappable": true,
-    "phone": "(630) 613-8911",
-    "website": "https://bumper2burger.com/",
+    "phone": "(224) 443-4391",
+    "website": "http://www.bumper2burger.com/",
     "status": "Certified",
     "status_reason": "",
     "is_live": true,
@@ -29649,166 +29690,6 @@
     "source_url": "https://www.hfsaa.org/chicago"
   },
   {
-    "id": "hfsaa-r-a52eb7011a",
-    "certifier": "HFSAA",
-    "type": "restaurant",
-    "name": "Chi Tea",
-    "address": "1242 W Boughton Rd, Bolingbrook, IL 60440",
-    "city": "Bolingbrook",
-    "county": "",
-    "chapter": "Chicago",
-    "state": "IL",
-    "state_name": "Illinois",
-    "country": "United States Of America",
-    "latitude": 41.7035521,
-    "longitude": -88.1231119,
-    "geocode_source": "",
-    "mappable": true,
-    "phone": "(630) 233-4879",
-    "website": "https://officialchitea.com/",
-    "status": "Certified",
-    "status_reason": "",
-    "is_live": true,
-    "expires": "",
-    "products": [],
-    "caveats": [],
-    "certification_scope": [],
-    "other_items": [],
-    "products_raw": "",
-    "needs_review": false,
-    "coord_suspect": false,
-    "description": "",
-    "photo_url": "",
-    "hours": {
-      "Monday": [
-        [
-          "11:00",
-          "22:00"
-        ]
-      ],
-      "Tuesday": [
-        [
-          "11:00",
-          "22:00"
-        ]
-      ],
-      "Wednesday": [
-        [
-          "11:00",
-          "22:00"
-        ]
-      ],
-      "Thursday": [
-        [
-          "11:00",
-          "22:00"
-        ]
-      ],
-      "Friday": [
-        [
-          "11:00",
-          "23:00"
-        ]
-      ],
-      "Saturday": [
-        [
-          "11:00",
-          "23:00"
-        ]
-      ],
-      "Sunday": [
-        [
-          "12:00",
-          "22:00"
-        ]
-      ]
-    },
-    "hours_raw": "Monday: 11:00 AM – 10:00 PM\nTuesday: 11:00 AM – 10:00 PM\nWednesday: 11:00 AM – 10:00 PM\nThursday: 11:00 AM – 10:00 PM\nFriday: 11:00 AM – 11:00 PM\nSaturday: 11:00 AM – 11:00 PM\nSunday: 12:00 – 10:00 PM",
-    "open_status": "",
-    "detail_url": "",
-    "source_url": "https://www.hfsaa.org/chicago"
-  },
-  {
-    "id": "hfsaa-r-4f246698a3",
-    "certifier": "HFSAA",
-    "type": "restaurant",
-    "name": "Chi Tea",
-    "address": "7251 South 76th Street, Franklin, WI 53132",
-    "city": "Franklin",
-    "county": "",
-    "chapter": "Milwaukee",
-    "state": "WI",
-    "state_name": "Wisconsin",
-    "country": "United States Of America",
-    "latitude": 42.9135692,
-    "longitude": -88.0111209,
-    "geocode_source": "",
-    "mappable": true,
-    "phone": "(414) 375-7435",
-    "website": "https://officialchitea.com/franklin?utm_source=google",
-    "status": "Certified",
-    "status_reason": "",
-    "is_live": true,
-    "expires": "",
-    "products": [],
-    "caveats": [],
-    "certification_scope": [],
-    "other_items": [],
-    "products_raw": "",
-    "needs_review": false,
-    "coord_suspect": false,
-    "description": "",
-    "photo_url": "https://pmolfcjxryccsisyhhwm.supabase.co/functions/v1/public-storefront-image?type=restaurant&id=e4a81303-84f2-40e6-8fee-f9d415509c11&v=7d6372d0-fe2c-4c15-8424-7c474a2259dd",
-    "hours": {
-      "Monday": [
-        [
-          "11:00",
-          "21:00"
-        ]
-      ],
-      "Tuesday": [
-        [
-          "11:00",
-          "21:00"
-        ]
-      ],
-      "Wednesday": [
-        [
-          "11:00",
-          "21:00"
-        ]
-      ],
-      "Thursday": [
-        [
-          "11:00",
-          "21:00"
-        ]
-      ],
-      "Friday": [
-        [
-          "11:00",
-          "22:00"
-        ]
-      ],
-      "Saturday": [
-        [
-          "12:00",
-          "22:00"
-        ]
-      ],
-      "Sunday": [
-        [
-          "12:00",
-          "21:00"
-        ]
-      ]
-    },
-    "hours_raw": "Monday: 11:00 AM – 9:00 PM\nTuesday: 11:00 AM – 9:00 PM\nWednesday: 11:00 AM – 9:00 PM\nThursday: 11:00 AM – 9:00 PM\nFriday: 11:00 AM – 10:00 PM\nSaturday: 12:00 – 10:00 PM\nSunday: 12:00 – 9:00 PM",
-    "open_status": "",
-    "detail_url": "",
-    "source_url": "https://www.hfsaa.org/milwaukee"
-  },
-  {
     "id": "hfsaa-r-f8053a0d22",
     "certifier": "HFSAA",
     "type": "restaurant",
@@ -29967,6 +29848,166 @@
     "open_status": "",
     "detail_url": "",
     "source_url": "https://www.hfsaa.org/chicago"
+  },
+  {
+    "id": "hfsaa-r-a52eb7011a",
+    "certifier": "HFSAA",
+    "type": "restaurant",
+    "name": "Chi Tea",
+    "address": "1242 W Boughton Rd, Bolingbrook, IL 60440",
+    "city": "Bolingbrook",
+    "county": "",
+    "chapter": "Chicago",
+    "state": "IL",
+    "state_name": "Illinois",
+    "country": "United States Of America",
+    "latitude": 41.7035521,
+    "longitude": -88.1231119,
+    "geocode_source": "",
+    "mappable": true,
+    "phone": "(630) 233-4879",
+    "website": "https://officialchitea.com/",
+    "status": "Certified",
+    "status_reason": "",
+    "is_live": true,
+    "expires": "",
+    "products": [],
+    "caveats": [],
+    "certification_scope": [],
+    "other_items": [],
+    "products_raw": "",
+    "needs_review": false,
+    "coord_suspect": false,
+    "description": "",
+    "photo_url": "",
+    "hours": {
+      "Monday": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "Tuesday": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "Wednesday": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "Thursday": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "Friday": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "Saturday": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "Sunday": [
+        [
+          "12:00",
+          "22:00"
+        ]
+      ]
+    },
+    "hours_raw": "Monday: 11:00 AM – 10:00 PM\nTuesday: 11:00 AM – 10:00 PM\nWednesday: 11:00 AM – 10:00 PM\nThursday: 11:00 AM – 10:00 PM\nFriday: 11:00 AM – 11:00 PM\nSaturday: 11:00 AM – 11:00 PM\nSunday: 12:00 – 10:00 PM",
+    "open_status": "",
+    "detail_url": "",
+    "source_url": "https://www.hfsaa.org/chicago"
+  },
+  {
+    "id": "hfsaa-r-4f246698a3",
+    "certifier": "HFSAA",
+    "type": "restaurant",
+    "name": "Chi Tea",
+    "address": "7251 South 76th Street, Franklin, WI 53132",
+    "city": "Franklin",
+    "county": "",
+    "chapter": "Milwaukee",
+    "state": "WI",
+    "state_name": "Wisconsin",
+    "country": "United States Of America",
+    "latitude": 42.9135692,
+    "longitude": -88.0111209,
+    "geocode_source": "",
+    "mappable": true,
+    "phone": "(414) 375-7435",
+    "website": "https://officialchitea.com/franklin?utm_source=google",
+    "status": "Certified",
+    "status_reason": "",
+    "is_live": true,
+    "expires": "",
+    "products": [],
+    "caveats": [],
+    "certification_scope": [],
+    "other_items": [],
+    "products_raw": "",
+    "needs_review": false,
+    "coord_suspect": false,
+    "description": "",
+    "photo_url": "https://pmolfcjxryccsisyhhwm.supabase.co/functions/v1/public-storefront-image?type=restaurant&id=e4a81303-84f2-40e6-8fee-f9d415509c11&v=7d6372d0-fe2c-4c15-8424-7c474a2259dd",
+    "hours": {
+      "Monday": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "Tuesday": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "Wednesday": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "Thursday": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "Friday": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "Saturday": [
+        [
+          "12:00",
+          "22:00"
+        ]
+      ],
+      "Sunday": [
+        [
+          "12:00",
+          "21:00"
+        ]
+      ]
+    },
+    "hours_raw": "Monday: 11:00 AM – 9:00 PM\nTuesday: 11:00 AM – 9:00 PM\nWednesday: 11:00 AM – 9:00 PM\nThursday: 11:00 AM – 9:00 PM\nFriday: 11:00 AM – 10:00 PM\nSaturday: 12:00 – 10:00 PM\nSunday: 12:00 – 9:00 PM",
+    "open_status": "",
+    "detail_url": "",
+    "source_url": "https://www.hfsaa.org/milwaukee"
   },
   {
     "id": "hfsaa-r-026d7d1921",
@@ -31963,22 +32004,22 @@
     "source_url": "https://www.hfsaa.org/bayarea"
   },
   {
-    "id": "hfsaa-r-a6c11ba42e",
+    "id": "hfsaa-r-9d557bf8ae",
     "certifier": "HFSAA",
     "type": "restaurant",
     "name": "Falafel Corner",
-    "address": "7897 Walerga Rd., Antelope, CA 95843",
-    "city": "Antelope",
+    "address": "2432 W Kettleman Ln, Lodi, CA 95240",
+    "city": "Lodi",
     "county": "",
     "chapter": "Sacramento",
     "state": "CA",
     "state_name": "California",
     "country": "United States Of America",
-    "latitude": 38.7114123,
-    "longitude": -121.3659883,
+    "latitude": 38.1140166,
+    "longitude": -121.3059564,
     "geocode_source": "",
     "mappable": true,
-    "phone": "(916) 560-9171",
+    "phone": "(209) 400-7570",
     "website": "https://fcorner.com/",
     "status": "Certified",
     "status_reason": "",
@@ -31997,30 +32038,30 @@
       "Monday": [
         [
           "11:00",
-          "22:00"
+          "21:00"
         ]
       ],
       "Tuesday": [
         [
           "11:00",
-          "22:00"
+          "21:00"
         ]
       ],
       "Wednesday": [
         [
           "11:00",
-          "22:00"
+          "21:00"
         ]
       ],
       "Thursday": [
         [
           "11:00",
-          "22:00"
+          "21:00"
         ]
       ],
       "Friday": [
         [
-          "15:00",
+          "11:00",
           "22:00"
         ]
       ],
@@ -32037,152 +32078,7 @@
         ]
       ]
     },
-    "hours_raw": "Monday: 11:00 AM – 10:00 PM\nTuesday: 11:00 AM – 10:00 PM\nWednesday: 11:00 AM – 10:00 PM\nThursday: 11:00 AM – 10:00 PM\nFriday: 3:00 – 10:00 PM\nSaturday: 11:00 AM – 10:00 PM\nSunday: 11:00 AM – 10:00 PM",
-    "open_status": "",
-    "detail_url": "",
-    "source_url": "https://www.hfsaa.org/sacramento"
-  },
-  {
-    "id": "hfsaa-r-987f626c34",
-    "certifier": "HFSAA",
-    "type": "restaurant",
-    "name": "Falafel Corner",
-    "address": "4001 Freeport Blvd., Sacramento, CA 95822",
-    "city": "Sacramento",
-    "county": "",
-    "chapter": "Sacramento",
-    "state": "CA",
-    "state_name": "California",
-    "country": "United States Of America",
-    "latitude": 38.5378118,
-    "longitude": -121.4923366,
-    "geocode_source": "",
-    "mappable": true,
-    "phone": "(916) 840-5128",
-    "website": "https://fcorner.com/",
-    "status": "Certified",
-    "status_reason": "",
-    "is_live": true,
-    "expires": "",
-    "products": [],
-    "caveats": [],
-    "certification_scope": [],
-    "other_items": [],
-    "products_raw": "",
-    "needs_review": false,
-    "coord_suspect": false,
-    "description": "",
-    "photo_url": "",
-    "hours": {
-      "Monday": [
-        [
-          "10:30",
-          "20:00"
-        ]
-      ],
-      "Tuesday": [
-        [
-          "10:30",
-          "20:00"
-        ]
-      ],
-      "Wednesday": [
-        [
-          "10:30",
-          "20:00"
-        ]
-      ],
-      "Thursday": [
-        [
-          "10:30",
-          "20:00"
-        ]
-      ],
-      "Friday": [
-        [
-          "10:30",
-          "20:30"
-        ]
-      ],
-      "Saturday": [],
-      "Sunday": []
-    },
-    "hours_raw": "Monday: 10:30 AM – 8:00 PM\nTuesday: 10:30 AM – 8:00 PM\nWednesday: 10:30 AM – 8:00 PM\nThursday: 10:30 AM – 8:00 PM\nFriday: 10:30 AM – 8:30 PM\nSaturday: Closed\nSunday: Closed",
-    "open_status": "",
-    "detail_url": "",
-    "source_url": "https://www.hfsaa.org/sacramento"
-  },
-  {
-    "id": "hfsaa-r-649d11e754",
-    "certifier": "HFSAA",
-    "type": "restaurant",
-    "name": "Falafel Corner",
-    "address": "4060 Douglas Blvd #105, Granite Bay, CA 95746",
-    "city": "Granite Bay",
-    "county": "",
-    "chapter": "Sacramento",
-    "state": "CA",
-    "state_name": "California",
-    "country": "United States Of America",
-    "latitude": 38.7423702,
-    "longitude": -121.2248969,
-    "geocode_source": "",
-    "mappable": true,
-    "phone": "(916) 872-1727",
-    "website": "https://fcorner.com/",
-    "status": "Certified",
-    "status_reason": "",
-    "is_live": true,
-    "expires": "",
-    "products": [],
-    "caveats": [],
-    "certification_scope": [],
-    "other_items": [],
-    "products_raw": "",
-    "needs_review": false,
-    "coord_suspect": false,
-    "description": "",
-    "photo_url": "",
-    "hours": {
-      "Monday": [
-        [
-          "11:00",
-          "20:00"
-        ]
-      ],
-      "Tuesday": [
-        [
-          "11:00",
-          "20:00"
-        ]
-      ],
-      "Wednesday": [
-        [
-          "11:00",
-          "20:00"
-        ]
-      ],
-      "Thursday": [
-        [
-          "11:00",
-          "20:00"
-        ]
-      ],
-      "Friday": [
-        [
-          "11:00",
-          "20:00"
-        ]
-      ],
-      "Saturday": [
-        [
-          "11:00",
-          "20:00"
-        ]
-      ],
-      "Sunday": []
-    },
-    "hours_raw": "Monday: 11:00 AM – 8:00 PM\nTuesday: 11:00 AM – 8:00 PM\nWednesday: 11:00 AM – 8:00 PM\nThursday: 11:00 AM – 8:00 PM\nFriday: 11:00 AM – 8:00 PM\nSaturday: 11:00 AM – 8:00 PM\nSunday: Closed",
+    "hours_raw": "Monday: 11:00 AM – 9:00 PM\nTuesday: 11:00 AM – 9:00 PM\nWednesday: 11:00 AM – 9:00 PM\nThursday: 11:00 AM – 9:00 PM\nFriday: 11:00 AM – 10:00 PM\nSaturday: 11:00 AM – 10:00 PM\nSunday: 11:00 AM – 10:00 PM",
     "open_status": "",
     "detail_url": "",
     "source_url": "https://www.hfsaa.org/sacramento"
@@ -32436,22 +32332,22 @@
     "source_url": "https://www.hfsaa.org/sacramento"
   },
   {
-    "id": "hfsaa-r-9d557bf8ae",
+    "id": "hfsaa-r-649d11e754",
     "certifier": "HFSAA",
     "type": "restaurant",
     "name": "Falafel Corner",
-    "address": "2432 W Kettleman Ln, Lodi, CA 95240",
-    "city": "Lodi",
+    "address": "4060 Douglas Blvd #105, Granite Bay, CA 95746",
+    "city": "Granite Bay",
     "county": "",
     "chapter": "Sacramento",
     "state": "CA",
     "state_name": "California",
     "country": "United States Of America",
-    "latitude": 38.1140166,
-    "longitude": -121.3059564,
+    "latitude": 38.7423702,
+    "longitude": -121.2248969,
     "geocode_source": "",
     "mappable": true,
-    "phone": "(209) 400-7570",
+    "phone": "(916) 872-1727",
     "website": "https://fcorner.com/",
     "status": "Certified",
     "status_reason": "",
@@ -32470,30 +32366,105 @@
       "Monday": [
         [
           "11:00",
-          "21:00"
+          "20:00"
         ]
       ],
       "Tuesday": [
         [
           "11:00",
-          "21:00"
+          "20:00"
         ]
       ],
       "Wednesday": [
         [
           "11:00",
-          "21:00"
+          "20:00"
         ]
       ],
       "Thursday": [
         [
           "11:00",
-          "21:00"
+          "20:00"
         ]
       ],
       "Friday": [
         [
           "11:00",
+          "20:00"
+        ]
+      ],
+      "Saturday": [
+        [
+          "11:00",
+          "20:00"
+        ]
+      ],
+      "Sunday": []
+    },
+    "hours_raw": "Monday: 11:00 AM – 8:00 PM\nTuesday: 11:00 AM – 8:00 PM\nWednesday: 11:00 AM – 8:00 PM\nThursday: 11:00 AM – 8:00 PM\nFriday: 11:00 AM – 8:00 PM\nSaturday: 11:00 AM – 8:00 PM\nSunday: Closed",
+    "open_status": "",
+    "detail_url": "",
+    "source_url": "https://www.hfsaa.org/sacramento"
+  },
+  {
+    "id": "hfsaa-r-a6c11ba42e",
+    "certifier": "HFSAA",
+    "type": "restaurant",
+    "name": "Falafel Corner",
+    "address": "7897 Walerga Rd., Antelope, CA 95843",
+    "city": "Antelope",
+    "county": "",
+    "chapter": "Sacramento",
+    "state": "CA",
+    "state_name": "California",
+    "country": "United States Of America",
+    "latitude": 38.7114123,
+    "longitude": -121.3659883,
+    "geocode_source": "",
+    "mappable": true,
+    "phone": "(916) 560-9171",
+    "website": "https://fcorner.com/",
+    "status": "Certified",
+    "status_reason": "",
+    "is_live": true,
+    "expires": "",
+    "products": [],
+    "caveats": [],
+    "certification_scope": [],
+    "other_items": [],
+    "products_raw": "",
+    "needs_review": false,
+    "coord_suspect": false,
+    "description": "",
+    "photo_url": "",
+    "hours": {
+      "Monday": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "Tuesday": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "Wednesday": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "Thursday": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "Friday": [
+        [
+          "15:00",
           "22:00"
         ]
       ],
@@ -32510,7 +32481,77 @@
         ]
       ]
     },
-    "hours_raw": "Monday: 11:00 AM – 9:00 PM\nTuesday: 11:00 AM – 9:00 PM\nWednesday: 11:00 AM – 9:00 PM\nThursday: 11:00 AM – 9:00 PM\nFriday: 11:00 AM – 10:00 PM\nSaturday: 11:00 AM – 10:00 PM\nSunday: 11:00 AM – 10:00 PM",
+    "hours_raw": "Monday: 11:00 AM – 10:00 PM\nTuesday: 11:00 AM – 10:00 PM\nWednesday: 11:00 AM – 10:00 PM\nThursday: 11:00 AM – 10:00 PM\nFriday: 3:00 – 10:00 PM\nSaturday: 11:00 AM – 10:00 PM\nSunday: 11:00 AM – 10:00 PM",
+    "open_status": "",
+    "detail_url": "",
+    "source_url": "https://www.hfsaa.org/sacramento"
+  },
+  {
+    "id": "hfsaa-r-987f626c34",
+    "certifier": "HFSAA",
+    "type": "restaurant",
+    "name": "Falafel Corner",
+    "address": "4001 Freeport Blvd., Sacramento, CA 95822",
+    "city": "Sacramento",
+    "county": "",
+    "chapter": "Sacramento",
+    "state": "CA",
+    "state_name": "California",
+    "country": "United States Of America",
+    "latitude": 38.5378118,
+    "longitude": -121.4923366,
+    "geocode_source": "",
+    "mappable": true,
+    "phone": "(916) 840-5128",
+    "website": "https://fcorner.com/",
+    "status": "Certified",
+    "status_reason": "",
+    "is_live": true,
+    "expires": "",
+    "products": [],
+    "caveats": [],
+    "certification_scope": [],
+    "other_items": [],
+    "products_raw": "",
+    "needs_review": false,
+    "coord_suspect": false,
+    "description": "",
+    "photo_url": "",
+    "hours": {
+      "Monday": [
+        [
+          "10:30",
+          "20:00"
+        ]
+      ],
+      "Tuesday": [
+        [
+          "10:30",
+          "20:00"
+        ]
+      ],
+      "Wednesday": [
+        [
+          "10:30",
+          "20:00"
+        ]
+      ],
+      "Thursday": [
+        [
+          "10:30",
+          "20:00"
+        ]
+      ],
+      "Friday": [
+        [
+          "10:30",
+          "20:30"
+        ]
+      ],
+      "Saturday": [],
+      "Sunday": []
+    },
+    "hours_raw": "Monday: 10:30 AM – 8:00 PM\nTuesday: 10:30 AM – 8:00 PM\nWednesday: 10:30 AM – 8:00 PM\nThursday: 10:30 AM – 8:00 PM\nFriday: 10:30 AM – 8:30 PM\nSaturday: Closed\nSunday: Closed",
     "open_status": "",
     "detail_url": "",
     "source_url": "https://www.hfsaa.org/sacramento"
@@ -34214,86 +34255,6 @@
     "source_url": "https://www.hfsaa.org/newyork"
   },
   {
-    "id": "hfsaa-r-2a03c67b78",
-    "certifier": "HFSAA",
-    "type": "restaurant",
-    "name": "Gyro King",
-    "address": "6200 Frankford Ave, Philadelphia, PA 19135",
-    "city": "Philadelphia",
-    "county": "",
-    "chapter": "Pennsylvania",
-    "state": "PA",
-    "state_name": "Pennsylvania",
-    "country": "United States Of America",
-    "latitude": 40.0279617,
-    "longitude": -75.0620957,
-    "geocode_source": "",
-    "mappable": true,
-    "phone": "(215) 904-7258",
-    "website": "https://gyroking.biz/",
-    "status": "Certified",
-    "status_reason": "",
-    "is_live": true,
-    "expires": "",
-    "products": [],
-    "caveats": [],
-    "certification_scope": [],
-    "other_items": [],
-    "products_raw": "",
-    "needs_review": false,
-    "coord_suspect": false,
-    "description": "",
-    "photo_url": "",
-    "hours": {
-      "Monday": [
-        [
-          "11:00",
-          "02:00"
-        ]
-      ],
-      "Tuesday": [
-        [
-          "11:00",
-          "02:00"
-        ]
-      ],
-      "Wednesday": [
-        [
-          "11:00",
-          "02:00"
-        ]
-      ],
-      "Thursday": [
-        [
-          "11:00",
-          "02:00"
-        ]
-      ],
-      "Friday": [
-        [
-          "11:00",
-          "04:30"
-        ]
-      ],
-      "Saturday": [
-        [
-          "11:00",
-          "04:30"
-        ]
-      ],
-      "Sunday": [
-        [
-          "11:00",
-          "02:00"
-        ]
-      ]
-    },
-    "hours_raw": "Monday: 11:00 AM – 2:00 AM\nTuesday: 11:00 AM – 2:00 AM\nWednesday: 11:00 AM – 2:00 AM\nThursday: 11:00 AM – 2:00 AM\nFriday: 11:00 AM – 4:30 AM\nSaturday: 11:00 AM – 4:30 AM\nSunday: 11:00 AM – 2:00 AM",
-    "open_status": "",
-    "detail_url": "",
-    "source_url": "https://www.hfsaa.org/pennsylvania"
-  },
-  {
     "id": "hfsaa-r-23e6f5cb1a",
     "certifier": "HFSAA",
     "type": "restaurant",
@@ -34372,6 +34333,86 @@
     "open_status": "",
     "detail_url": "",
     "source_url": "https://www.hfsaa.org/newyork"
+  },
+  {
+    "id": "hfsaa-r-2a03c67b78",
+    "certifier": "HFSAA",
+    "type": "restaurant",
+    "name": "Gyro King",
+    "address": "6200 Frankford Ave, Philadelphia, PA 19135",
+    "city": "Philadelphia",
+    "county": "",
+    "chapter": "Pennsylvania",
+    "state": "PA",
+    "state_name": "Pennsylvania",
+    "country": "United States Of America",
+    "latitude": 40.0279617,
+    "longitude": -75.0620957,
+    "geocode_source": "",
+    "mappable": true,
+    "phone": "(215) 904-7258",
+    "website": "https://gyroking.biz/",
+    "status": "Certified",
+    "status_reason": "",
+    "is_live": true,
+    "expires": "",
+    "products": [],
+    "caveats": [],
+    "certification_scope": [],
+    "other_items": [],
+    "products_raw": "",
+    "needs_review": false,
+    "coord_suspect": false,
+    "description": "",
+    "photo_url": "",
+    "hours": {
+      "Monday": [
+        [
+          "11:00",
+          "02:00"
+        ]
+      ],
+      "Tuesday": [
+        [
+          "11:00",
+          "02:00"
+        ]
+      ],
+      "Wednesday": [
+        [
+          "11:00",
+          "02:00"
+        ]
+      ],
+      "Thursday": [
+        [
+          "11:00",
+          "02:00"
+        ]
+      ],
+      "Friday": [
+        [
+          "11:00",
+          "04:30"
+        ]
+      ],
+      "Saturday": [
+        [
+          "11:00",
+          "04:30"
+        ]
+      ],
+      "Sunday": [
+        [
+          "11:00",
+          "02:00"
+        ]
+      ]
+    },
+    "hours_raw": "Monday: 11:00 AM – 2:00 AM\nTuesday: 11:00 AM – 2:00 AM\nWednesday: 11:00 AM – 2:00 AM\nThursday: 11:00 AM – 2:00 AM\nFriday: 11:00 AM – 4:30 AM\nSaturday: 11:00 AM – 4:30 AM\nSunday: 11:00 AM – 2:00 AM",
+    "open_status": "",
+    "detail_url": "",
+    "source_url": "https://www.hfsaa.org/pennsylvania"
   },
   {
     "id": "hfsaa-r-cee5734cff",
@@ -35412,23 +35453,23 @@
     "source_url": "https://www.hfsaa.org/chicago"
   },
   {
-    "id": "hfsaa-r-6b6bfb00ae",
+    "id": "hfsaa-r-983554c8f4",
     "certifier": "HFSAA",
     "type": "restaurant",
     "name": "Hunan Village",
-    "address": "8607 Westwood Center Dr., Vienna, VA 22182",
-    "city": "Vienna",
+    "address": "14513 Lee Jackson Mem Hwy B, Chantilly, VA 20151",
+    "city": "Chantilly",
     "county": "",
     "chapter": "Virginia",
     "state": "VA",
     "state_name": "Virginia",
     "country": "United States Of America",
-    "latitude": 38.9286072,
-    "longitude": -77.2458587,
+    "latitude": 38.9009666,
+    "longitude": -77.450011,
     "geocode_source": "",
     "mappable": true,
-    "phone": "(703) 448-0900",
-    "website": "http://www.hunanvillagetyson.com/",
+    "phone": "(703) 634-0006",
+    "website": "https://www.halalhunanvillage.com/",
     "status": "Certified",
     "status_reason": "",
     "is_live": true,
@@ -35446,47 +35487,47 @@
       "Monday": [
         [
           "11:00",
-          "21:00"
+          "21:30"
         ]
       ],
       "Tuesday": [
         [
           "11:00",
-          "21:00"
+          "21:30"
         ]
       ],
       "Wednesday": [
         [
           "11:00",
-          "21:00"
+          "21:30"
         ]
       ],
       "Thursday": [
         [
           "11:00",
-          "21:00"
+          "21:30"
         ]
       ],
       "Friday": [
         [
           "11:00",
-          "21:30"
+          "22:00"
         ]
       ],
       "Saturday": [
         [
           "11:00",
-          "21:30"
+          "22:00"
         ]
       ],
       "Sunday": [
         [
           "11:00",
-          "21:00"
+          "22:00"
         ]
       ]
     },
-    "hours_raw": "Monday: 11:00 AM – 9:00 PM\nTuesday: 11:00 AM – 9:00 PM\nWednesday: 11:00 AM – 9:00 PM\nThursday: 11:00 AM – 9:00 PM\nFriday: 11:00 AM – 9:30 PM\nSaturday: 11:00 AM – 9:30 PM\nSunday: 11:00 AM – 9:00 PM",
+    "hours_raw": "Monday: 11:00 AM – 9:30 PM\nTuesday: 11:00 AM – 9:30 PM\nWednesday: 11:00 AM – 9:30 PM\nThursday: 11:00 AM – 9:30 PM\nFriday: 11:00 AM – 10:00 PM\nSaturday: 11:00 AM – 10:00 PM\nSunday: 11:00 AM – 10:00 PM",
     "open_status": "",
     "detail_url": "",
     "source_url": "https://www.hfsaa.org/virginia"
@@ -35572,23 +35613,23 @@
     "source_url": "https://www.hfsaa.org/virginia"
   },
   {
-    "id": "hfsaa-r-983554c8f4",
+    "id": "hfsaa-r-6b6bfb00ae",
     "certifier": "HFSAA",
     "type": "restaurant",
     "name": "Hunan Village",
-    "address": "14513 Lee Jackson Mem Hwy B, Chantilly, VA 20151",
-    "city": "Chantilly",
+    "address": "8607 Westwood Center Dr., Vienna, VA 22182",
+    "city": "Vienna",
     "county": "",
     "chapter": "Virginia",
     "state": "VA",
     "state_name": "Virginia",
     "country": "United States Of America",
-    "latitude": 38.9009666,
-    "longitude": -77.450011,
+    "latitude": 38.9286072,
+    "longitude": -77.2458587,
     "geocode_source": "",
     "mappable": true,
-    "phone": "(703) 634-0006",
-    "website": "https://www.halalhunanvillage.com/",
+    "phone": "(703) 448-0900",
+    "website": "http://www.hunanvillagetyson.com/",
     "status": "Certified",
     "status_reason": "",
     "is_live": true,
@@ -35606,47 +35647,47 @@
       "Monday": [
         [
           "11:00",
-          "21:30"
+          "21:00"
         ]
       ],
       "Tuesday": [
         [
           "11:00",
-          "21:30"
+          "21:00"
         ]
       ],
       "Wednesday": [
         [
           "11:00",
-          "21:30"
+          "21:00"
         ]
       ],
       "Thursday": [
         [
           "11:00",
-          "21:30"
+          "21:00"
         ]
       ],
       "Friday": [
         [
           "11:00",
-          "22:00"
+          "21:30"
         ]
       ],
       "Saturday": [
         [
           "11:00",
-          "22:00"
+          "21:30"
         ]
       ],
       "Sunday": [
         [
           "11:00",
-          "22:00"
+          "21:00"
         ]
       ]
     },
-    "hours_raw": "Monday: 11:00 AM – 9:30 PM\nTuesday: 11:00 AM – 9:30 PM\nWednesday: 11:00 AM – 9:30 PM\nThursday: 11:00 AM – 9:30 PM\nFriday: 11:00 AM – 10:00 PM\nSaturday: 11:00 AM – 10:00 PM\nSunday: 11:00 AM – 10:00 PM",
+    "hours_raw": "Monday: 11:00 AM – 9:00 PM\nTuesday: 11:00 AM – 9:00 PM\nWednesday: 11:00 AM – 9:00 PM\nThursday: 11:00 AM – 9:00 PM\nFriday: 11:00 AM – 9:30 PM\nSaturday: 11:00 AM – 9:30 PM\nSunday: 11:00 AM – 9:00 PM",
     "open_status": "",
     "detail_url": "",
     "source_url": "https://www.hfsaa.org/virginia"
@@ -37968,6 +38009,86 @@
     "source_url": "https://www.hfsaa.org/detroit"
   },
   {
+    "id": "hfsaa-r-32b6677a38",
+    "certifier": "HFSAA",
+    "type": "restaurant",
+    "name": "Lahori Restaurant",
+    "address": "2565 N First St, San Jose, CA 95131",
+    "city": "San Jose",
+    "county": "",
+    "chapter": "Bay Area",
+    "state": "CA",
+    "state_name": "California",
+    "country": "United States Of America",
+    "latitude": 37.3848411,
+    "longitude": -121.9278464,
+    "geocode_source": "",
+    "mappable": true,
+    "phone": "(408) 708-7929",
+    "website": "https://lahorirestaurantnorthfirst.com/",
+    "status": "Certified",
+    "status_reason": "",
+    "is_live": true,
+    "expires": "",
+    "products": [],
+    "caveats": [],
+    "certification_scope": [],
+    "other_items": [],
+    "products_raw": "",
+    "needs_review": false,
+    "coord_suspect": false,
+    "description": "",
+    "photo_url": "",
+    "hours": {
+      "Monday": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "Tuesday": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "Wednesday": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "Thursday": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "Friday": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "Saturday": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "Sunday": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ]
+    },
+    "hours_raw": "Monday: 11:00 AM – 10:00 PM\nTuesday: 11:00 AM – 10:00 PM\nWednesday: 11:00 AM – 10:00 PM\nThursday: 11:00 AM – 10:00 PM\nFriday: 11:00 AM – 10:00 PM\nSaturday: 11:00 AM – 10:00 PM\nSunday: 11:00 AM – 9:00 PM",
+    "open_status": "",
+    "detail_url": "",
+    "source_url": "https://www.hfsaa.org/bayarea"
+  },
+  {
     "id": "hfsaa-r-1c6e72ef1d",
     "certifier": "HFSAA",
     "type": "restaurant",
@@ -38062,86 +38183,6 @@
       ]
     },
     "hours_raw": "Monday: Closed\nTuesday: 11:00 AM – 3:00 PM, 5:00 – 9:30 PM\nWednesday: 11:00 AM – 3:00 PM, 5:00 – 9:30 PM\nThursday: 11:00 AM – 3:00 PM, 5:00 – 9:30 PM\nFriday: 11:00 AM – 3:00 PM, 5:00 – 10:00 PM\nSaturday: 11:00 AM – 3:00 PM, 5:00 – 10:00 PM\nSunday: 11:00 AM – 3:00 PM, 5:00 – 9:30 PM",
-    "open_status": "",
-    "detail_url": "",
-    "source_url": "https://www.hfsaa.org/bayarea"
-  },
-  {
-    "id": "hfsaa-r-32b6677a38",
-    "certifier": "HFSAA",
-    "type": "restaurant",
-    "name": "Lahori Restaurant",
-    "address": "2565 N First St, San Jose, CA 95131",
-    "city": "San Jose",
-    "county": "",
-    "chapter": "Bay Area",
-    "state": "CA",
-    "state_name": "California",
-    "country": "United States Of America",
-    "latitude": 37.3848411,
-    "longitude": -121.9278464,
-    "geocode_source": "",
-    "mappable": true,
-    "phone": "(408) 708-7929",
-    "website": "https://lahorirestaurantnorthfirst.com/",
-    "status": "Certified",
-    "status_reason": "",
-    "is_live": true,
-    "expires": "",
-    "products": [],
-    "caveats": [],
-    "certification_scope": [],
-    "other_items": [],
-    "products_raw": "",
-    "needs_review": false,
-    "coord_suspect": false,
-    "description": "",
-    "photo_url": "",
-    "hours": {
-      "Monday": [
-        [
-          "11:00",
-          "22:00"
-        ]
-      ],
-      "Tuesday": [
-        [
-          "11:00",
-          "22:00"
-        ]
-      ],
-      "Wednesday": [
-        [
-          "11:00",
-          "22:00"
-        ]
-      ],
-      "Thursday": [
-        [
-          "11:00",
-          "22:00"
-        ]
-      ],
-      "Friday": [
-        [
-          "11:00",
-          "22:00"
-        ]
-      ],
-      "Saturday": [
-        [
-          "11:00",
-          "22:00"
-        ]
-      ],
-      "Sunday": [
-        [
-          "11:00",
-          "21:00"
-        ]
-      ]
-    },
-    "hours_raw": "Monday: 11:00 AM – 10:00 PM\nTuesday: 11:00 AM – 10:00 PM\nWednesday: 11:00 AM – 10:00 PM\nThursday: 11:00 AM – 10:00 PM\nFriday: 11:00 AM – 10:00 PM\nSaturday: 11:00 AM – 10:00 PM\nSunday: 11:00 AM – 9:00 PM",
     "open_status": "",
     "detail_url": "",
     "source_url": "https://www.hfsaa.org/bayarea"
@@ -39118,23 +39159,23 @@
     "source_url": "https://www.hfsaa.org/bayarea"
   },
   {
-    "id": "hfsaa-r-7ac7b33ea7",
+    "id": "hfsaa-r-2062c1731e",
     "certifier": "HFSAA",
     "type": "restaurant",
     "name": "Maya Thai Cuisine",
-    "address": "11020 Daryl Carter Pkwy, Orlando, FL 32836",
-    "city": "Orlando",
+    "address": "15817 Pines Blvd., Pembroke Pines, FL 33027",
+    "city": "Pembroke Pines",
     "county": "",
-    "chapter": "Orlando",
+    "chapter": "Miami",
     "state": "FL",
     "state_name": "Florida",
     "country": "United States Of America",
-    "latitude": 28.4045583,
-    "longitude": -81.5009211,
+    "latitude": 26.008331,
+    "longitude": -80.3578065,
     "geocode_source": "",
     "mappable": true,
-    "phone": "(407) 974-5100",
-    "website": "https://mayathaicuisine.com/",
+    "phone": "(954) 544-5448",
+    "website": "https://www.mayathaicuisine.com/",
     "status": "Certified",
     "status_reason": "",
     "is_live": true,
@@ -39147,22 +39188,13 @@
     "needs_review": false,
     "coord_suspect": false,
     "description": "",
-    "photo_url": "https://pmolfcjxryccsisyhhwm.supabase.co/functions/v1/public-storefront-image?type=restaurant&id=ecdabda6-dabe-4f5c-b078-4913430b657f&v=0f12ee44-8d0a-41f9-8bfb-a9f422cd6c84",
+    "photo_url": "",
     "hours": {
-      "Monday": [
-        [
-          "11:30",
-          "15:00"
-        ],
-        [
-          "17:00",
-          "22:00"
-        ]
-      ],
+      "Monday": [],
       "Tuesday": [
         [
           "11:30",
-          "15:00"
+          "15:30"
         ],
         [
           "17:00",
@@ -39172,7 +39204,7 @@
       "Wednesday": [
         [
           "11:30",
-          "15:00"
+          "15:30"
         ],
         [
           "17:00",
@@ -39182,7 +39214,7 @@
       "Thursday": [
         [
           "11:30",
-          "15:00"
+          "15:30"
         ],
         [
           "17:00",
@@ -39191,13 +39223,13 @@
       ],
       "Friday": [
         [
-          "12:00",
+          "11:30",
           "23:00"
         ]
       ],
       "Saturday": [
         [
-          "12:00",
+          "11:30",
           "23:00"
         ]
       ],
@@ -39208,10 +39240,10 @@
         ]
       ]
     },
-    "hours_raw": "Monday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM\nTuesday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM\nWednesday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM\nThursday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM\nFriday: 12:00 – 11:00 PM\nSaturday: 12:00 – 11:00 PM\nSunday: 11:30 AM – 10:00 PM",
+    "hours_raw": "Monday: Closed\nTuesday: 11:30 AM – 3:30 PM, 5:00 – 10:00 PM\nWednesday: 11:30 AM – 3:30 PM, 5:00 – 10:00 PM\nThursday: 11:30 AM – 3:30 PM, 5:00 – 10:00 PM\nFriday: 11:30 AM – 11:00 PM\nSaturday: 11:30 AM – 11:00 PM\nSunday: 11:30 AM – 10:00 PM",
     "open_status": "",
     "detail_url": "",
-    "source_url": "https://www.hfsaa.org/orlando"
+    "source_url": "https://www.hfsaa.org/miami"
   },
   {
     "id": "hfsaa-r-0551446230",
@@ -39322,23 +39354,23 @@
     "source_url": "https://www.hfsaa.org/tampabay"
   },
   {
-    "id": "hfsaa-r-2062c1731e",
+    "id": "hfsaa-r-7ac7b33ea7",
     "certifier": "HFSAA",
     "type": "restaurant",
     "name": "Maya Thai Cuisine",
-    "address": "15817 Pines Blvd., Pembroke Pines, FL 33027",
-    "city": "Pembroke Pines",
+    "address": "11020 Daryl Carter Pkwy, Orlando, FL 32836",
+    "city": "Orlando",
     "county": "",
-    "chapter": "Miami",
+    "chapter": "Orlando",
     "state": "FL",
     "state_name": "Florida",
     "country": "United States Of America",
-    "latitude": 26.008331,
-    "longitude": -80.3578065,
+    "latitude": 28.4045583,
+    "longitude": -81.5009211,
     "geocode_source": "",
     "mappable": true,
-    "phone": "(954) 544-5448",
-    "website": "https://www.mayathaicuisine.com/",
+    "phone": "(407) 974-5100",
+    "website": "https://mayathaicuisine.com/",
     "status": "Certified",
     "status_reason": "",
     "is_live": true,
@@ -39351,13 +39383,22 @@
     "needs_review": false,
     "coord_suspect": false,
     "description": "",
-    "photo_url": "",
+    "photo_url": "https://pmolfcjxryccsisyhhwm.supabase.co/functions/v1/public-storefront-image?type=restaurant&id=ecdabda6-dabe-4f5c-b078-4913430b657f&v=0f12ee44-8d0a-41f9-8bfb-a9f422cd6c84",
     "hours": {
-      "Monday": [],
+      "Monday": [
+        [
+          "11:30",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
       "Tuesday": [
         [
           "11:30",
-          "15:30"
+          "15:00"
         ],
         [
           "17:00",
@@ -39367,7 +39408,7 @@
       "Wednesday": [
         [
           "11:30",
-          "15:30"
+          "15:00"
         ],
         [
           "17:00",
@@ -39377,7 +39418,7 @@
       "Thursday": [
         [
           "11:30",
-          "15:30"
+          "15:00"
         ],
         [
           "17:00",
@@ -39386,13 +39427,13 @@
       ],
       "Friday": [
         [
-          "11:30",
+          "12:00",
           "23:00"
         ]
       ],
       "Saturday": [
         [
-          "11:30",
+          "12:00",
           "23:00"
         ]
       ],
@@ -39403,10 +39444,10 @@
         ]
       ]
     },
-    "hours_raw": "Monday: Closed\nTuesday: 11:30 AM – 3:30 PM, 5:00 – 10:00 PM\nWednesday: 11:30 AM – 3:30 PM, 5:00 – 10:00 PM\nThursday: 11:30 AM – 3:30 PM, 5:00 – 10:00 PM\nFriday: 11:30 AM – 11:00 PM\nSaturday: 11:30 AM – 11:00 PM\nSunday: 11:30 AM – 10:00 PM",
+    "hours_raw": "Monday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM\nTuesday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM\nWednesday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM\nThursday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM\nFriday: 12:00 – 11:00 PM\nSaturday: 12:00 – 11:00 PM\nSunday: 11:30 AM – 10:00 PM",
     "open_status": "",
     "detail_url": "",
-    "source_url": "https://www.hfsaa.org/miami"
+    "source_url": "https://www.hfsaa.org/orlando"
   },
   {
     "id": "hfsaa-r-f72cdd0194",
@@ -40124,86 +40165,6 @@
     "source_url": "https://www.hfsaa.org/chicago"
   },
   {
-    "id": "hfsaa-r-62af4c385a",
-    "certifier": "HFSAA",
-    "type": "restaurant",
-    "name": "Mimi's Pizza",
-    "address": "8113 E 9 Mile Rd, Warren, MI 48089",
-    "city": "Warren",
-    "county": "",
-    "chapter": "Detroit",
-    "state": "MI",
-    "state_name": "Michigan",
-    "country": "United States Of America",
-    "latitude": 42.4635596,
-    "longitude": -83.0246617,
-    "geocode_source": "",
-    "mappable": true,
-    "phone": "(586) 619-7126",
-    "website": "http://mimispizzaofmi.com/",
-    "status": "Certified",
-    "status_reason": "",
-    "is_live": true,
-    "expires": "",
-    "products": [],
-    "caveats": [],
-    "certification_scope": [],
-    "other_items": [],
-    "products_raw": "",
-    "needs_review": false,
-    "coord_suspect": false,
-    "description": "",
-    "photo_url": "",
-    "hours": {
-      "Monday": [
-        [
-          "12:00",
-          "22:00"
-        ]
-      ],
-      "Tuesday": [
-        [
-          "12:00",
-          "22:00"
-        ]
-      ],
-      "Wednesday": [
-        [
-          "12:00",
-          "22:00"
-        ]
-      ],
-      "Thursday": [
-        [
-          "12:00",
-          "22:00"
-        ]
-      ],
-      "Friday": [
-        [
-          "15:00",
-          "22:30"
-        ]
-      ],
-      "Saturday": [
-        [
-          "12:00",
-          "22:30"
-        ]
-      ],
-      "Sunday": [
-        [
-          "12:00",
-          "22:00"
-        ]
-      ]
-    },
-    "hours_raw": "Monday: 12:00 – 10:00 PM\nTuesday: 12:00 – 10:00 PM\nWednesday: 12:00 – 10:00 PM\nThursday: 12:00 – 10:00 PM\nFriday: 3:00 – 10:30 PM\nSaturday: 12:00 – 10:30 PM\nSunday: 12:00 – 10:00 PM",
-    "open_status": "",
-    "detail_url": "",
-    "source_url": "https://www.hfsaa.org/detroit"
-  },
-  {
     "id": "hfsaa-r-09d70efe72",
     "certifier": "HFSAA",
     "type": "restaurant",
@@ -40279,6 +40240,86 @@
       ]
     },
     "hours_raw": "Monday: 11:30 AM – 10:30 PM\nTuesday: 11:30 AM – 10:30 PM\nWednesday: 11:30 AM – 10:30 PM\nThursday: 11:30 AM – 10:30 PM\nFriday: 3:00 – 11:00 PM\nSaturday: 11:30 AM – 11:00 PM\nSunday: 11:30 AM – 10:30 PM",
+    "open_status": "",
+    "detail_url": "",
+    "source_url": "https://www.hfsaa.org/detroit"
+  },
+  {
+    "id": "hfsaa-r-62af4c385a",
+    "certifier": "HFSAA",
+    "type": "restaurant",
+    "name": "Mimi's Pizza",
+    "address": "8113 E 9 Mile Rd, Warren, MI 48089",
+    "city": "Warren",
+    "county": "",
+    "chapter": "Detroit",
+    "state": "MI",
+    "state_name": "Michigan",
+    "country": "United States Of America",
+    "latitude": 42.4635596,
+    "longitude": -83.0246617,
+    "geocode_source": "",
+    "mappable": true,
+    "phone": "(586) 619-7126",
+    "website": "http://mimispizzaofmi.com/",
+    "status": "Certified",
+    "status_reason": "",
+    "is_live": true,
+    "expires": "",
+    "products": [],
+    "caveats": [],
+    "certification_scope": [],
+    "other_items": [],
+    "products_raw": "",
+    "needs_review": false,
+    "coord_suspect": false,
+    "description": "",
+    "photo_url": "",
+    "hours": {
+      "Monday": [
+        [
+          "12:00",
+          "22:00"
+        ]
+      ],
+      "Tuesday": [
+        [
+          "12:00",
+          "22:00"
+        ]
+      ],
+      "Wednesday": [
+        [
+          "12:00",
+          "22:00"
+        ]
+      ],
+      "Thursday": [
+        [
+          "12:00",
+          "22:00"
+        ]
+      ],
+      "Friday": [
+        [
+          "15:00",
+          "22:30"
+        ]
+      ],
+      "Saturday": [
+        [
+          "12:00",
+          "22:30"
+        ]
+      ],
+      "Sunday": [
+        [
+          "12:00",
+          "22:00"
+        ]
+      ]
+    },
+    "hours_raw": "Monday: 12:00 – 10:00 PM\nTuesday: 12:00 – 10:00 PM\nWednesday: 12:00 – 10:00 PM\nThursday: 12:00 – 10:00 PM\nFriday: 3:00 – 10:30 PM\nSaturday: 12:00 – 10:30 PM\nSunday: 12:00 – 10:00 PM",
     "open_status": "",
     "detail_url": "",
     "source_url": "https://www.hfsaa.org/detroit"
@@ -40439,86 +40480,6 @@
     "source_url": "https://www.hfsaa.org/losangeles"
   },
   {
-    "id": "hfsaa-r-8174a3c210",
-    "certifier": "HFSAA",
-    "type": "restaurant",
-    "name": "Mr. Broast",
-    "address": "2202 Ogden Ave, Aurora, IL 60504",
-    "city": "Aurora",
-    "county": "",
-    "chapter": "Chicago",
-    "state": "IL",
-    "state_name": "Illinois",
-    "country": "United States Of America",
-    "latitude": 41.7327185,
-    "longitude": -88.262289,
-    "geocode_source": "",
-    "mappable": true,
-    "phone": "(630) 405-1003",
-    "website": "http://mrbroast-aurora.com/",
-    "status": "Certified",
-    "status_reason": "",
-    "is_live": true,
-    "expires": "",
-    "products": [],
-    "caveats": [],
-    "certification_scope": [],
-    "other_items": [],
-    "products_raw": "",
-    "needs_review": false,
-    "coord_suspect": false,
-    "description": "",
-    "photo_url": "",
-    "hours": {
-      "Monday": [
-        [
-          "11:00",
-          "22:00"
-        ]
-      ],
-      "Tuesday": [
-        [
-          "11:00",
-          "22:00"
-        ]
-      ],
-      "Wednesday": [
-        [
-          "11:00",
-          "22:00"
-        ]
-      ],
-      "Thursday": [
-        [
-          "11:00",
-          "22:00"
-        ]
-      ],
-      "Friday": [
-        [
-          "11:00",
-          "22:00"
-        ]
-      ],
-      "Saturday": [
-        [
-          "11:00",
-          "22:00"
-        ]
-      ],
-      "Sunday": [
-        [
-          "11:00",
-          "22:00"
-        ]
-      ]
-    },
-    "hours_raw": "Monday: 11:00 AM – 10:00 PM\nTuesday: 11:00 AM – 10:00 PM\nWednesday: 11:00 AM – 10:00 PM\nThursday: 11:00 AM – 10:00 PM\nFriday: 11:00 AM – 10:00 PM\nSaturday: 11:00 AM – 10:00 PM\nSunday: 11:00 AM – 10:00 PM",
-    "open_status": "",
-    "detail_url": "",
-    "source_url": "https://www.hfsaa.org/chicago"
-  },
-  {
     "id": "hfsaa-r-5ebfc45110",
     "certifier": "HFSAA",
     "type": "restaurant",
@@ -40594,6 +40555,86 @@
       ]
     },
     "hours_raw": "Monday: 9:00 AM – 12:45 AM\nTuesday: 9:00 AM – 12:45 AM\nWednesday: 9:00 AM – 12:45 AM\nThursday: 9:00 AM – 12:45 AM\nFriday: 9:00 AM – 12:45 AM\nSaturday: 11:00 AM – 12:45 AM\nSunday: 10:30 AM – 12:45 AM",
+    "open_status": "",
+    "detail_url": "",
+    "source_url": "https://www.hfsaa.org/chicago"
+  },
+  {
+    "id": "hfsaa-r-8174a3c210",
+    "certifier": "HFSAA",
+    "type": "restaurant",
+    "name": "Mr. Broast",
+    "address": "2202 Ogden Ave, Aurora, IL 60504",
+    "city": "Aurora",
+    "county": "",
+    "chapter": "Chicago",
+    "state": "IL",
+    "state_name": "Illinois",
+    "country": "United States Of America",
+    "latitude": 41.7327185,
+    "longitude": -88.262289,
+    "geocode_source": "",
+    "mappable": true,
+    "phone": "(630) 405-1003",
+    "website": "http://mrbroast-aurora.com/",
+    "status": "Certified",
+    "status_reason": "",
+    "is_live": true,
+    "expires": "",
+    "products": [],
+    "caveats": [],
+    "certification_scope": [],
+    "other_items": [],
+    "products_raw": "",
+    "needs_review": false,
+    "coord_suspect": false,
+    "description": "",
+    "photo_url": "",
+    "hours": {
+      "Monday": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "Tuesday": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "Wednesday": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "Thursday": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "Friday": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "Saturday": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "Sunday": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    },
+    "hours_raw": "Monday: 11:00 AM – 10:00 PM\nTuesday: 11:00 AM – 10:00 PM\nWednesday: 11:00 AM – 10:00 PM\nThursday: 11:00 AM – 10:00 PM\nFriday: 11:00 AM – 10:00 PM\nSaturday: 11:00 AM – 10:00 PM\nSunday: 11:00 AM – 10:00 PM",
     "open_status": "",
     "detail_url": "",
     "source_url": "https://www.hfsaa.org/chicago"
@@ -41793,23 +41834,23 @@
     "source_url": "https://www.hfsaa.org/chicago"
   },
   {
-    "id": "hfsaa-r-6aed0cedbb",
+    "id": "hfsaa-r-9e3c113753",
     "certifier": "HFSAA",
     "type": "restaurant",
     "name": "Nothing Bundt Cakes",
-    "address": "7517 S Cass Ave, Darien, IL 60561",
-    "city": "Darien",
+    "address": "207 Vertin Blvd, Shorewood, IL 60404",
+    "city": "Shorewood",
     "county": "",
     "chapter": "Chicago",
     "state": "IL",
     "state_name": "Illinois",
     "country": "United States Of America",
-    "latitude": 41.7507165,
-    "longitude": -87.9732827,
+    "latitude": 41.540093,
+    "longitude": -88.2010801,
     "geocode_source": "",
     "mappable": true,
-    "phone": "(630) 541-8725",
-    "website": "https://www.nothingbundtcakes.com/find-a-bakery/il/darien/bakery-229.html?utm_source=gbplisting&utm_medium=organic&utm_campaign=229_website_link",
+    "phone": "(815) 782-8930",
+    "website": "https://www.nothingbundtcakes.com/find-a-bakery/il/shorewood/bakery-196.html?utm_source=gbplisting&utm_medium=organic&utm_campaign=196_website_link",
     "status": "Certified",
     "status_reason": "",
     "is_live": true,
@@ -41873,23 +41914,23 @@
     "source_url": "https://www.hfsaa.org/chicago"
   },
   {
-    "id": "hfsaa-r-f1fe5c87ca",
+    "id": "hfsaa-r-37171a5a9a",
     "certifier": "HFSAA",
     "type": "restaurant",
     "name": "Nothing Bundt Cakes",
-    "address": "2860 Showplace Dr Suite 106, Naperville, IL 60564",
-    "city": "Naperville",
+    "address": "355 IL-83, Elmhurst, IL 60126",
+    "city": "Elmhurst",
     "county": "",
     "chapter": "Chicago",
     "state": "IL",
     "state_name": "Illinois",
     "country": "United States Of America",
-    "latitude": 41.7118117,
-    "longitude": -88.2068745,
+    "latitude": 41.8906598,
+    "longitude": -87.961295,
     "geocode_source": "",
     "mappable": true,
-    "phone": "(630) 857-3030",
-    "website": "https://www.nothingbundtcakes.com/find-a-bakery/il/naperville/bakery-73.html?utm_source=gbplisting&utm_medium=organic&utm_campaign=73_website_link",
+    "phone": "(630) 225-8300",
+    "website": "https://www.nothingbundtcakes.com/find-a-bakery/il/elmhurst/bakery-146.html?utm_source=gbplisting&utm_medium=organic&utm_campaign=146_website_link",
     "status": "Certified",
     "status_reason": "",
     "is_live": true,
@@ -42033,23 +42074,23 @@
     "source_url": "https://www.hfsaa.org/chicago"
   },
   {
-    "id": "hfsaa-r-9e3c113753",
+    "id": "hfsaa-r-6aed0cedbb",
     "certifier": "HFSAA",
     "type": "restaurant",
     "name": "Nothing Bundt Cakes",
-    "address": "207 Vertin Blvd, Shorewood, IL 60404",
-    "city": "Shorewood",
+    "address": "7517 S Cass Ave, Darien, IL 60561",
+    "city": "Darien",
     "county": "",
     "chapter": "Chicago",
     "state": "IL",
     "state_name": "Illinois",
     "country": "United States Of America",
-    "latitude": 41.540093,
-    "longitude": -88.2010801,
+    "latitude": 41.7507165,
+    "longitude": -87.9732827,
     "geocode_source": "",
     "mappable": true,
-    "phone": "(815) 782-8930",
-    "website": "https://www.nothingbundtcakes.com/find-a-bakery/il/shorewood/bakery-196.html?utm_source=gbplisting&utm_medium=organic&utm_campaign=196_website_link",
+    "phone": "(630) 541-8725",
+    "website": "https://www.nothingbundtcakes.com/find-a-bakery/il/darien/bakery-229.html?utm_source=gbplisting&utm_medium=organic&utm_campaign=229_website_link",
     "status": "Certified",
     "status_reason": "",
     "is_live": true,
@@ -42113,23 +42154,23 @@
     "source_url": "https://www.hfsaa.org/chicago"
   },
   {
-    "id": "hfsaa-r-37171a5a9a",
+    "id": "hfsaa-r-f1fe5c87ca",
     "certifier": "HFSAA",
     "type": "restaurant",
     "name": "Nothing Bundt Cakes",
-    "address": "355 IL-83, Elmhurst, IL 60126",
-    "city": "Elmhurst",
+    "address": "2860 Showplace Dr Suite 106, Naperville, IL 60564",
+    "city": "Naperville",
     "county": "",
     "chapter": "Chicago",
     "state": "IL",
     "state_name": "Illinois",
     "country": "United States Of America",
-    "latitude": 41.8906598,
-    "longitude": -87.961295,
+    "latitude": 41.7118117,
+    "longitude": -88.2068745,
     "geocode_source": "",
     "mappable": true,
-    "phone": "(630) 225-8300",
-    "website": "https://www.nothingbundtcakes.com/find-a-bakery/il/elmhurst/bakery-146.html?utm_source=gbplisting&utm_medium=organic&utm_campaign=146_website_link",
+    "phone": "(630) 857-3030",
+    "website": "https://www.nothingbundtcakes.com/find-a-bakery/il/naperville/bakery-73.html?utm_source=gbplisting&utm_medium=organic&utm_campaign=73_website_link",
     "status": "Certified",
     "status_reason": "",
     "is_live": true,
@@ -43058,86 +43099,6 @@
     "source_url": "https://www.hfsaa.org/bayarea"
   },
   {
-    "id": "hfsaa-r-b9dd61e625",
-    "certifier": "HFSAA",
-    "type": "restaurant",
-    "name": "Pita Pita Mediterranean Grill",
-    "address": "1219 Golf Rd, Rolling Meadows, IL 60008",
-    "city": "Rolling Meadows",
-    "county": "",
-    "chapter": "Chicago",
-    "state": "IL",
-    "state_name": "Illinois",
-    "country": "United States Of America",
-    "latitude": 42.0505499,
-    "longitude": -87.9943938,
-    "geocode_source": "",
-    "mappable": true,
-    "phone": "(224) 404-4949",
-    "website": "https://pitapita.com/locations/",
-    "status": "Certified",
-    "status_reason": "",
-    "is_live": true,
-    "expires": "",
-    "products": [],
-    "caveats": [],
-    "certification_scope": [],
-    "other_items": [],
-    "products_raw": "",
-    "needs_review": false,
-    "coord_suspect": false,
-    "description": "",
-    "photo_url": "",
-    "hours": {
-      "Monday": [
-        [
-          "11:00",
-          "20:00"
-        ]
-      ],
-      "Tuesday": [
-        [
-          "11:00",
-          "20:00"
-        ]
-      ],
-      "Wednesday": [
-        [
-          "11:00",
-          "20:00"
-        ]
-      ],
-      "Thursday": [
-        [
-          "11:00",
-          "20:00"
-        ]
-      ],
-      "Friday": [
-        [
-          "11:00",
-          "20:00"
-        ]
-      ],
-      "Saturday": [
-        [
-          "11:00",
-          "20:00"
-        ]
-      ],
-      "Sunday": [
-        [
-          "12:00",
-          "20:00"
-        ]
-      ]
-    },
-    "hours_raw": "Monday: 11:00 AM – 8:00 PM\nTuesday: 11:00 AM – 8:00 PM\nWednesday: 11:00 AM – 8:00 PM\nThursday: 11:00 AM – 8:00 PM\nFriday: 11:00 AM – 8:00 PM\nSaturday: 11:00 AM – 8:00 PM\nSunday: 12:00 – 8:00 PM",
-    "open_status": "",
-    "detail_url": "",
-    "source_url": "https://www.hfsaa.org/chicago"
-  },
-  {
     "id": "hfsaa-r-dd5849a8da",
     "certifier": "HFSAA",
     "type": "restaurant",
@@ -43218,161 +43179,6 @@
     "source_url": "https://www.hfsaa.org/chicago"
   },
   {
-    "id": "hfsaa-r-d380e35f1d",
-    "certifier": "HFSAA",
-    "type": "restaurant",
-    "name": "Pita Pita Mediterranean Grill",
-    "address": "376 Illinois Rte 59 Suite 142, Naperville, IL 60540",
-    "city": "Naperville",
-    "county": "",
-    "chapter": "Chicago",
-    "state": "IL",
-    "state_name": "Illinois",
-    "country": "United States Of America",
-    "latitude": 41.7658038,
-    "longitude": -88.2050722,
-    "geocode_source": "",
-    "mappable": true,
-    "phone": "(630) 425-8185",
-    "website": "https://www.pitapita.com/locations",
-    "status": "Certified",
-    "status_reason": "",
-    "is_live": true,
-    "expires": "",
-    "products": [],
-    "caveats": [],
-    "certification_scope": [],
-    "other_items": [],
-    "products_raw": "",
-    "needs_review": false,
-    "coord_suspect": false,
-    "description": "",
-    "photo_url": "",
-    "hours": {
-      "Monday": [
-        [
-          "11:00",
-          "21:00"
-        ]
-      ],
-      "Tuesday": [
-        [
-          "11:00",
-          "21:00"
-        ]
-      ],
-      "Wednesday": [
-        [
-          "11:00",
-          "21:00"
-        ]
-      ],
-      "Thursday": [
-        [
-          "11:00",
-          "21:00"
-        ]
-      ],
-      "Friday": [
-        [
-          "11:00",
-          "22:00"
-        ]
-      ],
-      "Saturday": [
-        [
-          "11:00",
-          "22:00"
-        ]
-      ],
-      "Sunday": [
-        [
-          "11:00",
-          "21:00"
-        ]
-      ]
-    },
-    "hours_raw": "Monday: 11:00 AM – 9:00 PM\nTuesday: 11:00 AM – 9:00 PM\nWednesday: 11:00 AM – 9:00 PM\nThursday: 11:00 AM – 9:00 PM\nFriday: 11:00 AM – 10:00 PM\nSaturday: 11:00 AM – 10:00 PM\nSunday: 11:00 AM – 9:00 PM",
-    "open_status": "",
-    "detail_url": "",
-    "source_url": "https://www.hfsaa.org/chicago"
-  },
-  {
-    "id": "hfsaa-r-62a62f1caf",
-    "certifier": "HFSAA",
-    "type": "restaurant",
-    "name": "Pita Pita Mediterranean Grill",
-    "address": "705 S Seeley Ave, Chicago, IL 60612",
-    "city": "Chicago",
-    "county": "",
-    "chapter": "Chicago",
-    "state": "IL",
-    "state_name": "Illinois",
-    "country": "United States Of America",
-    "latitude": 41.873006,
-    "longitude": -87.6773672,
-    "geocode_source": "",
-    "mappable": true,
-    "phone": "(312) 445-5701",
-    "website": "https://pitapita.com/locations/",
-    "status": "Certified",
-    "status_reason": "",
-    "is_live": true,
-    "expires": "",
-    "products": [],
-    "caveats": [],
-    "certification_scope": [],
-    "other_items": [],
-    "products_raw": "",
-    "needs_review": false,
-    "coord_suspect": false,
-    "description": "",
-    "photo_url": "",
-    "hours": {
-      "Monday": [
-        [
-          "10:30",
-          "21:00"
-        ]
-      ],
-      "Tuesday": [
-        [
-          "10:30",
-          "21:00"
-        ]
-      ],
-      "Wednesday": [
-        [
-          "10:30",
-          "21:00"
-        ]
-      ],
-      "Thursday": [
-        [
-          "10:30",
-          "21:00"
-        ]
-      ],
-      "Friday": [
-        [
-          "10:30",
-          "21:00"
-        ]
-      ],
-      "Saturday": [],
-      "Sunday": [
-        [
-          "12:00",
-          "20:00"
-        ]
-      ]
-    },
-    "hours_raw": "Monday: 10:30 AM – 9:00 PM\nTuesday: 10:30 AM – 9:00 PM\nWednesday: 10:30 AM – 9:00 PM\nThursday: 10:30 AM – 9:00 PM\nFriday: 10:30 AM – 9:00 PM\nSaturday: Closed\nSunday: 12:00 – 8:00 PM",
-    "open_status": "",
-    "detail_url": "",
-    "source_url": "https://www.hfsaa.org/chicago"
-  },
-  {
     "id": "hfsaa-r-4a1818fdbc",
     "certifier": "HFSAA",
     "type": "restaurant",
@@ -43389,161 +43195,6 @@
     "geocode_source": "",
     "mappable": true,
     "phone": "(847) 705-7482",
-    "website": "https://pitapita.com/locations/",
-    "status": "Certified",
-    "status_reason": "",
-    "is_live": true,
-    "expires": "",
-    "products": [],
-    "caveats": [],
-    "certification_scope": [],
-    "other_items": [],
-    "products_raw": "",
-    "needs_review": false,
-    "coord_suspect": false,
-    "description": "",
-    "photo_url": "",
-    "hours": {
-      "Monday": [
-        [
-          "11:00",
-          "21:00"
-        ]
-      ],
-      "Tuesday": [
-        [
-          "11:00",
-          "21:00"
-        ]
-      ],
-      "Wednesday": [
-        [
-          "11:00",
-          "21:00"
-        ]
-      ],
-      "Thursday": [
-        [
-          "11:00",
-          "21:00"
-        ]
-      ],
-      "Friday": [
-        [
-          "11:00",
-          "22:00"
-        ]
-      ],
-      "Saturday": [
-        [
-          "11:00",
-          "22:00"
-        ]
-      ],
-      "Sunday": [
-        [
-          "11:00",
-          "21:00"
-        ]
-      ]
-    },
-    "hours_raw": "Monday: 11:00 AM – 9:00 PM\nTuesday: 11:00 AM – 9:00 PM\nWednesday: 11:00 AM – 9:00 PM\nThursday: 11:00 AM – 9:00 PM\nFriday: 11:00 AM – 10:00 PM\nSaturday: 11:00 AM – 10:00 PM\nSunday: 11:00 AM – 9:00 PM",
-    "open_status": "",
-    "detail_url": "",
-    "source_url": "https://www.hfsaa.org/chicago"
-  },
-  {
-    "id": "hfsaa-r-378225477b",
-    "certifier": "HFSAA",
-    "type": "restaurant",
-    "name": "Pita Pita Mediterranean Grill",
-    "address": "200 W Randolph St, Chicago, IL 60606",
-    "city": "Chicago",
-    "county": "",
-    "chapter": "Chicago",
-    "state": "IL",
-    "state_name": "Illinois",
-    "country": "United States Of America",
-    "latitude": 41.8845913,
-    "longitude": -87.6340733,
-    "geocode_source": "",
-    "mappable": true,
-    "phone": "(312) 312-7482",
-    "website": "https://pitapita.com/locations/",
-    "status": "Certified",
-    "status_reason": "",
-    "is_live": true,
-    "expires": "",
-    "products": [],
-    "caveats": [],
-    "certification_scope": [],
-    "other_items": [],
-    "products_raw": "",
-    "needs_review": false,
-    "coord_suspect": false,
-    "description": "",
-    "photo_url": "",
-    "hours": {
-      "Monday": [
-        [
-          "10:30",
-          "20:00"
-        ]
-      ],
-      "Tuesday": [
-        [
-          "10:30",
-          "20:00"
-        ]
-      ],
-      "Wednesday": [
-        [
-          "10:30",
-          "20:00"
-        ]
-      ],
-      "Thursday": [
-        [
-          "10:30",
-          "20:00"
-        ]
-      ],
-      "Friday": [
-        [
-          "10:30",
-          "20:00"
-        ]
-      ],
-      "Saturday": [],
-      "Sunday": [
-        [
-          "12:00",
-          "19:00"
-        ]
-      ]
-    },
-    "hours_raw": "Monday: 10:30 AM – 8:00 PM\nTuesday: 10:30 AM – 8:00 PM\nWednesday: 10:30 AM – 8:00 PM\nThursday: 10:30 AM – 8:00 PM\nFriday: 10:30 AM – 8:00 PM\nSaturday: Closed\nSunday: 12:00 – 7:00 PM",
-    "open_status": "",
-    "detail_url": "",
-    "source_url": "https://www.hfsaa.org/chicago"
-  },
-  {
-    "id": "hfsaa-r-6badd06918",
-    "certifier": "HFSAA",
-    "type": "restaurant",
-    "name": "Pita Pita Mediterranean Grill",
-    "address": "211 E Roosevelt Rd, Lombard, IL 60148",
-    "city": "Lombard",
-    "county": "",
-    "chapter": "Chicago",
-    "state": "IL",
-    "state_name": "Illinois",
-    "country": "United States Of America",
-    "latitude": 41.8597222,
-    "longitude": -88.0138889,
-    "geocode_source": "",
-    "mappable": true,
-    "phone": "(630) 317-7558",
     "website": "https://pitapita.com/locations/",
     "status": "Certified",
     "status_reason": "",
@@ -43688,22 +43339,182 @@
     "source_url": "https://www.hfsaa.org/chicago"
   },
   {
-    "id": "hfsaa-r-d943ee3a79",
+    "id": "hfsaa-r-d380e35f1d",
     "certifier": "HFSAA",
     "type": "restaurant",
     "name": "Pita Pita Mediterranean Grill",
-    "address": "1467 Lee St, Des Plaines, IL 60018",
-    "city": "Des Plaines",
+    "address": "376 Illinois Rte 59 Suite 142, Naperville, IL 60540",
+    "city": "Naperville",
     "county": "",
     "chapter": "Chicago",
     "state": "IL",
     "state_name": "Illinois",
     "country": "United States Of America",
-    "latitude": 42.0265588,
-    "longitude": -87.8934401,
+    "latitude": 41.7658038,
+    "longitude": -88.2050722,
     "geocode_source": "",
     "mappable": true,
-    "phone": "(847) 258-9880",
+    "phone": "(630) 425-8185",
+    "website": "https://www.pitapita.com/locations",
+    "status": "Certified",
+    "status_reason": "",
+    "is_live": true,
+    "expires": "",
+    "products": [],
+    "caveats": [],
+    "certification_scope": [],
+    "other_items": [],
+    "products_raw": "",
+    "needs_review": false,
+    "coord_suspect": false,
+    "description": "",
+    "photo_url": "",
+    "hours": {
+      "Monday": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "Tuesday": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "Wednesday": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "Thursday": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "Friday": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "Saturday": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "Sunday": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ]
+    },
+    "hours_raw": "Monday: 11:00 AM – 9:00 PM\nTuesday: 11:00 AM – 9:00 PM\nWednesday: 11:00 AM – 9:00 PM\nThursday: 11:00 AM – 9:00 PM\nFriday: 11:00 AM – 10:00 PM\nSaturday: 11:00 AM – 10:00 PM\nSunday: 11:00 AM – 9:00 PM",
+    "open_status": "",
+    "detail_url": "",
+    "source_url": "https://www.hfsaa.org/chicago"
+  },
+  {
+    "id": "hfsaa-r-b9dd61e625",
+    "certifier": "HFSAA",
+    "type": "restaurant",
+    "name": "Pita Pita Mediterranean Grill",
+    "address": "1219 Golf Rd, Rolling Meadows, IL 60008",
+    "city": "Rolling Meadows",
+    "county": "",
+    "chapter": "Chicago",
+    "state": "IL",
+    "state_name": "Illinois",
+    "country": "United States Of America",
+    "latitude": 42.0505499,
+    "longitude": -87.9943938,
+    "geocode_source": "",
+    "mappable": true,
+    "phone": "(224) 404-4949",
+    "website": "https://pitapita.com/locations/",
+    "status": "Certified",
+    "status_reason": "",
+    "is_live": true,
+    "expires": "",
+    "products": [],
+    "caveats": [],
+    "certification_scope": [],
+    "other_items": [],
+    "products_raw": "",
+    "needs_review": false,
+    "coord_suspect": false,
+    "description": "",
+    "photo_url": "",
+    "hours": {
+      "Monday": [
+        [
+          "11:00",
+          "20:00"
+        ]
+      ],
+      "Tuesday": [
+        [
+          "11:00",
+          "20:00"
+        ]
+      ],
+      "Wednesday": [
+        [
+          "11:00",
+          "20:00"
+        ]
+      ],
+      "Thursday": [
+        [
+          "11:00",
+          "20:00"
+        ]
+      ],
+      "Friday": [
+        [
+          "11:00",
+          "20:00"
+        ]
+      ],
+      "Saturday": [
+        [
+          "11:00",
+          "20:00"
+        ]
+      ],
+      "Sunday": [
+        [
+          "12:00",
+          "20:00"
+        ]
+      ]
+    },
+    "hours_raw": "Monday: 11:00 AM – 8:00 PM\nTuesday: 11:00 AM – 8:00 PM\nWednesday: 11:00 AM – 8:00 PM\nThursday: 11:00 AM – 8:00 PM\nFriday: 11:00 AM – 8:00 PM\nSaturday: 11:00 AM – 8:00 PM\nSunday: 12:00 – 8:00 PM",
+    "open_status": "",
+    "detail_url": "",
+    "source_url": "https://www.hfsaa.org/chicago"
+  },
+  {
+    "id": "hfsaa-r-378225477b",
+    "certifier": "HFSAA",
+    "type": "restaurant",
+    "name": "Pita Pita Mediterranean Grill",
+    "address": "200 W Randolph St, Chicago, IL 60606",
+    "city": "Chicago",
+    "county": "",
+    "chapter": "Chicago",
+    "state": "IL",
+    "state_name": "Illinois",
+    "country": "United States Of America",
+    "latitude": 41.8845913,
+    "longitude": -87.6340733,
+    "geocode_source": "",
+    "mappable": true,
+    "phone": "(312) 312-7482",
     "website": "https://pitapita.com/locations/",
     "status": "Certified",
     "status_reason": "",
@@ -43722,47 +43533,42 @@
       "Monday": [
         [
           "10:30",
-          "21:00"
+          "20:00"
         ]
       ],
       "Tuesday": [
         [
           "10:30",
-          "21:00"
+          "20:00"
         ]
       ],
       "Wednesday": [
         [
           "10:30",
-          "21:00"
+          "20:00"
         ]
       ],
       "Thursday": [
         [
           "10:30",
-          "21:00"
+          "20:00"
         ]
       ],
       "Friday": [
         [
           "10:30",
-          "21:00"
+          "20:00"
         ]
       ],
-      "Saturday": [
-        [
-          "10:30",
-          "21:00"
-        ]
-      ],
+      "Saturday": [],
       "Sunday": [
         [
-          "10:30",
-          "21:00"
+          "12:00",
+          "19:00"
         ]
       ]
     },
-    "hours_raw": "Monday: 10:30 AM – 9:00 PM\nTuesday: 10:30 AM – 9:00 PM\nWednesday: 10:30 AM – 9:00 PM\nThursday: 10:30 AM – 9:00 PM\nFriday: 10:30 AM – 9:00 PM\nSaturday: 10:30 AM – 9:00 PM\nSunday: 10:30 AM – 9:00 PM",
+    "hours_raw": "Monday: 10:30 AM – 8:00 PM\nTuesday: 10:30 AM – 8:00 PM\nWednesday: 10:30 AM – 8:00 PM\nThursday: 10:30 AM – 8:00 PM\nFriday: 10:30 AM – 8:00 PM\nSaturday: Closed\nSunday: 12:00 – 7:00 PM",
     "open_status": "",
     "detail_url": "",
     "source_url": "https://www.hfsaa.org/chicago"
@@ -43848,23 +43654,258 @@
     "source_url": "https://www.hfsaa.org/chicago"
   },
   {
-    "id": "hfsaa-r-32267fbda6",
+    "id": "hfsaa-r-d943ee3a79",
     "certifier": "HFSAA",
     "type": "restaurant",
-    "name": "Pita Zone Mediterranean Grill",
-    "address": "497 South Weber Road, Bolingbrook, IL 60490",
-    "city": "Bolingbrook",
+    "name": "Pita Pita Mediterranean Grill",
+    "address": "1467 Lee St, Des Plaines, IL 60018",
+    "city": "Des Plaines",
     "county": "",
     "chapter": "Chicago",
     "state": "IL",
     "state_name": "Illinois",
     "country": "United States Of America",
-    "latitude": 41.6828977,
-    "longitude": -88.1270627,
+    "latitude": 42.0265588,
+    "longitude": -87.8934401,
     "geocode_source": "",
     "mappable": true,
-    "phone": "(630) 410-2064",
-    "website": "http://pitazone.com/",
+    "phone": "(847) 258-9880",
+    "website": "https://pitapita.com/locations/",
+    "status": "Certified",
+    "status_reason": "",
+    "is_live": true,
+    "expires": "",
+    "products": [],
+    "caveats": [],
+    "certification_scope": [],
+    "other_items": [],
+    "products_raw": "",
+    "needs_review": false,
+    "coord_suspect": false,
+    "description": "",
+    "photo_url": "",
+    "hours": {
+      "Monday": [
+        [
+          "10:30",
+          "21:00"
+        ]
+      ],
+      "Tuesday": [
+        [
+          "10:30",
+          "21:00"
+        ]
+      ],
+      "Wednesday": [
+        [
+          "10:30",
+          "21:00"
+        ]
+      ],
+      "Thursday": [
+        [
+          "10:30",
+          "21:00"
+        ]
+      ],
+      "Friday": [
+        [
+          "10:30",
+          "21:00"
+        ]
+      ],
+      "Saturday": [
+        [
+          "10:30",
+          "21:00"
+        ]
+      ],
+      "Sunday": [
+        [
+          "10:30",
+          "21:00"
+        ]
+      ]
+    },
+    "hours_raw": "Monday: 10:30 AM – 9:00 PM\nTuesday: 10:30 AM – 9:00 PM\nWednesday: 10:30 AM – 9:00 PM\nThursday: 10:30 AM – 9:00 PM\nFriday: 10:30 AM – 9:00 PM\nSaturday: 10:30 AM – 9:00 PM\nSunday: 10:30 AM – 9:00 PM",
+    "open_status": "",
+    "detail_url": "",
+    "source_url": "https://www.hfsaa.org/chicago"
+  },
+  {
+    "id": "hfsaa-r-6badd06918",
+    "certifier": "HFSAA",
+    "type": "restaurant",
+    "name": "Pita Pita Mediterranean Grill",
+    "address": "211 E Roosevelt Rd, Lombard, IL 60148",
+    "city": "Lombard",
+    "county": "",
+    "chapter": "Chicago",
+    "state": "IL",
+    "state_name": "Illinois",
+    "country": "United States Of America",
+    "latitude": 41.8597222,
+    "longitude": -88.0138889,
+    "geocode_source": "",
+    "mappable": true,
+    "phone": "(630) 317-7558",
+    "website": "https://pitapita.com/locations/",
+    "status": "Certified",
+    "status_reason": "",
+    "is_live": true,
+    "expires": "",
+    "products": [],
+    "caveats": [],
+    "certification_scope": [],
+    "other_items": [],
+    "products_raw": "",
+    "needs_review": false,
+    "coord_suspect": false,
+    "description": "",
+    "photo_url": "",
+    "hours": {
+      "Monday": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "Tuesday": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "Wednesday": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "Thursday": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "Friday": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "Saturday": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "Sunday": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ]
+    },
+    "hours_raw": "Monday: 11:00 AM – 9:00 PM\nTuesday: 11:00 AM – 9:00 PM\nWednesday: 11:00 AM – 9:00 PM\nThursday: 11:00 AM – 9:00 PM\nFriday: 11:00 AM – 10:00 PM\nSaturday: 11:00 AM – 10:00 PM\nSunday: 11:00 AM – 9:00 PM",
+    "open_status": "",
+    "detail_url": "",
+    "source_url": "https://www.hfsaa.org/chicago"
+  },
+  {
+    "id": "hfsaa-r-62a62f1caf",
+    "certifier": "HFSAA",
+    "type": "restaurant",
+    "name": "Pita Pita Mediterranean Grill",
+    "address": "705 S Seeley Ave, Chicago, IL 60612",
+    "city": "Chicago",
+    "county": "",
+    "chapter": "Chicago",
+    "state": "IL",
+    "state_name": "Illinois",
+    "country": "United States Of America",
+    "latitude": 41.873006,
+    "longitude": -87.6773672,
+    "geocode_source": "",
+    "mappable": true,
+    "phone": "(312) 445-5701",
+    "website": "https://pitapita.com/locations/",
+    "status": "Certified",
+    "status_reason": "",
+    "is_live": true,
+    "expires": "",
+    "products": [],
+    "caveats": [],
+    "certification_scope": [],
+    "other_items": [],
+    "products_raw": "",
+    "needs_review": false,
+    "coord_suspect": false,
+    "description": "",
+    "photo_url": "",
+    "hours": {
+      "Monday": [
+        [
+          "10:30",
+          "21:00"
+        ]
+      ],
+      "Tuesday": [
+        [
+          "10:30",
+          "21:00"
+        ]
+      ],
+      "Wednesday": [
+        [
+          "10:30",
+          "21:00"
+        ]
+      ],
+      "Thursday": [
+        [
+          "10:30",
+          "21:00"
+        ]
+      ],
+      "Friday": [
+        [
+          "10:30",
+          "21:00"
+        ]
+      ],
+      "Saturday": [],
+      "Sunday": [
+        [
+          "12:00",
+          "20:00"
+        ]
+      ]
+    },
+    "hours_raw": "Monday: 10:30 AM – 9:00 PM\nTuesday: 10:30 AM – 9:00 PM\nWednesday: 10:30 AM – 9:00 PM\nThursday: 10:30 AM – 9:00 PM\nFriday: 10:30 AM – 9:00 PM\nSaturday: Closed\nSunday: 12:00 – 8:00 PM",
+    "open_status": "",
+    "detail_url": "",
+    "source_url": "https://www.hfsaa.org/chicago"
+  },
+  {
+    "id": "hfsaa-r-7614c925a5",
+    "certifier": "HFSAA",
+    "type": "restaurant",
+    "name": "Pita Zone Mediterranean Grill",
+    "address": "2042 S Naperville Rd, Wheaton, IL 60189",
+    "city": "Wheaton",
+    "county": "",
+    "chapter": "Chicago",
+    "state": "IL",
+    "state_name": "Illinois",
+    "country": "United States Of America",
+    "latitude": 41.8320156,
+    "longitude": -88.1041718,
+    "geocode_source": "",
+    "mappable": true,
+    "phone": "(630) 949-2121",
+    "website": "",
     "status": "Certified",
     "status_reason": "",
     "is_live": true,
@@ -43928,23 +43969,23 @@
     "source_url": "https://www.hfsaa.org/chicago"
   },
   {
-    "id": "hfsaa-r-7614c925a5",
+    "id": "hfsaa-r-32267fbda6",
     "certifier": "HFSAA",
     "type": "restaurant",
     "name": "Pita Zone Mediterranean Grill",
-    "address": "2042 S Naperville Rd, Wheaton, IL 60189",
-    "city": "Wheaton",
+    "address": "497 South Weber Road, Bolingbrook, IL 60490",
+    "city": "Bolingbrook",
     "county": "",
     "chapter": "Chicago",
     "state": "IL",
     "state_name": "Illinois",
     "country": "United States Of America",
-    "latitude": 41.8320156,
-    "longitude": -88.1041718,
+    "latitude": 41.6828977,
+    "longitude": -88.1270627,
     "geocode_source": "",
     "mappable": true,
-    "phone": "(630) 949-2121",
-    "website": "",
+    "phone": "(630) 410-2064",
+    "website": "http://pitazone.com/",
     "status": "Certified",
     "status_reason": "",
     "is_live": true,
@@ -44168,86 +44209,6 @@
     "source_url": "https://www.hfsaa.org/bayarea"
   },
   {
-    "id": "hfsaa-r-cf4188e771",
-    "certifier": "HFSAA",
-    "type": "restaurant",
-    "name": "Pizza Track",
-    "address": "10S650 Kingery Hwy, Willowbrook, IL 60527",
-    "city": "Willowbrook",
-    "county": "",
-    "chapter": "Chicago",
-    "state": "IL",
-    "state_name": "Illinois",
-    "country": "United States Of America",
-    "latitude": 41.7180405,
-    "longitude": -87.9458383,
-    "geocode_source": "",
-    "mappable": true,
-    "phone": "(630) 655-3375",
-    "website": "http://www.pizzatrack.net/",
-    "status": "Certified",
-    "status_reason": "",
-    "is_live": true,
-    "expires": "",
-    "products": [],
-    "caveats": [],
-    "certification_scope": [],
-    "other_items": [],
-    "products_raw": "",
-    "needs_review": false,
-    "coord_suspect": false,
-    "description": "",
-    "photo_url": "",
-    "hours": {
-      "Monday": [
-        [
-          "11:30",
-          "22:00"
-        ]
-      ],
-      "Tuesday": [
-        [
-          "11:30",
-          "22:00"
-        ]
-      ],
-      "Wednesday": [
-        [
-          "11:30",
-          "22:00"
-        ]
-      ],
-      "Thursday": [
-        [
-          "11:30",
-          "22:00"
-        ]
-      ],
-      "Friday": [
-        [
-          "11:30",
-          "22:00"
-        ]
-      ],
-      "Saturday": [
-        [
-          "11:30",
-          "22:00"
-        ]
-      ],
-      "Sunday": [
-        [
-          "11:30",
-          "22:00"
-        ]
-      ]
-    },
-    "hours_raw": "Monday: 11:30 AM – 10:00 PM\nTuesday: 11:30 AM – 10:00 PM\nWednesday: 11:30 AM – 10:00 PM\nThursday: 11:30 AM – 10:00 PM\nFriday: 11:30 AM – 10:00 PM\nSaturday: 11:30 AM – 10:00 PM\nSunday: 11:30 AM – 10:00 PM",
-    "open_status": "",
-    "detail_url": "",
-    "source_url": "https://www.hfsaa.org/chicago"
-  },
-  {
     "id": "hfsaa-r-0dd0e70b02",
     "certifier": "HFSAA",
     "type": "restaurant",
@@ -44323,6 +44284,86 @@
       ]
     },
     "hours_raw": "Monday: 12:00 – 11:00 PM\nTuesday: 12:00 – 11:00 PM\nWednesday: 12:00 – 11:00 PM\nThursday: 12:00 – 11:00 PM\nFriday: 12:00 – 11:00 PM\nSaturday: 12:00 – 11:00 PM\nSunday: 12:00 – 11:00 PM",
+    "open_status": "",
+    "detail_url": "",
+    "source_url": "https://www.hfsaa.org/chicago"
+  },
+  {
+    "id": "hfsaa-r-cf4188e771",
+    "certifier": "HFSAA",
+    "type": "restaurant",
+    "name": "Pizza Track",
+    "address": "10S650 Kingery Hwy, Willowbrook, IL 60527",
+    "city": "Willowbrook",
+    "county": "",
+    "chapter": "Chicago",
+    "state": "IL",
+    "state_name": "Illinois",
+    "country": "United States Of America",
+    "latitude": 41.7180405,
+    "longitude": -87.9458383,
+    "geocode_source": "",
+    "mappable": true,
+    "phone": "(630) 655-3375",
+    "website": "http://www.pizzatrack.net/",
+    "status": "Certified",
+    "status_reason": "",
+    "is_live": true,
+    "expires": "",
+    "products": [],
+    "caveats": [],
+    "certification_scope": [],
+    "other_items": [],
+    "products_raw": "",
+    "needs_review": false,
+    "coord_suspect": false,
+    "description": "",
+    "photo_url": "",
+    "hours": {
+      "Monday": [
+        [
+          "11:30",
+          "22:00"
+        ]
+      ],
+      "Tuesday": [
+        [
+          "11:30",
+          "22:00"
+        ]
+      ],
+      "Wednesday": [
+        [
+          "11:30",
+          "22:00"
+        ]
+      ],
+      "Thursday": [
+        [
+          "11:30",
+          "22:00"
+        ]
+      ],
+      "Friday": [
+        [
+          "11:30",
+          "22:00"
+        ]
+      ],
+      "Saturday": [
+        [
+          "11:30",
+          "22:00"
+        ]
+      ],
+      "Sunday": [
+        [
+          "11:30",
+          "22:00"
+        ]
+      ]
+    },
+    "hours_raw": "Monday: 11:30 AM – 10:00 PM\nTuesday: 11:30 AM – 10:00 PM\nWednesday: 11:30 AM – 10:00 PM\nThursday: 11:30 AM – 10:00 PM\nFriday: 11:30 AM – 10:00 PM\nSaturday: 11:30 AM – 10:00 PM\nSunday: 11:30 AM – 10:00 PM",
     "open_status": "",
     "detail_url": "",
     "source_url": "https://www.hfsaa.org/chicago"
@@ -45263,86 +45304,6 @@
     "source_url": "https://www.hfsaa.org/chicago"
   },
   {
-    "id": "hfsaa-r-4cfa540f9e",
-    "certifier": "HFSAA",
-    "type": "restaurant",
-    "name": "SALT burgers + fries",
-    "address": "1920 W North Ave, Chicago, IL 60622",
-    "city": "Chicago",
-    "county": "",
-    "chapter": "Chicago",
-    "state": "IL",
-    "state_name": "Illinois",
-    "country": "United States Of America",
-    "latitude": 41.9106162,
-    "longitude": -87.6759778,
-    "geocode_source": "",
-    "mappable": true,
-    "phone": "(312) 786-5929",
-    "website": "https://www.saltchicago.com/",
-    "status": "Certified",
-    "status_reason": "",
-    "is_live": true,
-    "expires": "",
-    "products": [],
-    "caveats": [],
-    "certification_scope": [],
-    "other_items": [],
-    "products_raw": "",
-    "needs_review": false,
-    "coord_suspect": false,
-    "description": "",
-    "photo_url": "",
-    "hours": {
-      "Monday": [
-        [
-          "11:00",
-          "21:00"
-        ]
-      ],
-      "Tuesday": [
-        [
-          "11:00",
-          "21:00"
-        ]
-      ],
-      "Wednesday": [
-        [
-          "11:00",
-          "21:00"
-        ]
-      ],
-      "Thursday": [
-        [
-          "11:00",
-          "21:00"
-        ]
-      ],
-      "Friday": [
-        [
-          "11:00",
-          "22:00"
-        ]
-      ],
-      "Saturday": [
-        [
-          "11:00",
-          "22:00"
-        ]
-      ],
-      "Sunday": [
-        [
-          "11:00",
-          "22:00"
-        ]
-      ]
-    },
-    "hours_raw": "Monday: 11:00 AM – 9:00 PM\nTuesday: 11:00 AM – 9:00 PM\nWednesday: 11:00 AM – 9:00 PM\nThursday: 11:00 AM – 9:00 PM\nFriday: 11:00 AM – 10:00 PM\nSaturday: 11:00 AM – 10:00 PM\nSunday: 11:00 AM – 10:00 PM",
-    "open_status": "",
-    "detail_url": "",
-    "source_url": "https://www.hfsaa.org/chicago"
-  },
-  {
     "id": "hfsaa-r-46f805bfc7",
     "certifier": "HFSAA",
     "type": "restaurant",
@@ -45418,6 +45379,86 @@
       ]
     },
     "hours_raw": "Monday: 11:00 AM – 9:00 PM\nTuesday: 11:00 AM – 9:00 PM\nWednesday: 11:00 AM – 9:00 PM\nThursday: 11:00 AM – 9:00 PM\nFriday: 11:00 AM – 12:00 AM\nSaturday: 11:00 AM – 12:00 AM\nSunday: 11:00 AM – 10:00 PM",
+    "open_status": "",
+    "detail_url": "",
+    "source_url": "https://www.hfsaa.org/chicago"
+  },
+  {
+    "id": "hfsaa-r-4cfa540f9e",
+    "certifier": "HFSAA",
+    "type": "restaurant",
+    "name": "SALT burgers + fries",
+    "address": "1920 W North Ave, Chicago, IL 60622",
+    "city": "Chicago",
+    "county": "",
+    "chapter": "Chicago",
+    "state": "IL",
+    "state_name": "Illinois",
+    "country": "United States Of America",
+    "latitude": 41.9106162,
+    "longitude": -87.6759778,
+    "geocode_source": "",
+    "mappable": true,
+    "phone": "(312) 786-5929",
+    "website": "https://www.saltchicago.com/",
+    "status": "Certified",
+    "status_reason": "",
+    "is_live": true,
+    "expires": "",
+    "products": [],
+    "caveats": [],
+    "certification_scope": [],
+    "other_items": [],
+    "products_raw": "",
+    "needs_review": false,
+    "coord_suspect": false,
+    "description": "",
+    "photo_url": "",
+    "hours": {
+      "Monday": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "Tuesday": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "Wednesday": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "Thursday": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "Friday": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "Saturday": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "Sunday": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    },
+    "hours_raw": "Monday: 11:00 AM – 9:00 PM\nTuesday: 11:00 AM – 9:00 PM\nWednesday: 11:00 AM – 9:00 PM\nThursday: 11:00 AM – 9:00 PM\nFriday: 11:00 AM – 10:00 PM\nSaturday: 11:00 AM – 10:00 PM\nSunday: 11:00 AM – 10:00 PM",
     "open_status": "",
     "detail_url": "",
     "source_url": "https://www.hfsaa.org/chicago"
@@ -46115,163 +46156,6 @@
     "source_url": "https://www.hfsaa.org/losangeles"
   },
   {
-    "id": "hfsaa-m-39a384bdd8",
-    "certifier": "HFSAA",
-    "type": "retail_store",
-    "name": "Sham Farms [Butcher Dept Only]",
-    "address": "3050 Alafaya Trail Suite 1032, Oviedo, FL 32765",
-    "city": "Oviedo",
-    "county": "",
-    "chapter": "Orlando",
-    "state": "FL",
-    "state_name": "Florida",
-    "country": "United States Of America",
-    "latitude": 28.6252736,
-    "longitude": -81.2073597,
-    "geocode_source": "",
-    "mappable": true,
-    "phone": "(321) 765-4700",
-    "website": "",
-    "status": "Certified",
-    "status_reason": "",
-    "is_live": true,
-    "expires": "",
-    "products": [],
-    "caveats": [
-      "Butcher Dept Only"
-    ],
-    "certification_scope": [],
-    "other_items": [],
-    "products_raw": "",
-    "needs_review": false,
-    "coord_suspect": false,
-    "description": "",
-    "photo_url": "https://pmolfcjxryccsisyhhwm.supabase.co/functions/v1/public-storefront-image?type=meat_market&id=bbde8d98-208e-4a46-bb43-95834ed51e70&v=ed0ccf82-9a16-4e1e-98f7-094266581a1b",
-    "hours": {
-      "Monday": [
-        [
-          "10:00",
-          "21:00"
-        ]
-      ],
-      "Tuesday": [
-        [
-          "10:00",
-          "21:00"
-        ]
-      ],
-      "Wednesday": [
-        [
-          "10:00",
-          "21:00"
-        ]
-      ],
-      "Thursday": [
-        [
-          "10:00",
-          "21:00"
-        ]
-      ],
-      "Friday": [
-        [
-          "10:00",
-          "22:00"
-        ]
-      ],
-      "Saturday": [
-        [
-          "10:00",
-          "22:00"
-        ]
-      ],
-      "Sunday": [
-        [
-          "10:00",
-          "21:00"
-        ]
-      ]
-    },
-    "hours_raw": "Monday: 10:00 AM – 9:00 PM\nTuesday: 10:00 AM – 9:00 PM\nWednesday: 10:00 AM – 9:00 PM\nThursday: 10:00 AM – 9:00 PM\nFriday: 10:00 AM – 10:00 PM\nSaturday: 10:00 AM – 10:00 PM\nSunday: 10:00 AM – 9:00 PM",
-    "open_status": "",
-    "detail_url": "",
-    "source_url": "https://www.hfsaa.org/orlando"
-  },
-  {
-    "id": "hfsaa-r-220d845c98",
-    "certifier": "HFSAA",
-    "type": "restaurant",
-    "name": "Shawarma Express",
-    "address": "4003 Plainfield-Naperville Rd Ste 121, Naperville, IL 60564",
-    "city": "Naperville",
-    "county": "",
-    "chapter": "Chicago",
-    "state": "IL",
-    "state_name": "Illinois",
-    "country": "United States Of America",
-    "latitude": 41.6959737,
-    "longitude": -88.167429,
-    "geocode_source": "",
-    "mappable": true,
-    "phone": "(331) 757-5023",
-    "website": "https://order.toasttab.com/online/shawarma-express-naperville",
-    "status": "Certified",
-    "status_reason": "",
-    "is_live": true,
-    "expires": "",
-    "products": [],
-    "caveats": [],
-    "certification_scope": [],
-    "other_items": [],
-    "products_raw": "",
-    "needs_review": false,
-    "coord_suspect": false,
-    "description": "",
-    "photo_url": "",
-    "hours": {
-      "Monday": [],
-      "Tuesday": [
-        [
-          "11:00",
-          "22:00"
-        ]
-      ],
-      "Wednesday": [
-        [
-          "11:00",
-          "22:00"
-        ]
-      ],
-      "Thursday": [
-        [
-          "11:00",
-          "22:00"
-        ]
-      ],
-      "Friday": [
-        [
-          "11:00",
-          "22:00"
-        ]
-      ],
-      "Saturday": [
-        [
-          "11:00",
-          "22:00"
-        ]
-      ],
-      "Sunday": [
-        [
-          "11:00",
-          "22:00"
-        ]
-      ]
-    },
-    "hours_raw": "Monday: Closed\nTuesday: 11:00 AM – 10:00 PM\nWednesday: 11:00 AM – 10:00 PM\nThursday: 11:00 AM – 10:00 PM\nFriday: 11:00 AM – 10:00 PM\nSaturday: 11:00 AM – 10:00 PM\nSunday: 11:00 AM – 10:00 PM",
-    "open_status": "",
-    "detail_url": "",
-    "source_url": "https://www.hfsaa.org/chicago"
-  },
-  {
     "id": "hfsaa-r-37d204d689",
     "certifier": "HFSAA",
     "type": "restaurant",
@@ -46347,6 +46231,81 @@
       ]
     },
     "hours_raw": "Monday: 11:00 AM – 10:00 PM\nTuesday: 11:00 AM – 10:00 PM\nWednesday: 11:00 AM – 10:00 PM\nThursday: 11:00 AM – 10:00 PM\nFriday: 11:00 AM – 10:00 PM\nSaturday: 11:00 AM – 10:00 PM\nSunday: 11:00 AM – 10:00 PM",
+    "open_status": "",
+    "detail_url": "",
+    "source_url": "https://www.hfsaa.org/chicago"
+  },
+  {
+    "id": "hfsaa-r-220d845c98",
+    "certifier": "HFSAA",
+    "type": "restaurant",
+    "name": "Shawarma Express",
+    "address": "4003 Plainfield-Naperville Rd Ste 121, Naperville, IL 60564",
+    "city": "Naperville",
+    "county": "",
+    "chapter": "Chicago",
+    "state": "IL",
+    "state_name": "Illinois",
+    "country": "United States Of America",
+    "latitude": 41.6959737,
+    "longitude": -88.167429,
+    "geocode_source": "",
+    "mappable": true,
+    "phone": "(331) 757-5023",
+    "website": "https://order.toasttab.com/online/shawarma-express-naperville",
+    "status": "Certified",
+    "status_reason": "",
+    "is_live": true,
+    "expires": "",
+    "products": [],
+    "caveats": [],
+    "certification_scope": [],
+    "other_items": [],
+    "products_raw": "",
+    "needs_review": false,
+    "coord_suspect": false,
+    "description": "",
+    "photo_url": "",
+    "hours": {
+      "Monday": [],
+      "Tuesday": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "Wednesday": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "Thursday": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "Friday": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "Saturday": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "Sunday": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    },
+    "hours_raw": "Monday: Closed\nTuesday: 11:00 AM – 10:00 PM\nWednesday: 11:00 AM – 10:00 PM\nThursday: 11:00 AM – 10:00 PM\nFriday: 11:00 AM – 10:00 PM\nSaturday: 11:00 AM – 10:00 PM\nSunday: 11:00 AM – 10:00 PM",
     "open_status": "",
     "detail_url": "",
     "source_url": "https://www.hfsaa.org/chicago"
@@ -48004,6 +47963,406 @@
     "source_url": "https://www.hfsaa.org/losangeles"
   },
   {
+    "id": "hfsaa-r-7e95510377",
+    "certifier": "HFSAA",
+    "type": "restaurant",
+    "name": "The Port of Peri Peri",
+    "address": "7 W Weathersfield Way, Schaumburg, IL 60193",
+    "city": "Schaumburg",
+    "county": "",
+    "chapter": "Chicago",
+    "state": "IL",
+    "state_name": "Illinois",
+    "country": "United States Of America",
+    "latitude": 42.0159484,
+    "longitude": -88.0809143,
+    "geocode_source": "",
+    "mappable": true,
+    "phone": "(224) 353-6396",
+    "website": "https://myperiperi.com/pppschaumburg?utm_source=google",
+    "status": "Certified",
+    "status_reason": "",
+    "is_live": true,
+    "expires": "",
+    "products": [],
+    "caveats": [],
+    "certification_scope": [],
+    "other_items": [],
+    "products_raw": "",
+    "needs_review": false,
+    "coord_suspect": false,
+    "description": "",
+    "photo_url": "",
+    "hours": {
+      "Monday": [
+        [
+          "14:00",
+          "22:00"
+        ]
+      ],
+      "Tuesday": [
+        [
+          "11:00",
+          "00:00"
+        ]
+      ],
+      "Wednesday": [
+        [
+          "11:00",
+          "00:00"
+        ]
+      ],
+      "Thursday": [
+        [
+          "11:00",
+          "00:00"
+        ]
+      ],
+      "Friday": [
+        [
+          "11:00",
+          "00:00"
+        ]
+      ],
+      "Saturday": [
+        [
+          "11:00",
+          "00:00"
+        ]
+      ],
+      "Sunday": [
+        [
+          "11:00",
+          "00:00"
+        ]
+      ]
+    },
+    "hours_raw": "Monday: 2:00 – 10:00 PM\nTuesday: 11:00 AM – 12:00 AM\nWednesday: 11:00 AM – 12:00 AM\nThursday: 11:00 AM – 12:00 AM\nFriday: 11:00 AM – 12:00 AM\nSaturday: 11:00 AM – 12:00 AM\nSunday: 11:00 AM – 12:00 AM",
+    "open_status": "",
+    "detail_url": "",
+    "source_url": "https://www.hfsaa.org/chicago"
+  },
+  {
+    "id": "hfsaa-r-3263658707",
+    "certifier": "HFSAA",
+    "type": "restaurant",
+    "name": "The Port of Peri Peri",
+    "address": "1663 N Buffalo Grove Rd, Buffalo Grove, IL 60089",
+    "city": "Buffalo Grove",
+    "county": "",
+    "chapter": "Chicago",
+    "state": "IL",
+    "state_name": "Illinois",
+    "country": "United States Of America",
+    "latitude": 42.1815615,
+    "longitude": -87.964752,
+    "geocode_source": "",
+    "mappable": true,
+    "phone": "(847) 383-5689",
+    "website": "https://myperiperi.com/pppbuffalogrove?utm_source=google",
+    "status": "Certified",
+    "status_reason": "",
+    "is_live": true,
+    "expires": "",
+    "products": [],
+    "caveats": [],
+    "certification_scope": [],
+    "other_items": [],
+    "products_raw": "",
+    "needs_review": false,
+    "coord_suspect": false,
+    "description": "",
+    "photo_url": "",
+    "hours": {
+      "Monday": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "Tuesday": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "Wednesday": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "Thursday": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "Friday": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "Saturday": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "Sunday": [
+        [
+          "12:00",
+          "22:00"
+        ]
+      ]
+    },
+    "hours_raw": "Monday: 11:00 AM – 11:00 PM\nTuesday: 11:00 AM – 11:00 PM\nWednesday: 11:00 AM – 11:00 PM\nThursday: 11:00 AM – 11:00 PM\nFriday: 11:00 AM – 11:00 PM\nSaturday: 11:00 AM – 11:00 PM\nSunday: 12:00 – 10:00 PM",
+    "open_status": "",
+    "detail_url": "",
+    "source_url": "https://www.hfsaa.org/chicago"
+  },
+  {
+    "id": "hfsaa-r-0e87d2c3af",
+    "certifier": "HFSAA",
+    "type": "restaurant",
+    "name": "The Port of Peri Peri",
+    "address": "4915 Oakton St, Skokie, IL 60077",
+    "city": "Skokie",
+    "county": "",
+    "chapter": "Chicago",
+    "state": "IL",
+    "state_name": "Illinois",
+    "country": "United States Of America",
+    "latitude": 42.0260243,
+    "longitude": -87.7506912,
+    "geocode_source": "",
+    "mappable": true,
+    "phone": "(847) 675-5000",
+    "website": "https://myperiperi.com/pppskokie?utm_source=google",
+    "status": "Certified",
+    "status_reason": "",
+    "is_live": true,
+    "expires": "",
+    "products": [],
+    "caveats": [],
+    "certification_scope": [],
+    "other_items": [],
+    "products_raw": "",
+    "needs_review": false,
+    "coord_suspect": false,
+    "description": "",
+    "photo_url": "",
+    "hours": {
+      "Monday": [
+        [
+          "11:00",
+          "04:00"
+        ]
+      ],
+      "Tuesday": [
+        [
+          "11:00",
+          "04:00"
+        ]
+      ],
+      "Wednesday": [
+        [
+          "11:00",
+          "04:00"
+        ]
+      ],
+      "Thursday": [
+        [
+          "11:00",
+          "04:00"
+        ]
+      ],
+      "Friday": [
+        [
+          "11:00",
+          "04:00"
+        ]
+      ],
+      "Saturday": [
+        [
+          "11:00",
+          "04:00"
+        ]
+      ],
+      "Sunday": [
+        [
+          "12:00",
+          "04:00"
+        ]
+      ]
+    },
+    "hours_raw": "Monday: 11:00 AM – 4:00 AM\nTuesday: 11:00 AM – 4:00 AM\nWednesday: 11:00 AM – 4:00 AM\nThursday: 11:00 AM – 4:00 AM\nFriday: 11:00 AM – 4:00 AM\nSaturday: 11:00 AM – 4:00 AM\nSunday: 12:00 PM – 4:00 AM",
+    "open_status": "",
+    "detail_url": "",
+    "source_url": "https://www.hfsaa.org/chicago"
+  },
+  {
+    "id": "hfsaa-r-1b2086c82c",
+    "certifier": "HFSAA",
+    "type": "restaurant",
+    "name": "The Port of Peri Peri",
+    "address": "2540 Bethel Rd., Columbus, OH 43220",
+    "city": "Columbus",
+    "county": "",
+    "chapter": "Columbus",
+    "state": "OH",
+    "state_name": "Ohio",
+    "country": "United States Of America",
+    "latitude": 40.0661111,
+    "longitude": -83.0869477,
+    "geocode_source": "",
+    "mappable": true,
+    "phone": "(614) 664-7374",
+    "website": "https://myperiperi.com/pppcolumbus?utm_source=google",
+    "status": "Certified",
+    "status_reason": "",
+    "is_live": true,
+    "expires": "",
+    "products": [],
+    "caveats": [],
+    "certification_scope": [],
+    "other_items": [],
+    "products_raw": "",
+    "needs_review": false,
+    "coord_suspect": false,
+    "description": "",
+    "photo_url": "",
+    "hours": {
+      "Monday": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "Tuesday": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "Wednesday": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "Thursday": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "Friday": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "Saturday": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "Sunday": [
+        [
+          "12:00",
+          "22:00"
+        ]
+      ]
+    },
+    "hours_raw": "Monday: 11:00 AM – 10:00 PM\nTuesday: 11:00 AM – 10:00 PM\nWednesday: 11:00 AM – 10:00 PM\nThursday: 11:00 AM – 10:00 PM\nFriday: 11:00 AM – 11:00 PM\nSaturday: 11:00 AM – 11:00 PM\nSunday: 12:00 – 10:00 PM",
+    "open_status": "",
+    "detail_url": "",
+    "source_url": "https://www.hfsaa.org/columbus"
+  },
+  {
+    "id": "hfsaa-r-f14a9bff42",
+    "certifier": "HFSAA",
+    "type": "restaurant",
+    "name": "The Port of Peri Peri",
+    "address": "766 S Weber Rd, Bolingbrook, IL 60490",
+    "city": "Bolingbrook",
+    "county": "",
+    "chapter": "Chicago",
+    "state": "IL",
+    "state_name": "Illinois",
+    "country": "United States Of America",
+    "latitude": 41.6725168,
+    "longitude": -88.1245416,
+    "geocode_source": "",
+    "mappable": true,
+    "phone": "(630) 410-8240",
+    "website": "https://myperiperi.com/pppbolingbrook?utm_source=google",
+    "status": "Certified",
+    "status_reason": "",
+    "is_live": true,
+    "expires": "",
+    "products": [],
+    "caveats": [],
+    "certification_scope": [],
+    "other_items": [],
+    "products_raw": "",
+    "needs_review": false,
+    "coord_suspect": false,
+    "description": "",
+    "photo_url": "",
+    "hours": {
+      "Monday": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "Tuesday": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "Wednesday": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "Thursday": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "Friday": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "Saturday": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "Sunday": [
+        [
+          "12:00",
+          "21:00"
+        ]
+      ]
+    },
+    "hours_raw": "Monday: 11:00 AM – 9:00 PM\nTuesday: 11:00 AM – 9:00 PM\nWednesday: 11:00 AM – 9:00 PM\nThursday: 11:00 AM – 9:00 PM\nFriday: 11:00 AM – 9:00 PM\nSaturday: 11:00 AM – 9:00 PM\nSunday: 12:00 – 9:00 PM",
+    "open_status": "",
+    "detail_url": "",
+    "source_url": "https://www.hfsaa.org/chicago"
+  },
+  {
     "id": "hfsaa-r-c323a14fff",
     "certifier": "HFSAA",
     "type": "restaurant",
@@ -48164,343 +48523,23 @@
     "source_url": "https://www.hfsaa.org/stl"
   },
   {
-    "id": "hfsaa-r-0e87d2c3af",
+    "id": "hfsaa-r-0a5fabf51c",
     "certifier": "HFSAA",
     "type": "restaurant",
-    "name": "The Port of Peri Peri",
-    "address": "4915 Oakton St, Skokie, IL 60077",
-    "city": "Skokie",
+    "name": "The Port Of Peri Peri",
+    "address": "3283 Walnut Ave, Fremont, CA 94538",
+    "city": "Fremont",
     "county": "",
-    "chapter": "Chicago",
-    "state": "IL",
-    "state_name": "Illinois",
+    "chapter": "Bay Area",
+    "state": "CA",
+    "state_name": "California",
     "country": "United States Of America",
-    "latitude": 42.0260243,
-    "longitude": -87.7506912,
+    "latitude": 37.5502825,
+    "longitude": -121.9802989,
     "geocode_source": "",
     "mappable": true,
-    "phone": "(847) 675-5000",
-    "website": "https://myperiperi.com/pppskokie?utm_source=google",
-    "status": "Certified",
-    "status_reason": "",
-    "is_live": true,
-    "expires": "",
-    "products": [],
-    "caveats": [],
-    "certification_scope": [],
-    "other_items": [],
-    "products_raw": "",
-    "needs_review": false,
-    "coord_suspect": false,
-    "description": "",
-    "photo_url": "",
-    "hours": {
-      "Monday": [
-        [
-          "11:00",
-          "04:00"
-        ]
-      ],
-      "Tuesday": [
-        [
-          "11:00",
-          "04:00"
-        ]
-      ],
-      "Wednesday": [
-        [
-          "11:00",
-          "04:00"
-        ]
-      ],
-      "Thursday": [
-        [
-          "11:00",
-          "04:00"
-        ]
-      ],
-      "Friday": [
-        [
-          "11:00",
-          "04:00"
-        ]
-      ],
-      "Saturday": [
-        [
-          "11:00",
-          "04:00"
-        ]
-      ],
-      "Sunday": [
-        [
-          "12:00",
-          "04:00"
-        ]
-      ]
-    },
-    "hours_raw": "Monday: 11:00 AM – 4:00 AM\nTuesday: 11:00 AM – 4:00 AM\nWednesday: 11:00 AM – 4:00 AM\nThursday: 11:00 AM – 4:00 AM\nFriday: 11:00 AM – 4:00 AM\nSaturday: 11:00 AM – 4:00 AM\nSunday: 12:00 PM – 4:00 AM",
-    "open_status": "",
-    "detail_url": "",
-    "source_url": "https://www.hfsaa.org/chicago"
-  },
-  {
-    "id": "hfsaa-r-f14a9bff42",
-    "certifier": "HFSAA",
-    "type": "restaurant",
-    "name": "The Port of Peri Peri",
-    "address": "766 S Weber Rd, Bolingbrook, IL 60490",
-    "city": "Bolingbrook",
-    "county": "",
-    "chapter": "Chicago",
-    "state": "IL",
-    "state_name": "Illinois",
-    "country": "United States Of America",
-    "latitude": 41.6725168,
-    "longitude": -88.1245416,
-    "geocode_source": "",
-    "mappable": true,
-    "phone": "(630) 410-8240",
-    "website": "https://myperiperi.com/pppbolingbrook?utm_source=google",
-    "status": "Certified",
-    "status_reason": "",
-    "is_live": true,
-    "expires": "",
-    "products": [],
-    "caveats": [],
-    "certification_scope": [],
-    "other_items": [],
-    "products_raw": "",
-    "needs_review": false,
-    "coord_suspect": false,
-    "description": "",
-    "photo_url": "",
-    "hours": {
-      "Monday": [
-        [
-          "11:00",
-          "21:00"
-        ]
-      ],
-      "Tuesday": [
-        [
-          "11:00",
-          "21:00"
-        ]
-      ],
-      "Wednesday": [
-        [
-          "11:00",
-          "21:00"
-        ]
-      ],
-      "Thursday": [
-        [
-          "11:00",
-          "21:00"
-        ]
-      ],
-      "Friday": [
-        [
-          "11:00",
-          "21:00"
-        ]
-      ],
-      "Saturday": [
-        [
-          "11:00",
-          "21:00"
-        ]
-      ],
-      "Sunday": [
-        [
-          "12:00",
-          "21:00"
-        ]
-      ]
-    },
-    "hours_raw": "Monday: 11:00 AM – 9:00 PM\nTuesday: 11:00 AM – 9:00 PM\nWednesday: 11:00 AM – 9:00 PM\nThursday: 11:00 AM – 9:00 PM\nFriday: 11:00 AM – 9:00 PM\nSaturday: 11:00 AM – 9:00 PM\nSunday: 12:00 – 9:00 PM",
-    "open_status": "",
-    "detail_url": "",
-    "source_url": "https://www.hfsaa.org/chicago"
-  },
-  {
-    "id": "hfsaa-r-3263658707",
-    "certifier": "HFSAA",
-    "type": "restaurant",
-    "name": "The Port of Peri Peri",
-    "address": "1663 N Buffalo Grove Rd, Buffalo Grove, IL 60089",
-    "city": "Buffalo Grove",
-    "county": "",
-    "chapter": "Chicago",
-    "state": "IL",
-    "state_name": "Illinois",
-    "country": "United States Of America",
-    "latitude": 42.1815615,
-    "longitude": -87.964752,
-    "geocode_source": "",
-    "mappable": true,
-    "phone": "(847) 383-5689",
-    "website": "https://myperiperi.com/pppbuffalogrove?utm_source=google",
-    "status": "Certified",
-    "status_reason": "",
-    "is_live": true,
-    "expires": "",
-    "products": [],
-    "caveats": [],
-    "certification_scope": [],
-    "other_items": [],
-    "products_raw": "",
-    "needs_review": false,
-    "coord_suspect": false,
-    "description": "",
-    "photo_url": "",
-    "hours": {
-      "Monday": [
-        [
-          "11:00",
-          "23:00"
-        ]
-      ],
-      "Tuesday": [
-        [
-          "11:00",
-          "23:00"
-        ]
-      ],
-      "Wednesday": [
-        [
-          "11:00",
-          "23:00"
-        ]
-      ],
-      "Thursday": [
-        [
-          "11:00",
-          "23:00"
-        ]
-      ],
-      "Friday": [
-        [
-          "11:00",
-          "23:00"
-        ]
-      ],
-      "Saturday": [
-        [
-          "11:00",
-          "23:00"
-        ]
-      ],
-      "Sunday": [
-        [
-          "12:00",
-          "22:00"
-        ]
-      ]
-    },
-    "hours_raw": "Monday: 11:00 AM – 11:00 PM\nTuesday: 11:00 AM – 11:00 PM\nWednesday: 11:00 AM – 11:00 PM\nThursday: 11:00 AM – 11:00 PM\nFriday: 11:00 AM – 11:00 PM\nSaturday: 11:00 AM – 11:00 PM\nSunday: 12:00 – 10:00 PM",
-    "open_status": "",
-    "detail_url": "",
-    "source_url": "https://www.hfsaa.org/chicago"
-  },
-  {
-    "id": "hfsaa-r-7e95510377",
-    "certifier": "HFSAA",
-    "type": "restaurant",
-    "name": "The Port of Peri Peri",
-    "address": "7 W Weathersfield Way, Schaumburg, IL 60193",
-    "city": "Schaumburg",
-    "county": "",
-    "chapter": "Chicago",
-    "state": "IL",
-    "state_name": "Illinois",
-    "country": "United States Of America",
-    "latitude": 42.0159484,
-    "longitude": -88.0809143,
-    "geocode_source": "",
-    "mappable": true,
-    "phone": "(224) 353-6396",
-    "website": "https://myperiperi.com/pppschaumburg?utm_source=google",
-    "status": "Certified",
-    "status_reason": "",
-    "is_live": true,
-    "expires": "",
-    "products": [],
-    "caveats": [],
-    "certification_scope": [],
-    "other_items": [],
-    "products_raw": "",
-    "needs_review": false,
-    "coord_suspect": false,
-    "description": "",
-    "photo_url": "",
-    "hours": {
-      "Monday": [
-        [
-          "14:00",
-          "22:00"
-        ]
-      ],
-      "Tuesday": [
-        [
-          "11:00",
-          "00:00"
-        ]
-      ],
-      "Wednesday": [
-        [
-          "11:00",
-          "00:00"
-        ]
-      ],
-      "Thursday": [
-        [
-          "11:00",
-          "00:00"
-        ]
-      ],
-      "Friday": [
-        [
-          "11:00",
-          "00:00"
-        ]
-      ],
-      "Saturday": [
-        [
-          "11:00",
-          "00:00"
-        ]
-      ],
-      "Sunday": [
-        [
-          "11:00",
-          "00:00"
-        ]
-      ]
-    },
-    "hours_raw": "Monday: 2:00 – 10:00 PM\nTuesday: 11:00 AM – 12:00 AM\nWednesday: 11:00 AM – 12:00 AM\nThursday: 11:00 AM – 12:00 AM\nFriday: 11:00 AM – 12:00 AM\nSaturday: 11:00 AM – 12:00 AM\nSunday: 11:00 AM – 12:00 AM",
-    "open_status": "",
-    "detail_url": "",
-    "source_url": "https://www.hfsaa.org/chicago"
-  },
-  {
-    "id": "hfsaa-r-1b2086c82c",
-    "certifier": "HFSAA",
-    "type": "restaurant",
-    "name": "The Port of Peri Peri",
-    "address": "2540 Bethel Rd., Columbus, OH 43220",
-    "city": "Columbus",
-    "county": "",
-    "chapter": "Columbus",
-    "state": "OH",
-    "state_name": "Ohio",
-    "country": "United States Of America",
-    "latitude": 40.0661111,
-    "longitude": -83.0869477,
-    "geocode_source": "",
-    "mappable": true,
-    "phone": "(614) 664-7374",
-    "website": "https://myperiperi.com/pppcolumbus?utm_source=google",
+    "phone": "(510) 256-9901",
+    "website": "https://myperiperi.com/pppfremont?utm_source=google",
     "status": "Certified",
     "status_reason": "",
     "is_live": true,
@@ -48561,7 +48600,7 @@
     "hours_raw": "Monday: 11:00 AM – 10:00 PM\nTuesday: 11:00 AM – 10:00 PM\nWednesday: 11:00 AM – 10:00 PM\nThursday: 11:00 AM – 10:00 PM\nFriday: 11:00 AM – 11:00 PM\nSaturday: 11:00 AM – 11:00 PM\nSunday: 12:00 – 10:00 PM",
     "open_status": "",
     "detail_url": "",
-    "source_url": "https://www.hfsaa.org/columbus"
+    "source_url": "https://www.hfsaa.org/bayarea"
   },
   {
     "id": "hfsaa-r-dfa7e4374f",
@@ -48642,86 +48681,6 @@
     "open_status": "",
     "detail_url": "",
     "source_url": "https://www.hfsaa.org/chicago"
-  },
-  {
-    "id": "hfsaa-r-0a5fabf51c",
-    "certifier": "HFSAA",
-    "type": "restaurant",
-    "name": "The Port Of Peri Peri",
-    "address": "3283 Walnut Ave, Fremont, CA 94538",
-    "city": "Fremont",
-    "county": "",
-    "chapter": "Bay Area",
-    "state": "CA",
-    "state_name": "California",
-    "country": "United States Of America",
-    "latitude": 37.5502825,
-    "longitude": -121.9802989,
-    "geocode_source": "",
-    "mappable": true,
-    "phone": "(510) 256-9901",
-    "website": "https://myperiperi.com/pppfremont?utm_source=google",
-    "status": "Certified",
-    "status_reason": "",
-    "is_live": true,
-    "expires": "",
-    "products": [],
-    "caveats": [],
-    "certification_scope": [],
-    "other_items": [],
-    "products_raw": "",
-    "needs_review": false,
-    "coord_suspect": false,
-    "description": "",
-    "photo_url": "",
-    "hours": {
-      "Monday": [
-        [
-          "11:00",
-          "22:00"
-        ]
-      ],
-      "Tuesday": [
-        [
-          "11:00",
-          "22:00"
-        ]
-      ],
-      "Wednesday": [
-        [
-          "11:00",
-          "22:00"
-        ]
-      ],
-      "Thursday": [
-        [
-          "11:00",
-          "22:00"
-        ]
-      ],
-      "Friday": [
-        [
-          "11:00",
-          "23:00"
-        ]
-      ],
-      "Saturday": [
-        [
-          "11:00",
-          "23:00"
-        ]
-      ],
-      "Sunday": [
-        [
-          "12:00",
-          "22:00"
-        ]
-      ]
-    },
-    "hours_raw": "Monday: 11:00 AM – 10:00 PM\nTuesday: 11:00 AM – 10:00 PM\nWednesday: 11:00 AM – 10:00 PM\nThursday: 11:00 AM – 10:00 PM\nFriday: 11:00 AM – 11:00 PM\nSaturday: 11:00 AM – 11:00 PM\nSunday: 12:00 – 10:00 PM",
-    "open_status": "",
-    "detail_url": "",
-    "source_url": "https://www.hfsaa.org/bayarea"
   },
   {
     "id": "hfsaa-r-4bd1fa69db",
@@ -49805,86 +49764,6 @@
     "source_url": "https://www.hfsaa.org/chicago"
   },
   {
-    "id": "hfsaa-r-d283c8aeb4",
-    "certifier": "HFSAA",
-    "type": "restaurant",
-    "name": "YAAAS TEA Farmingdale",
-    "address": "118 Secatogue Ave, Farmingdale, NY 11735",
-    "city": "Farmingdale",
-    "county": "",
-    "chapter": "New York",
-    "state": "NY",
-    "state_name": "New York",
-    "country": "United States Of America",
-    "latitude": 40.735087,
-    "longitude": -73.4431485,
-    "geocode_source": "",
-    "mappable": true,
-    "phone": "(516) 454-8888",
-    "website": "https://yaaastea.com/bio",
-    "status": "Certified",
-    "status_reason": "",
-    "is_live": true,
-    "expires": "",
-    "products": [],
-    "caveats": [],
-    "certification_scope": [],
-    "other_items": [],
-    "products_raw": "",
-    "needs_review": false,
-    "coord_suspect": false,
-    "description": "",
-    "photo_url": "",
-    "hours": {
-      "Monday": [
-        [
-          "07:00",
-          "20:30"
-        ]
-      ],
-      "Tuesday": [
-        [
-          "07:00",
-          "20:30"
-        ]
-      ],
-      "Wednesday": [
-        [
-          "07:00",
-          "20:30"
-        ]
-      ],
-      "Thursday": [
-        [
-          "07:00",
-          "20:30"
-        ]
-      ],
-      "Friday": [
-        [
-          "07:00",
-          "21:00"
-        ]
-      ],
-      "Saturday": [
-        [
-          "07:00",
-          "21:00"
-        ]
-      ],
-      "Sunday": [
-        [
-          "07:00",
-          "20:30"
-        ]
-      ]
-    },
-    "hours_raw": "Monday: 7:00 AM – 8:30 PM\nTuesday: 7:00 AM – 8:30 PM\nWednesday: 7:00 AM – 8:30 PM\nThursday: 7:00 AM – 8:30 PM\nFriday: 7:00 AM – 9:00 PM\nSaturday: 7:00 AM – 9:00 PM\nSunday: 7:00 AM – 8:30 PM",
-    "open_status": "",
-    "detail_url": "",
-    "source_url": "https://www.hfsaa.org/newyork"
-  },
-  {
     "id": "hfsaa-r-b05cb79074",
     "certifier": "HFSAA",
     "type": "restaurant",
@@ -50040,86 +49919,6 @@
     "source_url": "https://www.hfsaa.org/bayarea"
   },
   {
-    "id": "hfsaa-r-31d0d5391b",
-    "certifier": "HFSAA",
-    "type": "restaurant",
-    "name": "Zabiha Burger & Fries",
-    "address": "44-03 Kissena Blvd, Queens, NY 11355",
-    "city": "Queens",
-    "county": "",
-    "chapter": "New York",
-    "state": "NY",
-    "state_name": "New York",
-    "country": "United States Of America",
-    "latitude": 40.7538203,
-    "longitude": -73.8223781,
-    "geocode_source": "",
-    "mappable": true,
-    "phone": "(347) 368-4297",
-    "website": "https://www.ubereats.com/store/zabiha-burger-%26-fries/jiSb7x3DWbCYIaVHlS-cug?srsltid=AfmBOopJGK9onBu8IvWFibA7jRL4VPNGmyt87FZpkS6UZmaJDA6W3FQX",
-    "status": "Certified",
-    "status_reason": "",
-    "is_live": true,
-    "expires": "",
-    "products": [],
-    "caveats": [],
-    "certification_scope": [],
-    "other_items": [],
-    "products_raw": "",
-    "needs_review": false,
-    "coord_suspect": false,
-    "description": "",
-    "photo_url": "",
-    "hours": {
-      "Monday": [
-        [
-          "11:00",
-          "02:00"
-        ]
-      ],
-      "Tuesday": [
-        [
-          "11:00",
-          "02:00"
-        ]
-      ],
-      "Wednesday": [
-        [
-          "11:00",
-          "02:00"
-        ]
-      ],
-      "Thursday": [
-        [
-          "11:00",
-          "02:00"
-        ]
-      ],
-      "Friday": [
-        [
-          "11:00",
-          "02:00"
-        ]
-      ],
-      "Saturday": [
-        [
-          "11:00",
-          "02:00"
-        ]
-      ],
-      "Sunday": [
-        [
-          "11:00",
-          "02:00"
-        ]
-      ]
-    },
-    "hours_raw": "Monday: 11:00 AM – 2:00 AM\nTuesday: 11:00 AM – 2:00 AM\nWednesday: 11:00 AM – 2:00 AM\nThursday: 11:00 AM – 2:00 AM\nFriday: 11:00 AM – 2:00 AM\nSaturday: 11:00 AM – 2:00 AM\nSunday: 11:00 AM – 2:00 AM",
-    "open_status": "",
-    "detail_url": "",
-    "source_url": "https://www.hfsaa.org/newyork"
-  },
-  {
     "id": "hfsaa-r-8d7a98d57f",
     "certifier": "HFSAA",
     "type": "restaurant",
@@ -50195,6 +49994,86 @@
       ]
     },
     "hours_raw": "Monday: 12:00 PM – 1:00 AM\nTuesday: 12:00 PM – 1:00 AM\nWednesday: 12:00 PM – 1:00 AM\nThursday: 12:00 PM – 1:00 AM\nFriday: 12:00 PM – 2:00 AM\nSaturday: 12:00 PM – 2:00 AM\nSunday: 12:00 PM – 1:00 AM",
+    "open_status": "",
+    "detail_url": "",
+    "source_url": "https://www.hfsaa.org/newyork"
+  },
+  {
+    "id": "hfsaa-r-31d0d5391b",
+    "certifier": "HFSAA",
+    "type": "restaurant",
+    "name": "Zabiha Burger & Fries",
+    "address": "44-03 Kissena Blvd, Queens, NY 11355",
+    "city": "Queens",
+    "county": "",
+    "chapter": "New York",
+    "state": "NY",
+    "state_name": "New York",
+    "country": "United States Of America",
+    "latitude": 40.7538203,
+    "longitude": -73.8223781,
+    "geocode_source": "",
+    "mappable": true,
+    "phone": "(347) 368-4297",
+    "website": "https://www.ubereats.com/store/zabiha-burger-%26-fries/jiSb7x3DWbCYIaVHlS-cug?srsltid=AfmBOopJGK9onBu8IvWFibA7jRL4VPNGmyt87FZpkS6UZmaJDA6W3FQX",
+    "status": "Certified",
+    "status_reason": "",
+    "is_live": true,
+    "expires": "",
+    "products": [],
+    "caveats": [],
+    "certification_scope": [],
+    "other_items": [],
+    "products_raw": "",
+    "needs_review": false,
+    "coord_suspect": false,
+    "description": "",
+    "photo_url": "",
+    "hours": {
+      "Monday": [
+        [
+          "11:00",
+          "02:00"
+        ]
+      ],
+      "Tuesday": [
+        [
+          "11:00",
+          "02:00"
+        ]
+      ],
+      "Wednesday": [
+        [
+          "11:00",
+          "02:00"
+        ]
+      ],
+      "Thursday": [
+        [
+          "11:00",
+          "02:00"
+        ]
+      ],
+      "Friday": [
+        [
+          "11:00",
+          "02:00"
+        ]
+      ],
+      "Saturday": [
+        [
+          "11:00",
+          "02:00"
+        ]
+      ],
+      "Sunday": [
+        [
+          "11:00",
+          "02:00"
+        ]
+      ]
+    },
+    "hours_raw": "Monday: 11:00 AM – 2:00 AM\nTuesday: 11:00 AM – 2:00 AM\nWednesday: 11:00 AM – 2:00 AM\nThursday: 11:00 AM – 2:00 AM\nFriday: 11:00 AM – 2:00 AM\nSaturday: 11:00 AM – 2:00 AM\nSunday: 11:00 AM – 2:00 AM",
     "open_status": "",
     "detail_url": "",
     "source_url": "https://www.hfsaa.org/newyork"
@@ -50672,86 +50551,6 @@
     "source_url": "https://www.hfsaa.org/maryland"
   },
   {
-    "id": "hfsaa-r-44c0d48378",
-    "certifier": "HFSAA",
-    "type": "restaurant",
-    "name": "Zingsters",
-    "address": "4169 Cushing Pkwy, Fremont, CA 94538",
-    "city": "Fremont",
-    "county": "",
-    "chapter": "Bay Area",
-    "state": "CA",
-    "state_name": "California",
-    "country": "United States Of America",
-    "latitude": 37.4911653,
-    "longitude": -121.950244,
-    "geocode_source": "",
-    "mappable": true,
-    "phone": "(510) 771-9899",
-    "website": "https://zingsters.us/",
-    "status": "Certified",
-    "status_reason": "",
-    "is_live": true,
-    "expires": "",
-    "products": [],
-    "caveats": [],
-    "certification_scope": [],
-    "other_items": [],
-    "products_raw": "",
-    "needs_review": false,
-    "coord_suspect": false,
-    "description": "",
-    "photo_url": "",
-    "hours": {
-      "Monday": [
-        [
-          "11:00",
-          "00:00"
-        ]
-      ],
-      "Tuesday": [
-        [
-          "11:00",
-          "00:00"
-        ]
-      ],
-      "Wednesday": [
-        [
-          "11:00",
-          "00:00"
-        ]
-      ],
-      "Thursday": [
-        [
-          "11:00",
-          "00:00"
-        ]
-      ],
-      "Friday": [
-        [
-          "11:00",
-          "01:00"
-        ]
-      ],
-      "Saturday": [
-        [
-          "11:00",
-          "01:00"
-        ]
-      ],
-      "Sunday": [
-        [
-          "11:00",
-          "01:00"
-        ]
-      ]
-    },
-    "hours_raw": "Monday: 11:00 AM – 12:00 AM\nTuesday: 11:00 AM – 12:00 AM\nWednesday: 11:00 AM – 12:00 AM\nThursday: 11:00 AM – 12:00 AM\nFriday: 11:00 AM – 1:00 AM\nSaturday: 11:00 AM – 1:00 AM\nSunday: 11:00 AM – 1:00 AM",
-    "open_status": "",
-    "detail_url": "",
-    "source_url": "https://www.hfsaa.org/bayarea"
-  },
-  {
     "id": "hfsaa-r-7fe5f44062",
     "certifier": "HFSAA",
     "type": "restaurant",
@@ -50827,6 +50626,86 @@
       ]
     },
     "hours_raw": "Monday: 11:00 AM – 12:00 AM\nTuesday: 11:00 AM – 12:00 AM\nWednesday: 11:00 AM – 12:00 AM\nThursday: 11:00 AM – 12:00 AM\nFriday: 11:00 AM – 12:00 AM\nSaturday: 11:00 AM – 12:00 AM\nSunday: 11:00 AM – 12:00 AM",
+    "open_status": "",
+    "detail_url": "",
+    "source_url": "https://www.hfsaa.org/bayarea"
+  },
+  {
+    "id": "hfsaa-r-44c0d48378",
+    "certifier": "HFSAA",
+    "type": "restaurant",
+    "name": "Zingsters",
+    "address": "4169 Cushing Pkwy, Fremont, CA 94538",
+    "city": "Fremont",
+    "county": "",
+    "chapter": "Bay Area",
+    "state": "CA",
+    "state_name": "California",
+    "country": "United States Of America",
+    "latitude": 37.4911653,
+    "longitude": -121.950244,
+    "geocode_source": "",
+    "mappable": true,
+    "phone": "(510) 771-9899",
+    "website": "https://zingsters.us/",
+    "status": "Certified",
+    "status_reason": "",
+    "is_live": true,
+    "expires": "",
+    "products": [],
+    "caveats": [],
+    "certification_scope": [],
+    "other_items": [],
+    "products_raw": "",
+    "needs_review": false,
+    "coord_suspect": false,
+    "description": "",
+    "photo_url": "",
+    "hours": {
+      "Monday": [
+        [
+          "11:00",
+          "00:00"
+        ]
+      ],
+      "Tuesday": [
+        [
+          "11:00",
+          "00:00"
+        ]
+      ],
+      "Wednesday": [
+        [
+          "11:00",
+          "00:00"
+        ]
+      ],
+      "Thursday": [
+        [
+          "11:00",
+          "00:00"
+        ]
+      ],
+      "Friday": [
+        [
+          "11:00",
+          "01:00"
+        ]
+      ],
+      "Saturday": [
+        [
+          "11:00",
+          "01:00"
+        ]
+      ],
+      "Sunday": [
+        [
+          "11:00",
+          "01:00"
+        ]
+      ]
+    },
+    "hours_raw": "Monday: 11:00 AM – 12:00 AM\nTuesday: 11:00 AM – 12:00 AM\nWednesday: 11:00 AM – 12:00 AM\nThursday: 11:00 AM – 12:00 AM\nFriday: 11:00 AM – 1:00 AM\nSaturday: 11:00 AM – 1:00 AM\nSunday: 11:00 AM – 1:00 AM",
     "open_status": "",
     "detail_url": "",
     "source_url": "https://www.hfsaa.org/bayarea"
