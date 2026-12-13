@@ -201,7 +201,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 9:00 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/india-market-2",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -240,7 +240,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:00 AM",
+    "open_status": "Open now Closes at 9:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/yay-nuts",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -527,7 +527,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:00 AM",
+    "open_status": "Open now Closes at 9:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/bengal-halal-meat-farm",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -609,7 +609,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 8:00 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/al-salam-bakery",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -688,7 +688,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/bbq-chicken-waukegan",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -770,7 +770,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:00 AM",
+    "open_status": "Open now Closes at 9:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/prime-halal-market",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -1013,7 +1013,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:00 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/souq-kitchen",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -1097,7 +1097,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 9:00 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/hamza-slaughterhouse",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -1372,7 +1372,7 @@
     "status": "Certified",
     "status_reason": "",
     "is_live": true,
-    "expires": "2026-12-31",
+    "expires": "2027-12-31",
     "products": [
       "Chicken",
       "Lamb",
@@ -1457,7 +1457,7 @@
     "status": "Certified",
     "status_reason": "",
     "is_live": true,
-    "expires": "2026-12-31",
+    "expires": "2027-12-31",
     "products": [
       "Chicken",
       "Lamb",
@@ -1761,7 +1761,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:00 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/salam-market",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -1965,7 +1965,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:30 AM",
+    "open_status": "Open now Closes at 8:30 PM",
     "detail_url": "https://hmsusa.org/certified-detail/al-barakah-halal-meat-duluth",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -2008,7 +2008,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:30 AM",
+    "open_status": "Open now Closes at 8:30 PM",
     "detail_url": "https://hmsusa.org/certified-detail/al-barakah-halal-meat-decatur",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -2155,7 +2155,7 @@
     "status": "Certified",
     "status_reason": "",
     "is_live": true,
-    "expires": "2026-12-07",
+    "expires": "2027-12-31",
     "products": [
       "Chicken",
       "Lamb",
@@ -2361,7 +2361,7 @@
     "status": "Certified",
     "status_reason": "",
     "is_live": true,
-    "expires": "2026-12-02",
+    "expires": "2027-12-31",
     "products": [
       "Chicken",
       "Beef"
@@ -2792,7 +2792,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:00 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/texas-hand-slaughter-halal-meat",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -3201,7 +3201,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 7:30 AM",
+    "open_status": "Closed now Opens Monday at 7:30 AM",
     "detail_url": "https://hmsusa.org/certified-detail/pennsylvania-poultry-farms",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -3531,7 +3531,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/emaan-grocery-halal-meat",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -4277,7 +4277,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 11:00 PM",
+    "open_status": "Open now Closes at 10:30 PM",
     "detail_url": "https://hmsusa.org/certified-detail/shahirizada-fresh-meat-market",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -5047,7 +5047,7 @@
     "status": "Certified",
     "status_reason": "",
     "is_live": true,
-    "expires": "2026-12-31",
+    "expires": "2027-12-31",
     "products": [
       "Chicken",
       "Lamb",
@@ -5346,7 +5346,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:00 PM",
+    "open_status": "Open now Closes at 9:30 PM",
     "detail_url": "https://hmsusa.org/certified-detail/mirchi-boyz",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -5716,7 +5716,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 12:00 AM",
+    "open_status": "Open now Closes at 2:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/sothern-burn-chicken",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -6219,7 +6219,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 9:00 PM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/rezas-restaurant",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -6259,7 +6259,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 12:00 PM",
+    "open_status": "Open now Closes at 9:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/byrds-hot-chicken",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -6302,7 +6302,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 8:00 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/market-place-on-oakton-only-products-labeled-as-hms",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -6919,7 +6919,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:00 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/subzi-mundi",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -7045,7 +7045,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:00 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/al-hijrah-meat-grocery",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -7294,7 +7294,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Open now Closes at 9:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/ahar-restaurant",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -7416,7 +7416,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:30 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/zabiha-chicken-and-sub",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -8032,7 +8032,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 12:00 PM",
+    "open_status": "Closed now Opens Monday at 11:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/prime-distribution",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -8239,7 +8239,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 11:00 PM",
+    "open_status": "Open now Closes at 12:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/barbq-tonight",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -8526,7 +8526,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 9:00 PM",
+    "open_status": "Open now Closes at 9:30 PM",
     "detail_url": "https://hmsusa.org/certified-detail/zeenat-by-mariam-aslam-2",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -8593,7 +8593,7 @@
     "status": "Certified",
     "status_reason": "",
     "is_live": true,
-    "expires": "2026-12-31",
+    "expires": "2027-12-31",
     "products": [
       "Chicken",
       "Lamb",
@@ -8822,7 +8822,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:30 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/indopak-halal-fresh-market-1",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -9905,7 +9905,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:00 AM",
+    "open_status": "Closed now Opens Thursday at 10:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/cafe-bethak",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -10299,7 +10299,7 @@
     "status": "Certified",
     "status_reason": "",
     "is_live": true,
-    "expires": "2026-12-31",
+    "expires": "2027-12-31",
     "products": [
       "Lamb",
       "Goat",
@@ -10315,7 +10315,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 9:00 AM",
+    "open_status": "Closed now Opens Monday at 7:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/chawdhury-farm-meat-processing",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -10358,7 +10358,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:00 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/spice-bazaar",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -10606,7 +10606,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 9:00 AM",
+    "open_status": "Closed now Opens Monday at 9:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/pinn-oak-farms",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -10958,7 +10958,7 @@
     "status": "Certified",
     "status_reason": "",
     "is_live": true,
-    "expires": "2026-12-31",
+    "expires": "2027-12-31",
     "products": [
       "Chicken",
       "Lamb",
@@ -11302,7 +11302,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 9:00 AM",
+    "open_status": "Open now Closes at 8:30 PM",
     "detail_url": "https://hmsusa.org/certified-detail/watan-market",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -11327,7 +11327,7 @@
     "status": "Certified",
     "status_reason": "",
     "is_live": true,
-    "expires": "2026-12-31",
+    "expires": "2027-12-31",
     "products": [
       "Chicken",
       "Lamb",
@@ -11387,7 +11387,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 9:00 AM",
+    "open_status": "Closed now Opens Monday at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/ali-traders-inc",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -11840,7 +11840,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 9:00 AM",
+    "open_status": "Closed now Opens Monday at 9:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/orange-grove-market-slaughter-house-distributor",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -12128,7 +12128,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:00 AM",
+    "open_status": "Closed now Opens Monday at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/legacy-agricultural-farms",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -12210,7 +12210,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:00 AM",
+    "open_status": "Closed now Opens tomorrow at 9:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/imperial-farms",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -12253,7 +12253,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 9:00 AM",
+    "open_status": "Closed now Opens Monday at 9:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/new-hira-farms",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -12417,7 +12417,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 9:00 AM",
+    "open_status": "Open now Closes at 5:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/hayters-farm",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -12459,7 +12459,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 9:00 AM",
+    "open_status": "Closed now Opens Monday at 9:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/baraka-halal",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -12623,7 +12623,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 7:00 AM",
+    "open_status": "Closed now Opens Monday at 7:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/star-packing",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -12748,7 +12748,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 7:00 AM",
+    "open_status": "Closed now Opens Monday at 7:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/harbs-farm-halal-meat-packing",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -12830,7 +12830,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 8:00 AM",
+    "open_status": "Closed now Opens Monday at 7:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/dillsburg-halal-meat",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -12950,7 +12950,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 7:00 AM",
+    "open_status": "Open now Closes at 12:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/locust-point-farms",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -13197,7 +13197,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 8:00 AM",
+    "open_status": "Closed now Opens Monday at 7:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/herscher-al-bawadi-halal-meat-locker",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -13320,7 +13320,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 9:00 AM",
+    "open_status": "Closed now Opens Monday at 7:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/chaudhry-halal-meats",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -13470,7 +13470,7 @@
     "status": "Certified",
     "status_reason": "",
     "is_live": true,
-    "expires": "2026-12-31",
+    "expires": "2027-12-31",
     "products": [
       "Chicken",
       "Lamb",
@@ -13567,7 +13567,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens Sunday at Open 24 hours",
+    "open_status": "Closed now Opens tomorrow at Open 24 hours",
     "detail_url": "https://hmsusa.org/certified-detail/superior-farms-m-5883",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -13807,7 +13807,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 8:00 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/chicago-live-poultry",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -13929,7 +13929,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 8:00 AM",
+    "open_status": "Closed now Opens Monday at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/sibukhari-waqas-muslim",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -13970,7 +13970,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 7:00 AM",
+    "open_status": "Closed now Opens Monday at 7:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/brewer-livestock-meat",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -14014,7 +14014,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:00 PM",
+    "open_status": "Closed now Opens Monday at 11:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/halal-meats-and-provisions",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -14059,7 +14059,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:00 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/al-falah-meats-1",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -14187,7 +14187,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:00 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/dfw-halal-meat",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -14939,7 +14939,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:30 AM",
+    "open_status": "Open now Closes at 8:30 PM",
     "detail_url": "https://hmsusa.org/certified-detail/daily-foods-and-halal-market",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -15423,7 +15423,7 @@
     "status": "Certified",
     "status_reason": "",
     "is_live": true,
-    "expires": "2026-12-31",
+    "expires": "2027-12-31",
     "products": [
       "Chicken",
       "Lamb",
@@ -15654,7 +15654,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 12:00 AM",
+    "open_status": "Open now Open 24 hours",
     "detail_url": "https://hmsusa.org/certified-detail/mannan-halal-supermarket-1",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -15694,7 +15694,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/desi-needs-1",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -16062,7 +16062,7 @@
     "status": "Certified",
     "status_reason": "",
     "is_live": true,
-    "expires": "2026-12-31",
+    "expires": "2027-12-31",
     "products": [
       "Chicken",
       "Lamb",
@@ -16198,7 +16198,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 9:00 PM",
+    "open_status": "Open now Closes at 9:30 PM",
     "detail_url": "https://hmsusa.org/certified-detail/hangry-joes-hot-chicken-1",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -16361,7 +16361,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Open now Closes at 9:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/hot-spot",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -16532,7 +16532,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:00 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/hyderabad-palace",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -16575,7 +16575,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 9:00 AM",
+    "open_status": "Open now Closes at 9:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/towne-market",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -16618,7 +16618,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:00 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/mecca-grocery",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -16706,7 +16706,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:00 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/al-fatah-meat-and-grocery",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -16749,7 +16749,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Open now Closes at 7:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/amana-food-market",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -16878,7 +16878,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:00 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/butcher-bros-zabiha-halal",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -16966,7 +16966,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:00 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/al-falah-meats",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -17008,7 +17008,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 8:00 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/foster-food-market-az-international",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -17051,7 +17051,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/walden-groceries",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -17180,7 +17180,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 9:00 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/buffalo-fresh",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -17223,7 +17223,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 9:00 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/buffalo-fresh-2",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -17266,7 +17266,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:30 AM",
+    "open_status": "Open now Closes at 8:30 PM",
     "detail_url": "https://hmsusa.org/certified-detail/new-madinah-market-aurora",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -17463,7 +17463,7 @@
     "status": "Certified",
     "status_reason": "",
     "is_live": true,
-    "expires": "2026-12-31",
+    "expires": "2027-12-31",
     "products": [
       "Chicken",
       "Lamb",
@@ -17524,7 +17524,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:00 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/khan-brothers-meat-and-grocery",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -17610,7 +17610,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 9:00 AM",
+    "open_status": "Open now Closes at 9:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/farmers-india-market",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -17739,7 +17739,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 9:00 AM",
+    "open_status": "Open now Closes at 9:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/foodland-supermarket",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -17824,7 +17824,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/zem-zem-grocery",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -17867,7 +17867,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:00 AM",
+    "open_status": "Open now Closes at 9:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/adnan-halal-meat",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -18040,7 +18040,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/al-tayyab-halal-meat-grocery",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -18065,7 +18065,7 @@
     "status": "Certified",
     "status_reason": "",
     "is_live": true,
-    "expires": "2026-12-31",
+    "expires": "2027-12-31",
     "products": [
       "Chicken",
       "Lamb",
@@ -18083,7 +18083,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 9:00 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/al-mezaan-meat-grocery",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -18126,7 +18126,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:00 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/classic-meat",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -18212,7 +18212,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:30 AM",
+    "open_status": "Open now Closes at 8:30 PM",
     "detail_url": "https://hmsusa.org/certified-detail/punjab-halal-meat-grill",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -18255,7 +18255,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:00 AM",
+    "open_status": "Open now Closes at 9:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/datar-halal-meat-and-grocery",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -18298,7 +18298,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Open now Closes at 9:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/asia-grocers-1",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -18341,7 +18341,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 8:00 AM",
+    "open_status": "Open now Closes at 9:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/abdu-market",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -18469,7 +18469,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 9:00 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/baladi-fresh-market",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -18598,7 +18598,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/desi-needs",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -18641,7 +18641,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:00 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/sheeba-meat-grocery",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -18898,7 +18898,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/fish-corner",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -18941,7 +18941,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 9:00 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/daallo-halal-meat-and-grocery",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -19153,7 +19153,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 9:00 AM",
+    "open_status": "Open now Closes at 7:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/ameera-food",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -19324,7 +19324,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:00 AM",
+    "open_status": "Open now Closes at 10:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/kamyab-mart-inc",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -19367,7 +19367,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:00 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/new-nayab-mart-aurora",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -19409,7 +19409,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 8:00 AM",
+    "open_status": "Open now Closes at 7:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/community-grocery",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -19452,7 +19452,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:00 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/owais-foods",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -19495,7 +19495,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:30 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/ruby-indo-pak-grocery-inc",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -19538,7 +19538,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:00 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/sundarbans-fish-bazar",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -19795,7 +19795,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 9:00 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/indo-pak-meat-grocery",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -20121,7 +20121,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 7:00 AM",
+    "open_status": "Closed now Opens Monday at 7:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/new-england-meat-company-21183",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -20243,7 +20243,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 8:30 AM",
+    "open_status": "Closed now Opens Monday at 8:30 AM",
     "detail_url": "https://hmsusa.org/certified-detail/papineau-locker-inc-state-plant-130-00157",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -20285,7 +20285,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 9:00 AM",
+    "open_status": "Closed now Opens Monday at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/olague-farms-meat-packing-inc-state-plant-23548",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -20327,7 +20327,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Open now Closes at 9:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/king-halal-meats-inc",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -20861,7 +20861,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Open now Closes at 9:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/byrds-hot-chicken-novi",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -20903,7 +20903,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 8:00 AM",
+    "open_status": "Open now Closes at 9:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/abdu-restaurant",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -21140,7 +21140,7 @@
     "status": "Certified",
     "status_reason": "",
     "is_live": true,
-    "expires": "2026-12-31",
+    "expires": "2027-12-31",
     "products": [
       "Chicken",
       "Lamb",
@@ -21205,7 +21205,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Open now Closes at 9:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/asia-grocers",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -21544,7 +21544,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:30 PM",
+    "open_status": "Open now Closes at 11:30 PM",
     "detail_url": "https://hmsusa.org/certified-detail/sorry-mommy",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -21712,7 +21712,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Open now Closes at 8:30 PM",
     "detail_url": "https://hmsusa.org/certified-detail/datar-gyro-grill",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -22078,7 +22078,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 9:30 PM",
+    "open_status": "Open now Closes at 10:45 PM",
     "detail_url": "https://hmsusa.org/certified-detail/byrds-hot-chicken-schaumburg",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -22314,7 +22314,7 @@
     "status": "Certified",
     "status_reason": "",
     "is_live": true,
-    "expires": "2026-12-31",
+    "expires": "2027-12-31",
     "products": [
       "Chicken",
       "Lamb",
@@ -22542,7 +22542,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 12:00 AM",
+    "open_status": "Open now Closes at 1:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/al-halal-zaiqa",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -22913,7 +22913,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 10:30 PM",
+    "open_status": "Open now Closes at 10:20 PM",
     "detail_url": "https://hmsusa.org/certified-detail/la-charanga-mexican-halal",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -23490,7 +23490,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:30 AM",
+    "open_status": "Open now Closes at 7:30 PM",
     "detail_url": "https://hmsusa.org/certified-detail/halal-pizza-food",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -23573,7 +23573,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Closed now Opens tomorrow at 11:30 AM",
     "detail_url": "https://hmsusa.org/certified-detail/al-medinah-restaurant",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -23640,7 +23640,7 @@
     "status": "Certified",
     "status_reason": "",
     "is_live": true,
-    "expires": "2026-12-31",
+    "expires": "2027-12-31",
     "products": [
       "Chicken",
       "Lamb",
@@ -23765,7 +23765,7 @@
     "status": "Certified",
     "status_reason": "",
     "is_live": true,
-    "expires": "2026-12-31",
+    "expires": "2027-12-31",
     "products": [
       "Chicken",
       "Lamb",
@@ -23783,7 +23783,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 9:00 AM",
+    "open_status": "Open now Closes at 9:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/mannan-sweets-restaurant",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -23892,7 +23892,7 @@
     "status": "Certified",
     "status_reason": "",
     "is_live": true,
-    "expires": "2026-12-31",
+    "expires": "2027-12-31",
     "products": [
       "Chicken",
       "Lamb",
@@ -23914,7 +23914,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 9:00 AM",
+    "open_status": "Open now Closes at 9:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/mannan-bakery",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -24298,7 +24298,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 9:00 AM",
+    "open_status": "Closed now Opens Monday at 9:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/vita-vita-international",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -24323,7 +24323,7 @@
     "status": "Certified",
     "status_reason": "",
     "is_live": true,
-    "expires": "2026-12-31",
+    "expires": "2027-12-31",
     "products": [
       "Chicken",
       "Lamb",
@@ -24638,7 +24638,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 9:00 AM",
+    "open_status": "Closed now Opens tomorrow at 8:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/anmol-south-asian-kitchen",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -24678,7 +24678,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 11:00 AM",
+    "open_status": "Open now Closes at 7:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/desi-dhaaba",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -24808,7 +24808,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 2:00 PM",
+    "open_status": "Open now Closes at 7:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/mughal-bakery",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -25126,7 +25126,7 @@
     "status": "Certified",
     "status_reason": "",
     "is_live": true,
-    "expires": "2026-12-31",
+    "expires": "2027-12-31",
     "products": [
       "Chicken",
       "Lamb",
@@ -25168,7 +25168,7 @@
     "status": "Certified",
     "status_reason": "",
     "is_live": true,
-    "expires": "2026-12-31",
+    "expires": "2027-12-31",
     "products": [
       "Chicken",
       "Goat",
@@ -25311,7 +25311,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Closed now Opens tomorrow at 10:00 AM",
+    "open_status": "Open now Closes at 8:00 PM",
     "detail_url": "https://hmsusa.org/certified-detail/ajwaah-sweets",
     "source_url": "https://hmsusa.org/certified-listing"
   },
@@ -25397,7 +25397,7 @@
     "photo_url": "",
     "hours": {},
     "hours_raw": "",
-    "open_status": "Open now Closes at 11:00 PM",
+    "open_status": "Open now Closes at 12:00 AM",
     "detail_url": "https://hmsusa.org/certified-detail/bundoo-khan-restaurant",
     "source_url": "https://hmsusa.org/certified-listing"
   },
